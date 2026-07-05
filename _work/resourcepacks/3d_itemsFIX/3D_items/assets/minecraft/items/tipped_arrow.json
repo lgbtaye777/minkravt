@@ -1,0 +1,74 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:display_context",
+    "cases": [
+      {
+        "when": [
+          "gui",
+          "fixed",
+          "on_shelf"
+        ],
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "Tipped Arrow",
+              "model": {
+                "type": "minecraft:select",
+                "property": "minecraft:display_context",
+                "cases": [
+                  {
+                    "when": "fixed",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "minecraft:item/tipped_arrow_in_hand",
+                      "tints": [
+                        {
+                          "type": "minecraft:potion",
+                          "default": -13083194
+                        }
+                      ]
+                    }
+                  }
+                ],
+                "fallback": {
+                  "type": "minecraft:model",
+                  "model": "minecraft:item/tipped_arrow",
+                  "tints": [
+                    {
+                      "type": "minecraft:potion",
+                      "default": -13083194
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "minecraft:item/tipped_arrow",
+            "tints": [
+              {
+                "type": "minecraft:potion",
+                "default": -13083195
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/tipped_arrow_in_hand",
+      "tints": [
+        {
+          "type": "minecraft:potion",
+          "default": -13083194
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "key.smoothcameramovement.toggle": "Toggle Smooth Camera",
+  "message.smoothcameramovement.toggle": "Smooth Camera",
+  "message.smoothcameramovement.enabled": "Enabled",
+  "message.smoothcameramovement.disabled": "Disabled",
+  "smoothcameramovement.settings.title": "Smooth Camera Settings",
+  "smoothcameramovement.settings.smoothingFactor": "Smoothing Factor: %s",
+  "smoothcameramovement.settings.baseSensitivity": "Base Sensitivity: %s",
+  "smoothcameramovement.settings.disableInThirdPerson": "Disable in Third Person: %s",
+  "key.smoothcameramovement.settings": "Open Camera Settings",
+  "key.categories.smoothcameramovement": "Smooth Camera Movement"
+}

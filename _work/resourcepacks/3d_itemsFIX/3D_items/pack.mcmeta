@@ -1,0 +1,53 @@
+{
+  "pack": {
+    "description": "§a[v3.0 for 1.21+]§r §8by p1kl§r                            §71.21-3 require§r §9Modefite§r§7, 1.21.4-5 require§r §cPuzzle§r",
+    "pack_format": 75,
+    "min_format": 34,
+    "max_format": 2147483647,
+    "supported_formats": [34, 2147483647]
+  },
+  	"overlays": {
+		"entries": [
+			{
+				"directory": "pre-26.1",
+				"min_format": 69.0,
+				"max_format": 80,
+				
+				"formats": {
+					"min_inclusive": 69.0,
+					"max_inclusive": 80
+				}
+			},
+			{
+				"directory": "pre-1.21.9",
+				"min_format": 63,
+				"max_format": 65,
+				
+				"formats": {
+					"min_inclusive": 63,
+					"max_inclusive": 65
+				}
+			},
+			{
+				"directory": "pre-1.21.6",
+				"min_format": 42,
+				"max_format": 55,
+				
+				"formats": {
+					"min_inclusive": 42,
+					"max_inclusive": 55
+				}
+			},
+			{
+				"directory": "pre-1.21.2",
+				"min_format": 34,
+				"max_format": 34,
+				
+				"formats": {
+					"min_inclusive": 34,
+					"max_inclusive": 34
+				}
+			}
+    ]
+  }
+}

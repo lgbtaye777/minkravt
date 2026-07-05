@@ -1,0 +1,30 @@
+﻿{
+  "targets": [],
+  "passes": [
+    {
+      "name": "white_outline_fancy",
+      "intarget": "minecraft:main",
+      "outtarget": "minecraft:main",
+      "auxtargets": [
+        {
+          "name": "DiffuseDepthSampler",
+          "id": "minecraft:main:depth"
+        }
+      ],
+      "uniforms": [
+        {
+          "name": "LineWidth",
+          "values": [ 1.1 ]
+        },
+        {
+          "name": "EdgeStrength",
+          "values": [ 0.38 ]
+        },
+        {
+          "name": "DepthThreshold",
+          "values": [ 0.00125 ]
+        }
+      ]
+    }
+  ]
+}

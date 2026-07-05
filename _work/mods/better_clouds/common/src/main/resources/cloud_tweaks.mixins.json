@@ -1,0 +1,19 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "net.not_thefirst.story_mode_clouds.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+  ],
+  "client": [
+    "LevelRendererMixin",
+    "ClientWorldMixin",
+    "ClientMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites" : {
+    "conformVisibility" : true
+  }
+}

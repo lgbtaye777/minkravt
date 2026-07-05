@@ -1,0 +1,7 @@
+{
+    "variants": {
+        "": [ 
+{ "model": "block/fern", "weight":1 },
+{ "model": "block/fern2", "weight":1 }
+ ]   }
+}

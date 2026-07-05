@@ -1,0 +1,12 @@
+{
+  "key.smoothcameramovement.toggle": "Skiptu um slétta myndavél",
+  "message.smoothcameramovement.toggle": "Slétt myndavél",
+  "message.smoothcameramovement.enabled": "Virkt",
+  "message.smoothcameramovement.disabled": "ÓKEYPIS",
+  "smoothcameramovement.settings.title": "Sléttar myndavélastillingar",
+  "smoothcameramovement.settings.smoothingFactor": "Slétta þáttur: %s",
+  "smoothcameramovement.settings.baseSensitivity": "Grunnnæmi: %s",
+  "smoothcameramovement.settings.disableInThirdPerson": "Slökkva á þriðju persónu: %s",
+  "key.smoothcameramovement.settings": "Opnaðu myndavélastillingar",
+  "key.categories.smoothcameramovement": "Slétt hreyfing myndavélar"
+}

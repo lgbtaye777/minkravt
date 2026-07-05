@@ -1,0 +1,11 @@
+plugins {
+	id "java"
+}
+
+ext.gimmeJava(8)
+
+archivesBaseName = "${rootProject.name}-crummyconfig"
+
+dependencies {
+	implementation project(":Core")
+}

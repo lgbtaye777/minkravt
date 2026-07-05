@@ -1,0 +1,35 @@
+{
+  "minVersion": "0.8",
+  "required": true,
+  "compatibilityLevel": "JAVA_21",
+  "package": "net.mehvahdjukaar.polytone.mixins.neoforge",
+  "mixins": [
+    "RegistrySnapshotMixin"
+  ],
+  "client": [
+    "AbstractContainerScreenMixin",
+    "BlockColorsAccessor",
+    "BuildCreativeModeTabContentsEventAccessor",
+    "CreativeModeInventoryScreenMixin",
+    "CreativeTabAccessor",
+    "CurioInventoryScreenMixin",
+    "GuiGraphicsMixin",
+    "IClientFluidTypeExtensionsMixin",
+    "IClientItemExtensionsMixin",
+    "InventoryScreenMixin",
+    "ItemBlockRenderTypesMixin",
+    "ItemColorsAccessor",
+    "AnimatedTextureMixin",
+    "ModelManagerMixin",
+    "ModelRendererMixin",
+    "ModifiableBiomeAccessor",
+    "ModifiableBiomeInfoBiomeInfoAccessor",
+    "ParticleEngineAccessor",
+    "ParticleEngineMixin2",
+    "SodiumBlockRendererMixin",
+    "TerrainParticleMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

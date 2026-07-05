@@ -1,0 +1,26 @@
+BrightPack Colorgrade report
+============================
+Source: C:\Users\godbless\Desktop\dsds\saturation\WS_CTM
+Output: C:\Users\godbless\Desktop\dsds\saturation\WS_CTM__bright
+Strength: 1.35
+Processed PNG: 1856
+Skipped PNG: 401
+Average luma delta: 0.087202
+Average saturation delta: -0.011106
+
+Profiles:
+  sand: 322
+  wood: 303
+  earth: 270
+  stone: 217
+  foliage: 212
+  nether: 180
+  ore: 153
+  default: 63
+  snow: 63
+  water: 61
+  end: 12
+
+Skipped reasons:
+  fully_transparent: 400
+  outside_world_texture_scope: 1

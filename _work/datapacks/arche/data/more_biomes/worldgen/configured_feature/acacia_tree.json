@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:random_selector",
+  "config": {
+    "default": "minecraft:acacia_checked",
+    "features": [
+      {
+        "chance": 0.1,
+        "feature": {
+          "feature": "more_biomes:small_acacia",
+          "placement": []
+        }
+      },
+      {
+        "chance": 0.09,
+        "feature": {
+          "feature": "minecraft:acacia",
+          "placement": []
+        }
+      },
+      {
+        "chance": 0.1,
+        "feature": {
+          "feature": "more_biomes:small_acacia_2",
+          "placement": []
+        }
+      },
+      {
+        "chance": 0.09,
+        "feature": {
+          "feature": "more_biomes:mud_rock",
+          "placement": []
+        }
+      }
+    ]
+  }
+}

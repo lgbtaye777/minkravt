@@ -1,0 +1,12 @@
+{
+  "key.smoothcameramovement.toggle": "دوربین صاف را تغییر دهید",
+  "message.smoothcameramovement.toggle": "دوربین صاف",
+  "message.smoothcameramovement.enabled": "فعال",
+  "message.smoothcameramovement.disabled": "معلول",
+  "smoothcameramovement.settings.title": "تنظیمات دوربین صاف",
+  "smoothcameramovement.settings.smoothingFactor": "عامل صاف کننده: %s",
+  "smoothcameramovement.settings.baseSensitivity": "حساسیت پایه: %s",
+  "smoothcameramovement.settings.disableInThirdPerson": "در شخص ثالث غیرفعال کنید: %s",
+  "key.smoothcameramovement.settings": "تنظیمات دوربین را باز کنید",
+  "key.categories.smoothcameramovement": "حرکت دوربین صاف"
+}

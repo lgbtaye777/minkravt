@@ -1,0 +1,42 @@
+{
+  "version": 2,
+  "surface": {
+    "mode": "repaint",
+    "zero_layer_source": "surface"
+  },
+  "supported_blocks": [
+    "minecraft:red_sand"
+  ],
+  "preview": {
+    "base": "minecraft:block/red_sand",
+    "icon": "softimprints:icon/red_sand/red_sand_icon"
+  },
+  "texture_sets": {
+    "selected": "whimscape",
+    "zero_layer": "minecraft:block/red_sand",
+    "textures_by_value": {
+      "whimscape": {
+        "1": "softimprints_whimscape:block/imprints/red_sand/sets/red_sand_layer_1",
+        "2": "softimprints_whimscape:block/imprints/red_sand/sets/red_sand_layer_2"
+      }
+    }
+  },
+  "layers": [
+    {
+      "value": 1,
+      "enable": true,
+      "expand": 0,
+      "inner_jitter": 0.02,
+      "outer_jitter": 0.12,
+      "erosion": 0.16
+    },
+    {
+      "value": 2,
+      "enable": true,
+      "expand": 2,
+      "inner_jitter": 0.16,
+      "outer_jitter": 0.42,
+      "erosion": 0.28
+    }
+  ]
+}

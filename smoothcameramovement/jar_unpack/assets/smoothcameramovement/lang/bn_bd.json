@@ -1,0 +1,12 @@
+{
+  "key.smoothcameramovement.toggle": "মসৃণ ক্যামেরা টগল করুন",
+  "message.smoothcameramovement.toggle": "মসৃণ ক্যামেরা",
+  "message.smoothcameramovement.enabled": "সক্ষম",
+  "message.smoothcameramovement.disabled": "অক্ষম",
+  "smoothcameramovement.settings.title": "মসৃণ ক্যামেরা সেটিংস",
+  "smoothcameramovement.settings.smoothingFactor": "স্মুথিং ফ্যাক্টর: %s",
+  "smoothcameramovement.settings.baseSensitivity": "বেস সংবেদনশীলতা: %s",
+  "smoothcameramovement.settings.disableInThirdPerson": "তৃতীয় ব্যক্তি অক্ষম করুন: %s",
+  "key.smoothcameramovement.settings": "ক্যামেরা সেটিংস খুলুন",
+  "key.categories.smoothcameramovement": "মসৃণ ক্যামেরা চলাচল"
+}

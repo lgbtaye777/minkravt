@@ -1,0 +1,12 @@
+{
+  "key.smoothcameramovement.toggle": "สลับกล้องเรียบ",
+  "message.smoothcameramovement.toggle": "กล้องเรียบ",
+  "message.smoothcameramovement.enabled": "เปิดใช้งาน",
+  "message.smoothcameramovement.disabled": "พิการ",
+  "smoothcameramovement.settings.title": "การตั้งค่ากล้องที่ราบรื่น",
+  "smoothcameramovement.settings.smoothingFactor": "ปัจจัยที่ราบรื่น: %s",
+  "smoothcameramovement.settings.baseSensitivity": "ความไวพื้นฐาน: %s",
+  "smoothcameramovement.settings.disableInThirdPerson": "ปิดการใช้งานในบุคคลที่สาม: %s",
+  "key.smoothcameramovement.settings": "เปิดการตั้งค่ากล้อง",
+  "key.categories.smoothcameramovement": "การเคลื่อนไหวของกล้องที่ราบรื่น"
+}

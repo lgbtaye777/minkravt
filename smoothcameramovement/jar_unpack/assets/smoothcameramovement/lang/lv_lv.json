@@ -1,0 +1,12 @@
+{
+  "key.smoothcameramovement.toggle": "Pārslēgt gludu kameru",
+  "message.smoothcameramovement.toggle": "Gluda kamera",
+  "message.smoothcameramovement.enabled": "Iespējots",
+  "message.smoothcameramovement.disabled": "Nespējīgs",
+  "smoothcameramovement.settings.title": "Gludi kameras iestatījumi",
+  "smoothcameramovement.settings.smoothingFactor": "Izlīdzināšanas koeficients: %s",
+  "smoothcameramovement.settings.baseSensitivity": "Bāzes jutība: %s",
+  "smoothcameramovement.settings.disableInThirdPerson": "Atspējot trešajā personā: %s",
+  "key.smoothcameramovement.settings": "Atveriet kameras iestatījumus",
+  "key.categories.smoothcameramovement": "Vienmērīga kameras kustība"
+}

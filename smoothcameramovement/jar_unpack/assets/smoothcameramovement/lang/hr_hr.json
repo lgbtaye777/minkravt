@@ -1,0 +1,12 @@
+{
+  "key.smoothcameramovement.toggle": "Prebacite glatku kameru",
+  "message.smoothcameramovement.toggle": "Glatka kamera",
+  "message.smoothcameramovement.enabled": "Omogućeno",
+  "message.smoothcameramovement.disabled": "Onemogućen",
+  "smoothcameramovement.settings.title": "Glatke postavke kamere",
+  "smoothcameramovement.settings.smoothingFactor": "Faktor zaglađivanja: %s",
+  "smoothcameramovement.settings.baseSensitivity": "Osjetljivost na osnovu: %s",
+  "smoothcameramovement.settings.disableInThirdPerson": "Onemogućite u trećoj osobi: %s",
+  "key.smoothcameramovement.settings": "Otvorite postavke kamere",
+  "key.categories.smoothcameramovement": "Pomicanje glatkih kamera"
+}

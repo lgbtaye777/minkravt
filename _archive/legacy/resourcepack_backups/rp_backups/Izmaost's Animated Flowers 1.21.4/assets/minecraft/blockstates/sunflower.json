@@ -1,0 +1,11 @@
+{
+  "variants": {
+    "half=lower": [
+      { "model": "block/sunflower_bottom", "weight": 1 }
+    ],
+    "half=upper": [
+      { "model": "block/sunflower_top", "weight": 1 },
+      { "model": "block/sunflower_top2", "weight": 1 }
+    ]
+  }
+}

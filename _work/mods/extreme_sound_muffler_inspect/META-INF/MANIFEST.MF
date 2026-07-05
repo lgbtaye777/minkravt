@@ -1,0 +1,9 @@
+Manifest-Version: 1.0
+Specification-Title: Extreme Sound Muffler
+Specification-Vendor: LeoBeliik
+Specification-Version: 
+Implementation-Title: neoforge
+Implementation-Version: 
+Implementation-Vendor: LeoBeliik
+Built-On-Minecraft: 1.21
+

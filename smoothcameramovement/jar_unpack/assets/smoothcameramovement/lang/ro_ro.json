@@ -1,0 +1,12 @@
+{
+  "key.smoothcameramovement.toggle": "Comutați camera netedă",
+  "message.smoothcameramovement.toggle": "Cameră netedă",
+  "message.smoothcameramovement.enabled": "Activat",
+  "message.smoothcameramovement.disabled": "Dezactivat",
+  "smoothcameramovement.settings.title": "Setări netede ale camerei",
+  "smoothcameramovement.settings.smoothingFactor": "Factor de netezire: %s",
+  "smoothcameramovement.settings.baseSensitivity": "Sensibilitate de bază: %s",
+  "smoothcameramovement.settings.disableInThirdPerson": "Dezactivați la a treia persoană: %s",
+  "key.smoothcameramovement.settings": "Deschideți setările camerei",
+  "key.categories.smoothcameramovement": "Mișcare netedă a camerei"
+}

@@ -1,0 +1,12 @@
+{
+  "key.smoothcameramovement.toggle": "Превключване на гладка камера",
+  "message.smoothcameramovement.toggle": "Гладка камера",
+  "message.smoothcameramovement.enabled": "Активиран",
+  "message.smoothcameramovement.disabled": "Деактивиран",
+  "smoothcameramovement.settings.title": "Гладки настройки на камерата",
+  "smoothcameramovement.settings.smoothingFactor": "Коефициент на изглаждане: %s",
+  "smoothcameramovement.settings.baseSensitivity": "Основна чувствителност: %s",
+  "smoothcameramovement.settings.disableInThirdPerson": "Деактивирайте в трето лице: %s",
+  "key.smoothcameramovement.settings": "Отворете настройките на камерата",
+  "key.categories.smoothcameramovement": "Гладко движение на камерата"
+}

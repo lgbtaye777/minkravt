@@ -1,0 +1,32 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "All Rights Reserved"
+showAsResourcePack = false
+
+[[mods]]
+modId = "mobdismemberment_skeleton_filter"
+version = "0.1.0"
+displayName = "Mob Dismemberment Skeleton Filter"
+authors = "godbless + Codex"
+description = "Limits Mob Dismemberment ragdolls to skeleton, wither skeleton, stray, and bogged entities."
+
+[[dependencies.mobdismemberment_skeleton_filter]]
+modId = "minecraft"
+mandatory = true
+versionRange = "[1.21.1,1.22)"
+ordering = "NONE"
+side = "CLIENT"
+
+[[dependencies.mobdismemberment_skeleton_filter]]
+modId = "neoforge"
+mandatory = true
+versionRange = "[21.1.0,)"
+ordering = "NONE"
+side = "CLIENT"
+
+[[dependencies.mobdismemberment_skeleton_filter]]
+modId = "mobdismemberment"
+mandatory = true
+versionRange = "[0,)"
+ordering = "AFTER"
+side = "CLIENT"

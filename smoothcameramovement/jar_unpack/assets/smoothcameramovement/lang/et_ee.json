@@ -1,0 +1,12 @@
+{
+  "key.smoothcameramovement.toggle": "Lülitage sile kaamera",
+  "message.smoothcameramovement.toggle": "Sujuv kaamera",
+  "message.smoothcameramovement.enabled": "Lubatud",
+  "message.smoothcameramovement.disabled": "Puudega",
+  "smoothcameramovement.settings.title": "Sile kaamera sätted",
+  "smoothcameramovement.settings.smoothingFactor": "Silumisfaktor: %s",
+  "smoothcameramovement.settings.baseSensitivity": "Põhitundlikkus: %s",
+  "smoothcameramovement.settings.disableInThirdPerson": "Keela kolmandal isikul: %s",
+  "key.smoothcameramovement.settings": "Avage kaamera sätted",
+  "key.categories.smoothcameramovement": "Sujuv kaamera liikumine"
+}

@@ -1,0 +1,52 @@
+{
+	"format_version": "1.21.6",
+	"credit": "Made with Blockbench",
+	"textures": {
+		"1": "item/potato_in_hand",
+		"particle": "item/potato"
+	},
+	"elements": [
+		{
+			"from": [5.5, 0, 4.5],
+			"to": [10.5, 4, 11.5],
+			"rotation": {"angle": 0, "axis": "y", "origin": [5.5, 0, 4.5]},
+			"faces": {
+				"north": {"uv": [7, 7, 12, 11], "texture": "#1"},
+				"east": {"uv": [0, 11, 7, 15], "texture": "#1"},
+				"south": {"uv": [7, 11, 12, 15], "texture": "#1"},
+				"west": {"uv": [0, 7, 7, 11], "texture": "#1"},
+				"up": {"uv": [0, 0, 5, 7], "texture": "#1"},
+				"down": {"uv": [5, 7, 10, 0], "texture": "#1"}
+			}
+		}
+	],
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [0, 45, 0],
+			"translation": [0.75, 7.5, 0.75],
+			"scale": [0.9, 0.9, 0.9]
+		},
+		"thirdperson_lefthand": {
+			"rotation": [0, 45, 0],
+			"translation": [0.75, 7.5, 0.75],
+			"scale": [0.9, 0.9, 0.9]
+		},
+		"firstperson_righthand": {
+			"rotation": [-45.66, -83.14, -37.61],
+			"translation": [5, 6, 1.1]
+		},
+		"firstperson_lefthand": {
+			"rotation": [-45.66, -83.14, -37.61],
+			"translation": [5, 6, 0.85]
+		},
+		"ground": {
+			"translation": [0, 4.5, 0],
+			"scale": [0.65, 0.65, 0.65]
+		},
+		"fixed": {
+			"rotation": [-90, 0, 0],
+			"translation": [0, 0, -16],
+			"scale": [2, 2, 2]
+		}
+	}
+}

@@ -1,0 +1,12 @@
+{
+  "key.smoothcameramovement.toggle": "滑らかなカメラを切り替えます",
+  "message.smoothcameramovement.toggle": "滑らかなカメラ",
+  "message.smoothcameramovement.enabled": "有効になっています",
+  "message.smoothcameramovement.disabled": "無効",
+  "smoothcameramovement.settings.title": "スムーズなカメラ設定",
+  "smoothcameramovement.settings.smoothingFactor": "平滑化係数: %s",
+  "smoothcameramovement.settings.baseSensitivity": "基本感度: %s",
+  "smoothcameramovement.settings.disableInThirdPerson": "第三者で無効にします: %s",
+  "key.smoothcameramovement.settings": "オープンカメラ設定",
+  "key.categories.smoothcameramovement": "滑らかなカメラの動き"
+}

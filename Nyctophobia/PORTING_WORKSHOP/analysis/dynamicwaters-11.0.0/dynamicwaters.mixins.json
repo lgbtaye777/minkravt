@@ -1,0 +1,26 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.AdamNew.dynamicwaters.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "dynamicwaters.refmap.json",
+  "mixins": [
+    "CanyonCarverMixin",
+    "EntityMixin",
+    "FlowingFluidMixin",
+    "ItemEntityMixin",
+    "LivingEntityMixin",
+    "ModernBetaChunkGeneratorMixin",
+    "NoiseChunkGeneratorMixin",
+    "NoiseGeneratorSettingsMixin",
+    "StructureMixin",
+    "TreeFeatureMixin",
+    "WorldCarverMixin"
+  ],
+  "client": [
+    "WaterParticleMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

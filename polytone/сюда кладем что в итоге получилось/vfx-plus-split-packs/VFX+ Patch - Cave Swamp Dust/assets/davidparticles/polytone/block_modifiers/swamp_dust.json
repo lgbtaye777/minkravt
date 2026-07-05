@@ -1,0 +1,24 @@
+﻿{
+    "targets":  [
+                    "minecraft:grass_block",
+                    "minecraft:water",
+                    "minecraft:mud"
+                ],
+    "particle_emitters":  [
+                              {
+                                  "chance":  "0.015",
+                                  "particle":  "davidparticles:swamp_dust",
+                                  "z":  "5 * cos((5 * TIME))",
+                                  "x":  "5 * cos((5 * TIME))",
+                                  "biomes":  [
+                                                 "minecraft:swamp",
+                                                 "minecraft:mangrove_swamp",
+                                                 "minecraft:jungle",
+                                                 "minecraft:sparse_jungle",
+                                                 "minecraft:bamboo_jungle"
+                                             ],
+                                  "y":  "5 * cos((5 * TIME))+rand()*2.5+1"
+                              }
+                          ]
+}
+

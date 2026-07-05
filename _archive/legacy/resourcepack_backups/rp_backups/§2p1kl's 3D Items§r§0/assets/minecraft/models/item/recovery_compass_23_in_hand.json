@@ -1,0 +1,71 @@
+{
+	"format_version": "1.21.6",
+	"credit": "Made with Blockbench",
+	"texture_size": [64, 64],
+	"textures": {
+		"2": "item/recovery_compass_in_hand"
+	},
+	"elements": [
+		{
+			"from": [7.5, 4, 9.525],
+			"to": [11.5, 5, 9.525],
+			"light_emission": 10,
+			"rotation": {"angle": 11.25, "axis": "z", "origin": [8, 4.5, 9.525]},
+			"faces": {
+				"north": {"uv": [5, 9, 4.5, 7], "rotation": 270, "texture": "#2"},
+				"east": {"uv": [1, 0, 0, 0], "rotation": 270, "texture": "#2"},
+				"south": {"uv": [5, 7, 4.5, 9], "rotation": 270, "texture": "#2"},
+				"west": {"uv": [1, 0, 0, 0], "rotation": 90, "texture": "#2"},
+				"up": {"uv": [3, 0, 0, 0], "rotation": 180, "texture": "#2"},
+				"down": {"uv": [3, 0, 0, 0], "texture": "#2"}
+			}
+		},
+		{
+			"from": [3.5, 0, 6.5],
+			"to": [12.5, 9, 9.5],
+			"rotation": {"angle": 0, "axis": "y", "origin": [0.5, 10.5, 9.25]},
+			"faces": {
+				"north": {"uv": [0, 0, 4.5, 4.5], "texture": "#2"},
+				"east": {"uv": [4.5, 4.5, 9, 3], "rotation": 90, "texture": "#2"},
+				"south": {"uv": [0, 4.5, 4.5, 9], "texture": "#2"},
+				"west": {"uv": [9, 4.5, 4.5, 6], "rotation": 90, "texture": "#2"},
+				"up": {"uv": [4.5, 1.5, 9, 0], "texture": "#2"},
+				"down": {"uv": [9, 1.5, 4.5, 3], "texture": "#2"}
+			}
+		}
+	],
+	"gui_light": "front",
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [-90, 0, 0],
+			"translation": [0, 1, -2.75],
+			"scale": [0.65, 0.65, 0.65]
+		},
+		"thirdperson_lefthand": {
+			"rotation": [-90, 0, 0],
+			"translation": [0, 1, -2.75],
+			"scale": [0.65, 0.65, 0.65]
+		},
+		"firstperson_righthand": {
+			"translation": [8.75, 2.5, -8.25]
+		},
+		"firstperson_lefthand": {
+			"translation": [8.75, 2.5, -8.25]
+		},
+		"ground": {
+			"rotation": [-45, 0, 0],
+			"translation": [0, 4.5, -1.5],
+			"scale": [0.65, 0.65, 0.65]
+		},
+		"gui": {
+			"rotation": [-40, 0, 0],
+			"translation": [0, 3.25, 0],
+			"scale": [1.3, 1.3, 1.3]
+		},
+		"fixed": {
+			"rotation": [0, -180, 0],
+			"translation": [0, 7.25, -3],
+			"scale": [2, 2, 2]
+		}
+	}
+}

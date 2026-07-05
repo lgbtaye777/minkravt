@@ -1,0 +1,20 @@
+{
+  "pack": {
+    "pack_format": 15,
+    "description": "\u00A7e■ 1.0.1 : VFX+ BETA \u00A7r\n■ By dosya",
+	"supported_formats": {"min_inclusive": 15, "max_inclusive": 99}
+  },
+  "sodium": {
+    "ignored_shaders": [
+      "lightmap.fsh"
+    ]
+  },
+  "overlays": {
+		"entries": [
+			{
+				"directory": "1.21.1",
+				"formats": [34, 34]
+            }
+		]
+  }
+}

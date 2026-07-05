@@ -1,0 +1,80 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "me.shedaniel.cloth",
+    "module": "cloth-config-neoforge",
+    "version": "15.0.140",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.9"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "cloth-config-neoforge-15.0.140-neoforge.jar",
+          "url": "cloth-config-neoforge-15.0.140-neoforge.jar",
+          "size": 1163890,
+          "sha512": "aaf9b010955b8cd294e5a92f069985b18729fd5e2cf22d351f1dff9680f15488688803ec41e77e941cbde130ceb535014ca4c868047d80ab69c2d508e216654d",
+          "sha256": "65e722e0d98431a07c45f8bdd8d529a217cc8c175fde1740248bd5c1b4f3c0d4",
+          "sha1": "c3e5733ba4503b102589a026000fd5ce0212f6f2",
+          "md5": "4c3757160403fcccb8ad468c2ea22862"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "cloth-config-neoforge-15.0.140-neoforge.jar",
+          "url": "cloth-config-neoforge-15.0.140-neoforge.jar",
+          "size": 1163890,
+          "sha512": "aaf9b010955b8cd294e5a92f069985b18729fd5e2cf22d351f1dff9680f15488688803ec41e77e941cbde130ceb535014ca4c868047d80ab69c2d508e216654d",
+          "sha256": "65e722e0d98431a07c45f8bdd8d529a217cc8c175fde1740248bd5c1b4f3c0d4",
+          "sha1": "c3e5733ba4503b102589a026000fd5ce0212f6f2",
+          "md5": "4c3757160403fcccb8ad468c2ea22862"
+        }
+      ]
+    },
+    {
+      "name": "shadowRuntimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "shadowed",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "cloth-config-neoforge-15.0.140-shadow.jar",
+          "url": "cloth-config-neoforge-15.0.140-shadow.jar",
+          "size": 1129058,
+          "sha512": "98b073f2129e8b553d8de1c126a14cf978078ac22acecd1b5d214ffe9332b296f334ae6c3be8046c93beea8ef860eb0d841476cf4a88a05e740532c00ae60ed4",
+          "sha256": "d16e649c21952dcb00054ae0cc87bb5c7a77751e9dda37e5c592a3a72dd44c4f",
+          "sha1": "82464ce1612b5bb7033a1d5f06a6785737507976",
+          "md5": "c3019a11bbde9c864d977f5ec74f37b1"
+        }
+      ]
+    }
+  ]
+}

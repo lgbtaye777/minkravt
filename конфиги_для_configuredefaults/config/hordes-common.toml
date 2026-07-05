@@ -1,0 +1,60 @@
+["Horde Event"]
+	enableHordeEvent = true
+	hordesCommandOnly = false
+	spawnAmount = 7
+	hordeSpawnMultiplier = 1.0
+	hordeSpawnDuration = 2800
+	hordeSpawnInterval = 600
+	hordeStartTime = 13500
+	hordeSpawnDays = 8
+	hordeSpawnVariation = 10
+	hordeSpawnMax = 200
+	dayLength = 24000
+	hordePathingInterval = 20
+	hordeEntitySpeed = 1.0
+	spawnFirstDay = false
+	canSleepDuringHorde = true
+	hordePreventsOtherPlayersSleeping = false
+	hordeMultiplayerScaling = 0.65
+	pauseEventServer = true
+	hordeEventByPlayerTime = true
+	hordeStartBuffer = 6000
+	hordeSpawnChecks = 24
+	hordeSpawnDistance = 90.0
+
+[Infection]
+	enableMobInfection = true
+	infectPlayers = false
+	infectSlowness = false
+	infectHunger = false
+	playerInfectionResistance = 1.0
+	ticksForEffectStage = 6000
+	infectionSpawnsZombiePlayers = false
+	infectionEntitiesAggroConversions = true
+	effectStageTickReduction = 1.0
+
+[Misc]
+	zombiesBurn = true
+	skeletonsBurn = true
+	zombieVillagersCanBeCured = true
+	piglinsHoglinsConvert = true
+	aggressiveZombieHorses = true
+	zombieHorsesBurn = true
+	skeletonHorsesBurn = true
+	zombiesScareHorses = true
+	zombiePiglinsHostile = false
+	piglinsHuntZombies = true
+	piglinsCureThemself = true
+	illagersHuntZombies = true
+	zoglinsAttackUndead = false
+	zoglinsAttackMobs = true
+
+["Zombie Players"]
+	zombieGraves = false
+	drownedPlayers = false
+	huskPlayers = false
+	zombiePlayersFireImmune = false
+	zombiePlayersBurn = true
+	zombiePlayersOnlyHurtByPlayers = false
+	zombiePlayersStoreItems = false
+	zombiePlayersDespawnPeaceful = true

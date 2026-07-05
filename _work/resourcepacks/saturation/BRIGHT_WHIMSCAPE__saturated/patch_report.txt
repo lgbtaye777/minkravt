@@ -1,0 +1,46 @@
+BrightPack Colorgrade report
+============================
+Source: C:\Users\godbless\Desktop\dsds\saturation\Whimscape_master
+Output: C:\Users\godbless\Desktop\dsds\saturation\Whimscape_master__bright
+Strength: 2.0
+Processed PNG: 4008
+Skipped PNG: 1733
+Average luma delta: 0.102792
+Average saturation delta: -0.024074
+
+Profiles:
+  item: 776
+  wood: 770
+  default: 453
+  foliage: 435
+  water: 374
+  particle: 294
+  ore: 180
+  stone: 174
+  nether: 152
+  earth: 106
+  metal: 63
+  flower: 59
+  sand: 48
+  plant: 40
+  end: 28
+  snow: 18
+  sky: 17
+  armor: 15
+  colormap: 6
+
+Skipped reasons:
+  protected_path:textures/entity: 672
+  protected_path:textures/gui: 603
+  pbr_or_emissive_suffix: 128
+  protected_path:textures/trims: 93
+  outside_world_texture_scope: 66
+  protected_path:textures/painting: 46
+  protected_path:textures/mob_effect: 43
+  protected_path:textures/map: 38
+  protected_path:optifine/cem: 14
+  pbr_or_emissive_name: 13
+  protected_path:textures/misc: 9
+  protected_path:textures/font: 4
+  fully_transparent: 3
+  protected_path:optifine/random/entity: 1

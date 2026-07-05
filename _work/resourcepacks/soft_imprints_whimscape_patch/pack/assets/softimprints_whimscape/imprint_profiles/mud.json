@@ -1,0 +1,53 @@
+{
+  "version": 2,
+  "priority": 10,
+  "surface": {
+    "mode": "repaint",
+    "zero_layer_source": "surface"
+  },
+  "supported_blocks": [
+    "minecraft:mud",
+    "minecraft:muddy_mangrove_roots"
+  ],
+  "preview": {
+    "base": "minecraft:block/mud",
+    "icon": "minecraft:block/mud"
+  },
+  "texture_sets": {
+    "selected": "whimscape",
+    "zero_layer": "minecraft:block/mud",
+    "textures_by_value": {
+      "whimscape": {
+        "1": "softimprints_whimscape:block/imprints/mud/sets/mud_layer_1",
+        "2": "softimprints_whimscape:block/imprints/mud/sets/mud_layer_2",
+        "3": "softimprints_whimscape:block/imprints/mud/sets/mud_layer_3"
+      }
+    }
+  },
+  "layers": [
+    {
+      "value": 1,
+      "enable": true,
+      "expand": 0,
+      "inner_jitter": 0.04,
+      "outer_jitter": 0.1,
+      "erosion": 0.12
+    },
+    {
+      "value": 2,
+      "enable": true,
+      "expand": 1,
+      "inner_jitter": 0.18,
+      "outer_jitter": 0.36,
+      "erosion": 0.2
+    },
+    {
+      "value": 3,
+      "enable": true,
+      "expand": 1,
+      "inner_jitter": 0.06,
+      "outer_jitter": 0.3,
+      "erosion": 0.36
+    }
+  ]
+}

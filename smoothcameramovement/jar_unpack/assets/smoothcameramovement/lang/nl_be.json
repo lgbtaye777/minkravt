@@ -1,0 +1,12 @@
+{
+  "key.smoothcameramovement.toggle": "Schakel gladde camera in",
+  "message.smoothcameramovement.toggle": "Gladde camera",
+  "message.smoothcameramovement.enabled": "Ingeschakeld",
+  "message.smoothcameramovement.disabled": "Gehandicapt",
+  "smoothcameramovement.settings.title": "Gladde camera -instellingen",
+  "smoothcameramovement.settings.smoothingFactor": "Gladde factor: %s",
+  "smoothcameramovement.settings.baseSensitivity": "Basisgevoeligheid: %s",
+  "smoothcameramovement.settings.disableInThirdPerson": "Uitschakelen in de derde persoon: %s",
+  "key.smoothcameramovement.settings": "Open camera -instellingen",
+  "key.categories.smoothcameramovement": "Gladde camerabeweging"
+}

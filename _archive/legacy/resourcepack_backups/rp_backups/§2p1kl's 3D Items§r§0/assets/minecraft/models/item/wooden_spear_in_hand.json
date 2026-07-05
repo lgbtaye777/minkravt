@@ -1,0 +1,9 @@
+{
+	"format_version": "1.21.6",
+	"credit": "Made with Blockbench",
+	"parent": "minecraft:item/spear_in_hand",
+	"textures": {
+		"2": "item/wooden_spear_in_hand",
+		"particle": "item/wooden_spear"
+	}
+}

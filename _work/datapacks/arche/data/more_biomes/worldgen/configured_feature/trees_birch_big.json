@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:random_selector",
+  "config": {
+    "default": "minecraft:birch_checked",
+    "features": [
+      {
+        "chance": 0.3,
+        "feature": {
+          "feature": "more_biomes:birch_tall",
+          "placement": []
+        }
+      },
+      {
+        "chance": 0.1,
+        "feature": {
+          "feature": "more_biomes:birch_dead",
+          "placement": []
+        }
+      },
+      {
+        "chance": 0.1,
+        "feature": {
+          "feature": "more_biomes:birch_very_tall",
+          "placement": []
+        }
+      },
+      {
+        "chance": 0.1,
+        "feature": {
+          "feature": "more_biomes:stone_rock",
+          "placement": []
+        }
+      }
+    ]
+  }
+}

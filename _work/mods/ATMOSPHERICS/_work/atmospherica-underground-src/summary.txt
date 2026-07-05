@@ -1,0 +1,2 @@
+Summary for atmospherica-1.0.0.jar
+Decompiled with CFR 0.152

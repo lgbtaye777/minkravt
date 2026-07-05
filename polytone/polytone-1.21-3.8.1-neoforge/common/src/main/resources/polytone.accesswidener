@@ -1,0 +1,248 @@
+accessWidener   v2  named
+
+
+mutable field net/minecraft/world/level/material/MapColor col I
+mutable field net/minecraft/world/level/block/state/BlockBehaviour soundType Lnet/minecraft/world/level/block/SoundType;
+accessible field net/minecraft/world/level/block/state/BlockBehaviour soundType Lnet/minecraft/world/level/block/SoundType;
+accessible field net/minecraft/world/level/block/state/BlockBehaviour$Properties canOcclude Z
+accessible field net/minecraft/world/level/block/state/BlockBehaviour$Properties offsetFunction Lnet/minecraft/world/level/block/state/BlockBehaviour$OffsetFunction;
+accessible field net/minecraft/world/level/block/state/BlockBehaviour$BlockStateBase offsetFunction Lnet/minecraft/world/level/block/state/BlockBehaviour$OffsetFunction;
+mutable field net/minecraft/world/level/block/state/BlockBehaviour$BlockStateBase offsetFunction Lnet/minecraft/world/level/block/state/BlockBehaviour$OffsetFunction;
+
+accessible method net/minecraft/core/Holder$Reference bindTags (Ljava/util/Collection;)V
+
+# config-driven pack overlays + config screen
+accessible method net/minecraft/client/gui/screens/packs/PackSelectionScreen reload ()V
+accessible class net/minecraft/client/OptionInstance$ValueSet
+accessible class net/minecraft/client/OptionInstance$CycleableValueSet
+accessible class net/minecraft/client/OptionInstance$SliderableValueSet
+accessible field net/minecraft/client/OptionInstance caption Lnet/minecraft/network/chat/Component;
+accessible field net/minecraft/client/OptionInstance toString Ljava/util/function/Function;
+
+accessible field net/minecraft/world/level/block/FenceGateBlock type Lnet/minecraft/world/level/block/state/properties/WoodType;
+mutable field net/minecraft/world/level/block/FenceGateBlock type Lnet/minecraft/world/level/block/state/properties/WoodType;
+accessible field net/minecraft/world/level/block/SignBlock type Lnet/minecraft/world/level/block/state/properties/WoodType;
+mutable field net/minecraft/world/level/block/SignBlock type Lnet/minecraft/world/level/block/state/properties/WoodType;
+
+accessible method net/minecraft/client/renderer/RenderType create (Ljava/lang/String;Lcom/mojang/blaze3d/vertex/VertexFormat;Lcom/mojang/blaze3d/vertex/VertexFormat$Mode;IZZLnet/minecraft/client/renderer/RenderType$CompositeState;)Lnet/minecraft/client/renderer/RenderType$CompositeRenderType;
+mutable field net/minecraft/client/renderer/BiomeColors WATER_COLOR_RESOLVER Lnet/minecraft/world/level/ColorResolver;
+mutable field net/minecraft/client/renderer/BiomeColors FOLIAGE_COLOR_RESOLVER Lnet/minecraft/world/level/ColorResolver;
+mutable field net/minecraft/client/renderer/BiomeColors GRASS_COLOR_RESOLVER Lnet/minecraft/world/level/ColorResolver;
+
+accessible field net/minecraft/world/effect/MobEffect particleFactory Ljava/util/function/Function;
+mutable field net/minecraft/world/effect/MobEffect particleFactory Ljava/util/function/Function;
+accessible class net/minecraft/client/renderer/block/model/BlockElement$Deserializer
+
+mutable field net/minecraft/world/entity/player/Player inventoryMenu Lnet/minecraft/world/inventory/InventoryMenu;
+
+#particle clear
+accessible field net/minecraft/client/particle/ParticleEngine particles Ljava/util/Map;
+
+accessible field net/minecraft/client/particle/Particle friction F
+accessible field net/minecraft/client/particle/Particle oRoll F
+accessible field net/minecraft/client/particle/Particle hasPhysics Z
+
+accessible method net/minecraft/client/renderer/FogRenderer getPriorityFogFunction (Lnet/minecraft/world/entity/Entity;F)Lnet/minecraft/client/renderer/FogRenderer$MobEffectFogFunction;
+
+accessible method net/minecraft/client/renderer/texture/atlas/SpriteSources register (Ljava/lang/String;Lcom/mojang/serialization/MapCodec;)Lnet/minecraft/client/renderer/texture/atlas/SpriteSourceType;
+
+accessible field net/minecraft/world/level/block/state/BlockBehaviour properties Lnet/minecraft/world/level/block/state/BlockBehaviour$Properties;
+accessible field net/minecraft/world/level/block/state/BlockBehaviour$Properties mapColor Ljava/util/function/Function;
+accessible field net/minecraft/world/level/block/state/BlockBehaviour$Properties lightEmission Ljava/util/function/ToIntFunction;
+accessible field net/minecraft/world/level/block/state/BlockBehaviour$BlockStateBase lightEmission I
+mutable field net/minecraft/world/level/block/state/BlockBehaviour$BlockStateBase lightEmission I
+accessible field net/minecraft/world/level/block/state/BlockBehaviour$BlockStateBase canOcclude Z
+mutable field net/minecraft/world/level/block/state/BlockBehaviour$BlockStateBase canOcclude Z
+accessible field net/minecraft/world/level/block/state/BlockBehaviour$Properties spawnTerrainParticles Z
+mutable field net/minecraft/world/level/block/state/BlockBehaviour$Properties spawnTerrainParticles Z
+accessible field net/minecraft/world/level/block/state/BlockBehaviour$BlockStateBase spawnTerrainParticles Z
+mutable field net/minecraft/world/level/block/state/BlockBehaviour$BlockStateBase spawnTerrainParticles Z
+
+accessible field net/minecraft/world/item/CreativeModeTabs CACHED_PARAMETERS Lnet/minecraft/world/item/CreativeModeTab$ItemDisplayParameters;
+
+accessible class net/minecraft/client/gui/Gui$HeartType
+
+accessible field net/minecraft/world/level/block/DoorBlock type Lnet/minecraft/world/level/block/state/properties/BlockSetType;
+mutable field net/minecraft/world/level/block/DoorBlock type Lnet/minecraft/world/level/block/state/properties/BlockSetType;
+
+accessible field net/minecraft/world/level/block/TrapDoorBlock type Lnet/minecraft/world/level/block/state/properties/BlockSetType;
+mutable field net/minecraft/world/level/block/TrapDoorBlock type Lnet/minecraft/world/level/block/state/properties/BlockSetType;
+
+accessible field net/minecraft/world/level/block/ButtonBlock type Lnet/minecraft/world/level/block/state/properties/BlockSetType;
+mutable field net/minecraft/world/level/block/ButtonBlock type Lnet/minecraft/world/level/block/state/properties/BlockSetType;
+
+accessible field net/minecraft/world/level/block/BasePressurePlateBlock type Lnet/minecraft/world/level/block/state/properties/BlockSetType;
+mutable field net/minecraft/world/level/block/BasePressurePlateBlock type Lnet/minecraft/world/level/block/state/properties/BlockSetType;
+
+accessible field net/minecraft/client/particle/ParticleEngine spriteSets Ljava/util/Map;
+accessible class net/minecraft/client/particle/ParticleEngine$MutableSpriteSet
+accessible method net/minecraft/client/particle/ParticleEngine$MutableSpriteSet <init> ()V
+accessible field net/minecraft/client/particle/Particle age I
+accessible field net/minecraft/client/particle/SingleQuadParticle quadSize F
+accessible field net/minecraft/client/particle/Particle roll F
+
+accessible field net/minecraft/world/level/border/BorderStatus color I
+mutable field net/minecraft/world/level/border/BorderStatus color I
+
+accessible class net/minecraft/world/level/biome/Biome$ClimateSettings
+accessible method net/minecraft/world/level/biome/Biome$ClimateSettings <init> (ZFLnet/minecraft/world/level/biome/Biome$TemperatureModifier;F)V
+
+accessible field net/minecraft/network/chat/TextColor value I
+mutable field net/minecraft/network/chat/TextColor value I
+
+accessible field net/minecraft/world/item/Item$Properties COMPONENT_INTERNER Lcom/google/common/collect/Interner;
+accessible field net/minecraft/world/item/Item components Lnet/minecraft/core/component/DataComponentMap;
+mutable field net/minecraft/world/item/Item components Lnet/minecraft/core/component/DataComponentMap;
+
+# texture stuff
+accessible class net/minecraft/client/renderer/texture/SpriteContents$AnimatedTexture
+accessible class net/minecraft/client/renderer/texture/SpriteContents$InterpolationData
+accessible class net/minecraft/client/renderer/texture/SpriteContents$FrameInfo
+accessible field net/minecraft/client/renderer/texture/SpriteContents byMipLevel [Lcom/mojang/blaze3d/platform/NativeImage;
+accessible field net/minecraft/client/renderer/texture/SpriteContents$FrameInfo index I
+accessible field net/minecraft/client/renderer/texture/SpriteContents$AnimatedTexture frames Ljava/util/List;
+accessible method net/minecraft/client/renderer/texture/SpriteContents upload (IIII[Lcom/mojang/blaze3d/platform/NativeImage;)V
+accessible method net/minecraft/client/renderer/texture/SpriteContents$AnimatedTexture getFrameX (I)I
+accessible method net/minecraft/client/renderer/texture/SpriteContents$AnimatedTexture getFrameY (I)I
+accessible method net/minecraft/client/renderer/texture/SpriteContents$AnimatedTexture uploadFrame (III)V
+accessible field net/minecraft/client/renderer/texture/SpriteContents$FrameInfo time I
+
+accessible field net/minecraft/client/particle/Particle stoppedByCollision Z
+
+accessible field net/minecraft/world/item/DyeColor fireworkColor I
+mutable field net/minecraft/world/item/DyeColor fireworkColor I
+mutable field net/minecraft/world/item/DyeColor textColor I
+accessible field net/minecraft/world/item/DyeColor textColor I
+
+mutable field net/minecraft/core/particles/DustParticleOptions REDSTONE_PARTICLE_COLOR Lorg/joml/Vector3f;
+
+accessible field net/minecraft/world/level/block/RedStoneWireBlock COLORS [Lnet/minecraft/world/phys/Vec3;
+mutable field net/minecraft/world/level/block/RedStoneWireBlock COLORS [Lnet/minecraft/world/phys/Vec3;
+accessible field net/minecraft/world/item/DyeColor textureDiffuseColor I
+mutable field net/minecraft/world/item/DyeColor textureDiffuseColor I
+
+accessible field net/minecraft/client/particle/Particle xd D
+accessible field net/minecraft/client/particle/Particle yd D
+accessible field net/minecraft/client/particle/Particle zd D
+accessible field net/minecraft/client/particle/Particle x D
+accessible field net/minecraft/client/particle/Particle y D
+accessible field net/minecraft/client/particle/Particle z D
+
+mutable field net/minecraft/world/inventory/Slot x I
+mutable field net/minecraft/world/inventory/Slot y I
+
+accessible field net/minecraft/client/particle/Particle rCol F
+accessible field net/minecraft/client/particle/Particle gCol F
+accessible field net/minecraft/client/particle/Particle bCol F
+accessible field net/minecraft/client/particle/Particle alpha F
+
+accessible field net/minecraft/world/item/SpawnEggItem backgroundColor I
+mutable field net/minecraft/world/item/SpawnEggItem backgroundColor I
+accessible field net/minecraft/world/item/SpawnEggItem highlightColor I
+mutable field net/minecraft/world/item/SpawnEggItem highlightColor I
+
+accessible field net/minecraft/world/effect/MobEffect color I
+mutable field net/minecraft/world/effect/MobEffect color I
+
+accessible field net/minecraft/world/entity/animal/Sheep COLOR_BY_DYE Ljava/util/Map;
+mutable field net/minecraft/world/entity/animal/Sheep COLOR_BY_DYE Ljava/util/Map;
+
+accessible field net/minecraft/world/level/block/state/BlockBehaviour$BlockStateBase mapColor Lnet/minecraft/world/level/material/MapColor;
+mutable field net/minecraft/world/level/block/state/BlockBehaviour$BlockStateBase mapColor Lnet/minecraft/world/level/material/MapColor;
+
+accessible method net/minecraft/client/renderer/LightTexture calculateDarknessScale (Lnet/minecraft/world/entity/LivingEntity;FF)F
+accessible method net/minecraft/client/renderer/LightTexture notGamma (F)F
+accessible method net/minecraft/client/renderer/LightTexture getDarknessGamma (F)F
+
+
+accessible field net/minecraft/client/resources/model/ModelBakery ITEM_MODEL_GENERATOR Lnet/minecraft/client/renderer/block/model/ItemModelGenerator;
+
+accessible method net/minecraft/client/renderer/RenderType create (Ljava/lang/String;Lcom/mojang/blaze3d/vertex/VertexFormat;Lcom/mojang/blaze3d/vertex/VertexFormat$Mode;ILnet/minecraft/client/renderer/RenderType$CompositeState;)Lnet/minecraft/client/renderer/RenderType$CompositeRenderType;
+#ok
+
+
+
+
+accessible field net/minecraft/ChatFormatting color Ljava/lang/Integer;
+mutable field net/minecraft/ChatFormatting color Ljava/lang/Integer;
+
+accessible field net/minecraft/client/renderer/block/model/BakedQuad tintIndex I
+mutable field net/minecraft/client/renderer/block/model/BakedQuad tintIndex I
+
+accessible field net/minecraft/client/renderer/chunk/RenderChunkRegion level Lnet/minecraft/world/level/Level;
+
+accessible field net/minecraft/world/level/block/state/BlockBehaviour dynamicShape Z
+mutable field net/minecraft/world/level/block/state/BlockBehaviour dynamicShape Z
+
+# reg hacks
+accessible field net/minecraft/core/MappedRegistry byLocation Ljava/util/Map;
+accessible field net/minecraft/core/MappedRegistry byKey Ljava/util/Map;
+accessible field net/minecraft/core/MappedRegistry byValue Ljava/util/Map;
+accessible field net/minecraft/core/MappedRegistry byId Lit/unimi/dsi/fastutil/objects/ObjectList;
+accessible field net/minecraft/core/MappedRegistry toId Lit/unimi/dsi/fastutil/objects/Reference2IntMap;
+accessible field net/minecraft/core/MappedRegistry registrationInfos Ljava/util/Map;
+accessible field net/minecraft/core/MappedRegistry frozen Z
+
+
+accessible method net/minecraft/client/particle/ParticleEngine register (Lnet/minecraft/core/particles/ParticleType;Lnet/minecraft/client/particle/ParticleProvider;)V
+
+accessible method net/minecraft/world/level/biome/Biome getTemperature (Lnet/minecraft/core/BlockPos;)F
+
+accessible field net/minecraft/client/renderer/DimensionSpecialEffects cloudLevel F
+mutable field net/minecraft/client/renderer/DimensionSpecialEffects cloudLevel F
+accessible field net/minecraft/client/renderer/DimensionSpecialEffects hasGround Z
+mutable field net/minecraft/client/renderer/DimensionSpecialEffects hasGround Z
+accessible field net/minecraft/client/renderer/DimensionSpecialEffects skyType Lnet/minecraft/client/renderer/DimensionSpecialEffects$SkyType;
+mutable field net/minecraft/client/renderer/DimensionSpecialEffects skyType Lnet/minecraft/client/renderer/DimensionSpecialEffects$SkyType;
+accessible field net/minecraft/client/renderer/DimensionSpecialEffects forceBrightLightmap Z
+mutable field net/minecraft/client/renderer/DimensionSpecialEffects forceBrightLightmap Z
+accessible field net/minecraft/client/renderer/DimensionSpecialEffects constantAmbientLight Z
+mutable field net/minecraft/client/renderer/DimensionSpecialEffects constantAmbientLight Z
+
+accessible class net/minecraft/client/OptionInstance$ValueSet
+
+
+accessible field net/minecraft/world/item/alchemy/PotionContents BASE_POTION_COLOR I
+mutable field net/minecraft/world/item/alchemy/PotionContents BASE_POTION_COLOR I
+accessible field net/minecraft/client/Minecraft itemColors Lnet/minecraft/client/color/item/ItemColors;
+
+
+# freaking forge field to method...mutable
+accessible field net/minecraft/world/level/biome/BiomeSpecialEffects fogColor I
+mutable field net/minecraft/world/level/biome/BiomeSpecialEffects fogColor I
+accessible field net/minecraft/world/level/biome/BiomeSpecialEffects waterColor I
+mutable field net/minecraft/world/level/biome/BiomeSpecialEffects waterColor I
+accessible field net/minecraft/world/level/biome/BiomeSpecialEffects waterFogColor I
+mutable field net/minecraft/world/level/biome/BiomeSpecialEffects waterFogColor I
+accessible field net/minecraft/world/level/biome/BiomeSpecialEffects skyColor I
+mutable field net/minecraft/world/level/biome/BiomeSpecialEffects skyColor I
+
+accessible field net/minecraft/world/level/biome/BiomeSpecialEffects foliageColorOverride Ljava/util/Optional;
+mutable field net/minecraft/world/level/biome/BiomeSpecialEffects foliageColorOverride Ljava/util/Optional;
+accessible field net/minecraft/world/level/biome/BiomeSpecialEffects grassColorOverride Ljava/util/Optional;
+mutable field net/minecraft/world/level/biome/BiomeSpecialEffects grassColorOverride Ljava/util/Optional;
+accessible field net/minecraft/world/level/biome/BiomeSpecialEffects grassColorModifier Lnet/minecraft/world/level/biome/BiomeSpecialEffects$GrassColorModifier;
+mutable field net/minecraft/world/level/biome/BiomeSpecialEffects grassColorModifier Lnet/minecraft/world/level/biome/BiomeSpecialEffects$GrassColorModifier;
+accessible field net/minecraft/world/level/biome/BiomeSpecialEffects ambientParticleSettings Ljava/util/Optional;
+
+mutable field net/minecraft/world/level/biome/BiomeSpecialEffects ambientParticleSettings Ljava/util/Optional;
+accessible field net/minecraft/world/level/biome/BiomeSpecialEffects ambientLoopSoundEvent Ljava/util/Optional;
+mutable field net/minecraft/world/level/biome/BiomeSpecialEffects ambientLoopSoundEvent Ljava/util/Optional;
+accessible field net/minecraft/world/level/biome/BiomeSpecialEffects ambientMoodSettings Ljava/util/Optional;
+mutable field net/minecraft/world/level/biome/BiomeSpecialEffects ambientMoodSettings Ljava/util/Optional;
+
+accessible field net/minecraft/world/level/biome/BiomeSpecialEffects ambientAdditionsSettings Ljava/util/Optional;
+mutable field net/minecraft/world/level/biome/BiomeSpecialEffects ambientAdditionsSettings Ljava/util/Optional;
+accessible field net/minecraft/world/level/biome/BiomeSpecialEffects backgroundMusic Ljava/util/Optional;
+mutable field net/minecraft/world/level/biome/BiomeSpecialEffects backgroundMusic Ljava/util/Optional;
+
+
+# Post shader composition (PostShadersHelper)
+accessible field net/minecraft/client/renderer/GameRenderer postEffect Lnet/minecraft/client/renderer/PostChain;
+accessible field net/minecraft/client/renderer/GameRenderer effectActive Z
+accessible field net/minecraft/client/renderer/PostChain screenTarget Lcom/mojang/blaze3d/pipeline/RenderTarget;
+accessible field net/minecraft/client/renderer/PostChain time F
+accessible field net/minecraft/client/renderer/PostChain lastStamp F
+accessible field net/minecraft/client/renderer/PostChain customRenderTargets Ljava/util/Map;
+accessible field net/minecraft/client/renderer/PostChain fullSizedTargets Ljava/util/List;
+accessible field net/minecraft/client/renderer/PostChain passes Ljava/util/List;

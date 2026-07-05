@@ -1,0 +1,78 @@
+{
+  "mappings": {
+    "com/AdamNew/dynamicwaters/mixin/EntityMixin": {
+      "updateFluidHeightAndDoFluidPushing(Lnet/minecraft/tags/TagKey;D)Z": "Lnet/minecraft/world/entity/Entity;m_204031_(Lnet/minecraft/tags/TagKey;D)Z",
+      "tick": "Lnet/minecraft/world/entity/Entity;m_8119_()V"
+    },
+    "com/AdamNew/dynamicwaters/mixin/FlowingFluidMixin": {
+      "getFlow": "Lnet/minecraft/world/level/material/FlowingFluid;m_7000_(Lnet/minecraft/world/level/BlockGetter;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/level/material/FluidState;)Lnet/minecraft/world/phys/Vec3;"
+    },
+    "com/AdamNew/dynamicwaters/mixin/TreeFeatureMixin": {
+      "place": "Lnet/minecraft/world/level/levelgen/feature/TreeFeature;m_142674_(Lnet/minecraft/world/level/levelgen/feature/FeaturePlaceContext;)Z"
+    },
+    "com/AdamNew/dynamicwaters/mixin/StructureMixin": {
+      "generate": "Lnet/minecraft/world/level/levelgen/structure/Structure;m_226596_(Lnet/minecraft/core/RegistryAccess;Lnet/minecraft/world/level/chunk/ChunkGenerator;Lnet/minecraft/world/level/biome/BiomeSource;Lnet/minecraft/world/level/levelgen/RandomState;Lnet/minecraft/world/level/levelgen/structure/templatesystem/StructureTemplateManager;JLnet/minecraft/world/level/ChunkPos;ILnet/minecraft/world/level/LevelHeightAccessor;Ljava/util/function/Predicate;)Lnet/minecraft/world/level/levelgen/structure/StructureStart;"
+    },
+    "com/AdamNew/dynamicwaters/mixin/WaterParticleMixin": {
+      "animateTick": "Lnet/minecraft/world/level/block/Block;m_214162_(Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/world/level/Level;Lnet/minecraft/core/BlockPos;Lnet/minecraft/util/RandomSource;)V"
+    },
+    "com/AdamNew/dynamicwaters/mixin/WorldCarverMixin": {
+      "carveBlock": "Lnet/minecraft/world/level/levelgen/carver/WorldCarver;m_183633_(Lnet/minecraft/world/level/levelgen/carver/CarvingContext;Lnet/minecraft/world/level/levelgen/carver/CarverConfiguration;Lnet/minecraft/world/level/chunk/ChunkAccess;Ljava/util/function/Function;Lnet/minecraft/world/level/chunk/CarvingMask;Lnet/minecraft/core/BlockPos$MutableBlockPos;Lnet/minecraft/core/BlockPos$MutableBlockPos;Lnet/minecraft/world/level/levelgen/Aquifer;Lorg/apache/commons/lang3/mutable/MutableBoolean;)Z"
+    },
+    "com/AdamNew/dynamicwaters/mixin/CanyonCarverMixin": {
+      "carve": "Lnet/minecraft/world/level/levelgen/carver/CanyonWorldCarver;m_213788_(Lnet/minecraft/world/level/levelgen/carver/CarvingContext;Lnet/minecraft/world/level/levelgen/carver/CanyonCarverConfiguration;Lnet/minecraft/world/level/chunk/ChunkAccess;Ljava/util/function/Function;Lnet/minecraft/util/RandomSource;Lnet/minecraft/world/level/levelgen/Aquifer;Lnet/minecraft/world/level/ChunkPos;Lnet/minecraft/world/level/chunk/CarvingMask;)Z"
+    },
+    "com/AdamNew/dynamicwaters/mixin/NoiseChunkGeneratorMixin": {
+      "buildSurface": "Lnet/minecraft/world/level/levelgen/NoiseBasedChunkGenerator;m_214194_(Lnet/minecraft/server/level/WorldGenRegion;Lnet/minecraft/world/level/StructureManager;Lnet/minecraft/world/level/levelgen/RandomState;Lnet/minecraft/world/level/chunk/ChunkAccess;)V",
+      "applyCarvers": "Lnet/minecraft/world/level/levelgen/NoiseBasedChunkGenerator;m_213679_(Lnet/minecraft/server/level/WorldGenRegion;JLnet/minecraft/world/level/levelgen/RandomState;Lnet/minecraft/world/level/biome/BiomeManager;Lnet/minecraft/world/level/StructureManager;Lnet/minecraft/world/level/chunk/ChunkAccess;Lnet/minecraft/world/level/levelgen/GenerationStep$Carving;)V"
+    },
+    "com/AdamNew/dynamicwaters/mixin/LivingEntityMixin": {
+      "tick": "Lnet/minecraft/world/entity/LivingEntity;m_8119_()V"
+    },
+    "com/AdamNew/dynamicwaters/mixin/ItemEntityMixin": {
+      "tick": "Lnet/minecraft/world/entity/item/ItemEntity;m_8119_()V"
+    },
+    "com/AdamNew/dynamicwaters/mixin/NoiseGeneratorSettingsMixin": {
+      "noiseRouter": "Lnet/minecraft/world/level/levelgen/NoiseGeneratorSettings;f_209353_()Lnet/minecraft/world/level/levelgen/NoiseRouter;"
+    }
+  },
+  "data": {
+    "searge": {
+      "com/AdamNew/dynamicwaters/mixin/EntityMixin": {
+        "updateFluidHeightAndDoFluidPushing(Lnet/minecraft/tags/TagKey;D)Z": "Lnet/minecraft/world/entity/Entity;m_204031_(Lnet/minecraft/tags/TagKey;D)Z",
+        "tick": "Lnet/minecraft/world/entity/Entity;m_8119_()V"
+      },
+      "com/AdamNew/dynamicwaters/mixin/FlowingFluidMixin": {
+        "getFlow": "Lnet/minecraft/world/level/material/FlowingFluid;m_7000_(Lnet/minecraft/world/level/BlockGetter;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/level/material/FluidState;)Lnet/minecraft/world/phys/Vec3;"
+      },
+      "com/AdamNew/dynamicwaters/mixin/TreeFeatureMixin": {
+        "place": "Lnet/minecraft/world/level/levelgen/feature/TreeFeature;m_142674_(Lnet/minecraft/world/level/levelgen/feature/FeaturePlaceContext;)Z"
+      },
+      "com/AdamNew/dynamicwaters/mixin/StructureMixin": {
+        "generate": "Lnet/minecraft/world/level/levelgen/structure/Structure;m_226596_(Lnet/minecraft/core/RegistryAccess;Lnet/minecraft/world/level/chunk/ChunkGenerator;Lnet/minecraft/world/level/biome/BiomeSource;Lnet/minecraft/world/level/levelgen/RandomState;Lnet/minecraft/world/level/levelgen/structure/templatesystem/StructureTemplateManager;JLnet/minecraft/world/level/ChunkPos;ILnet/minecraft/world/level/LevelHeightAccessor;Ljava/util/function/Predicate;)Lnet/minecraft/world/level/levelgen/structure/StructureStart;"
+      },
+      "com/AdamNew/dynamicwaters/mixin/WaterParticleMixin": {
+        "animateTick": "Lnet/minecraft/world/level/block/Block;m_214162_(Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/world/level/Level;Lnet/minecraft/core/BlockPos;Lnet/minecraft/util/RandomSource;)V"
+      },
+      "com/AdamNew/dynamicwaters/mixin/WorldCarverMixin": {
+        "carveBlock": "Lnet/minecraft/world/level/levelgen/carver/WorldCarver;m_183633_(Lnet/minecraft/world/level/levelgen/carver/CarvingContext;Lnet/minecraft/world/level/levelgen/carver/CarverConfiguration;Lnet/minecraft/world/level/chunk/ChunkAccess;Ljava/util/function/Function;Lnet/minecraft/world/level/chunk/CarvingMask;Lnet/minecraft/core/BlockPos$MutableBlockPos;Lnet/minecraft/core/BlockPos$MutableBlockPos;Lnet/minecraft/world/level/levelgen/Aquifer;Lorg/apache/commons/lang3/mutable/MutableBoolean;)Z"
+      },
+      "com/AdamNew/dynamicwaters/mixin/CanyonCarverMixin": {
+        "carve": "Lnet/minecraft/world/level/levelgen/carver/CanyonWorldCarver;m_213788_(Lnet/minecraft/world/level/levelgen/carver/CarvingContext;Lnet/minecraft/world/level/levelgen/carver/CanyonCarverConfiguration;Lnet/minecraft/world/level/chunk/ChunkAccess;Ljava/util/function/Function;Lnet/minecraft/util/RandomSource;Lnet/minecraft/world/level/levelgen/Aquifer;Lnet/minecraft/world/level/ChunkPos;Lnet/minecraft/world/level/chunk/CarvingMask;)Z"
+      },
+      "com/AdamNew/dynamicwaters/mixin/NoiseChunkGeneratorMixin": {
+        "buildSurface": "Lnet/minecraft/world/level/levelgen/NoiseBasedChunkGenerator;m_214194_(Lnet/minecraft/server/level/WorldGenRegion;Lnet/minecraft/world/level/StructureManager;Lnet/minecraft/world/level/levelgen/RandomState;Lnet/minecraft/world/level/chunk/ChunkAccess;)V",
+        "applyCarvers": "Lnet/minecraft/world/level/levelgen/NoiseBasedChunkGenerator;m_213679_(Lnet/minecraft/server/level/WorldGenRegion;JLnet/minecraft/world/level/levelgen/RandomState;Lnet/minecraft/world/level/biome/BiomeManager;Lnet/minecraft/world/level/StructureManager;Lnet/minecraft/world/level/chunk/ChunkAccess;Lnet/minecraft/world/level/levelgen/GenerationStep$Carving;)V"
+      },
+      "com/AdamNew/dynamicwaters/mixin/LivingEntityMixin": {
+        "tick": "Lnet/minecraft/world/entity/LivingEntity;m_8119_()V"
+      },
+      "com/AdamNew/dynamicwaters/mixin/ItemEntityMixin": {
+        "tick": "Lnet/minecraft/world/entity/item/ItemEntity;m_8119_()V"
+      },
+      "com/AdamNew/dynamicwaters/mixin/NoiseGeneratorSettingsMixin": {
+        "noiseRouter": "Lnet/minecraft/world/level/levelgen/NoiseGeneratorSettings;f_209353_()Lnet/minecraft/world/level/levelgen/NoiseRouter;"
+      }
+    }
+  }
+}

@@ -1,0 +1,140 @@
+# VFX+ patched configs
+
+<!-- tags: patch-notes, polytone, vfx-plus, resourcepack, particles, shaders, visual-effects -->
+
+These are copied configs patched to avoid duplicating effects already provided by the Visual Effects Plus resource pack through Polytone. Original Prism Launcher configs were not modified.
+
+Main overlap removed:
+- custom rain/snow/weather particles
+- water splashes, ripples, bubbles, waterfalls, caustic-like water effects
+- cave dust, running/falling dust, sand/dust ambience
+- leaf particles and leaf landing effects
+- fire, torch, lantern, campfire, furnace, lava sparks/smoke/steam overlaps
+- explosion smoke/sparks/splash overlaps
+- fireflies, pollen/sculk ambient particles, biome rain recolor
+- redstone/glowstone/amethyst/sculk/end portal decorative particles already covered by VFX+
+
+Subtle Effects optimization applied:
+- particleRenderDistance 5 -> 4
+- biomeParticlesRadius 32 -> 24
+- force-spawn waterfall particles disabled with waterfall systems off
+
+Changed settings:
+- effectual.json: waterDrip: true -> false
+- effectual.json: steamEffect: true -> false
+- effectual.json: blockPlaceEffect: true -> false
+- effectual.json: fireImprovements: true -> false
+- effectual.json: campfireImprovements: true -> false
+- effectual.json: torchImprovements: true -> false
+- effectual.json: lanternImprovements: true -> false
+- effectual.json: fireEntitySparks: true -> false
+- effectual.json: furnaceSparks: true -> false
+- effectual.json: cauldronFillEffect: true -> false
+- effectual.json: caveDust: true -> false
+- effectual.json: runDust: true -> false
+- eg_particle_interactions_config.json: underwaterBubbles_onBreak: true -> false
+- eg_particle_interactions_config.json: underwaterBubbles_onPlace: true -> false
+- eg_particle_interactions_config.json: snowflake_enabled: true -> false
+- eg_particle_interactions_config.json: cherryPetal_enabled: true -> false
+- eg_particle_interactions_config.json: azaleaLeaf_enabled: true -> false
+- eg_particle_interactions_config.json: floweringAzaleaLeaf_enabled: true -> false
+- eg_particle_interactions_config.json: tintedLeaves_enabled: true -> false
+- eg_particle_interactions_config.json: dust_enabled: true -> false
+- eg_particle_interactions_config.json: campfireSpark_enabled: true -> false
+- eg_particle_interactions_config.json: fireSpark_enabled: true -> false
+- eg_particle_interactions_config.json: tintedWaterSplash_onPlace: true -> false
+- eg_particle_interactions_config.json: lavaSplash_onPlace: true -> false
+- eg_particle_interactions_config.json: genericSplash_onPlace: true -> false
+- eg_particle_interactions_config.json: flintAndSteelSpark_onUse: true -> false
+- eg_particle_interactions_config.json: fireCharge_onUse: true -> false
+- subtle_effects/blocks.toml: redstoneBlockDust: true -> false
+- subtle_effects/blocks.toml: glowstoneBlockDust: true -> false
+- subtle_effects/blocks.toml: replaceEndPortalSmoke: true -> false
+- subtle_effects/blocks.toml: endPortalParticles: true -> false
+- subtle_effects/blocks.toml: leavesDecayEffects: true -> false
+- subtle_effects/blocks.toml: amethystSparkleDisplayType: "ON" -> "OFF"
+- subtle_effects/blocks.toml: sculkBlockSculkDust: true -> false
+- subtle_effects/blocks.toml: sculkVeinSculkDust: true -> false
+- subtle_effects/blocks.toml: sculkShriekerDestroySouls: true -> false
+- subtle_effects/blocks.toml: sculkCatalystDestroySouls: true -> false
+- subtle_effects/blocks.toml: replacePowderSnowFlakes: true -> false
+- subtle_effects/blocks.toml: lavaCauldronEffects: true -> false
+- subtle_effects/blocks.toml: endPortalFrameParticlesDisplayType: "SMOKE" -> "OFF"
+- subtle_effects/blocks.toml: endPortalFrameParticlesDensity: 1.0 -> 0.0
+- subtle_effects/blocks.toml: rainWaterRipples: true -> false
+- subtle_effects/blocks.toml: rainWaterRipplesDensity: 0.35 -> 0.0
+- subtle_effects/blocks.toml: underwaterBlockBreakBubbles: true -> false
+- subtle_effects/blocks.toml: rainIncreasesLeavesSpawningParticles: true -> false
+- subtle_effects/blocks.toml: furnaceSparks: true -> false
+- subtle_effects/blocks.toml: fireSparks: true -> false
+- subtle_effects/blocks.toml: campfireSparks: true -> false
+- subtle_effects/blocks.toml: torchSparks: true -> false
+- subtle_effects/blocks.toml: lanternSparksDensity: 5 -> 0
+- subtle_effects/blocks.toml: lavaSparksDisplayType: "ON" -> "OFF"
+- subtle_effects/blocks.toml: lavaSparksDensity: 1.0 -> 0.0
+- subtle_effects/blocks.toml: furnaceSmoke: true -> false
+- subtle_effects/blocks.toml: fireSmoke: true -> false
+- subtle_effects/blocks.toml: torchSmoke: true -> false
+- subtle_effects/blocks.toml: campfireDowseSmoke: true -> false
+- subtle_effects/blocks.toml: lavaFizzSteam: true -> false
+- subtle_effects/blocks.toml: replaceCampfireFoodSmoke: true -> false
+- subtle_effects/blocks.toml: replaceRainEvaporationSteam: true -> false
+- subtle_effects/blocks.toml: lavaCauldronsEvaporateRain: true -> false
+- subtle_effects/blocks.toml: whileFallingDust: true -> false
+- subtle_effects/blocks.toml: onLandDust: true -> false
+- subtle_effects/blocks.toml: weakSupportDust: true -> false
+- subtle_effects/blocks.toml: replaceDustWithBubblesUnderwater: true -> false
+- subtle_effects/entities.toml: replaceBlazeSmoke: true -> false
+- subtle_effects/entities.toml: underwaterEntityPoofBubbles: true -> false
+- subtle_effects/entities.toml: magmaCubeLandSparks: true -> false
+- subtle_effects/entities.toml: playerFell: true -> false
+- subtle_effects/entities.toml: mobFell: true -> false
+- subtle_effects/entities.toml: landMaceAttack: true -> false
+- subtle_effects/entities.toml: playerRunning: true -> false
+- subtle_effects/entities.toml: mobRunning: true -> false
+- subtle_effects/entities.toml: tntUpdateSmoke: true -> false
+- subtle_effects/entities.toml: tntFlamesDensity: 1 -> 0
+- subtle_effects/entities.toml: tntSparks: true -> false
+- subtle_effects/entities.toml: creeperSmoke: "UPDATED" -> "OFF"
+- subtle_effects/entities.toml: creeperSparks: true -> false
+- subtle_effects/entities.toml: splashEffects: true -> false
+- subtle_effects/entities.toml: splashRipples: true -> false
+- subtle_effects/entities.toml: splashDroplets: true -> false
+- subtle_effects/entities.toml: splashDropletSounds: true -> false
+- subtle_effects/entities.toml: waterSplashBubbles: true -> false
+- subtle_effects/entities.toml: explosionsCauseSplashes: true -> false
+- subtle_effects/entities.toml: secondarySplash: true -> false
+- subtle_effects/entities.toml: secondarySplashRipples: true -> false
+- subtle_effects/environment.toml: biomeColorRain: true -> false
+- subtle_effects/environment.toml: biomeParticlesRadius: 32 -> 24
+- subtle_effects/environment.toml: mushroomSporeDensity: 10 -> 0
+- subtle_effects/environment.toml: pollenDensity: 50 -> 0
+- subtle_effects/environment.toml: sculkDustDensity: 5 -> 0
+- subtle_effects/environment.toml: firefliesEnabled: true -> false
+- subtle_effects/environment.toml: waterfallsEnabled: true -> false
+- subtle_effects/environment.toml: smallWaterfallsEnabled: true -> false
+- subtle_effects/environment.toml: mediumWaterfallParticleDensity: 1.0 -> 0.0
+- subtle_effects/environment.toml: forceSpawnMediumWaterfallParticles: true -> false
+- subtle_effects/environment.toml: largeWaterfallsEnabled: true -> false
+- subtle_effects/environment.toml: largeWaterfallParticleDensity: 1.0 -> 0.0
+- subtle_effects/environment.toml: forceSpawnLargeWaterfallParticles: true -> false
+- subtle_effects/general.toml: particleRenderDistance: 5 -> 4
+- subtle_effects/general.toml: glowingLavaDrops: true -> false
+- subtle_effects/general.toml: fluidDropsEvaporate: true -> false
+- subtle_effects/general.toml: dropLandInFluidRipples: true -> false
+- subtle_effects/general.toml: lavaSparkSmoke: true -> false
+- subtle_effects/general.toml: poppingBubbles: true -> false
+- subtle_effects/general.toml: leavesLandOnGround: true -> false
+- subtle_effects/general.toml: leavesLandOnWater: true -> false
+- subtle_effects/general.toml: leavesLandingOnWaterRipples: true -> false
+- subtle_effects/general.toml: leavesLandingOnWaterKeepMomentum: true -> false
+- subtle_effects/general.toml: rainIncreasesLeavesMovementSpeed: true -> false
+- subtle_effects/general.toml: staticFlameBrightness: true -> false
+- subtle_effects/items.toml: flintAndSteelParticles: true -> false
+- subtle_effects/items.toml: waterEvaporateFromBucketSteam: true -> false
+- subtle_effects/items.toml: fluidBucketUseParticles: true -> false
+- subtle_effects/items.toml: powderSnowBucketUseParticles: true -> false
+- subtle_effects/items.toml: snowballPoofsHaveSnowflakes: true -> false
+
+Additional change:
+- subtle_effects/items.toml: disabled item rarity dropped-item glow/particles: particlesDisplayType = "OFF", useItemBorder = false, particleDensity = 0.0.

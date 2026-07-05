@@ -1,0 +1,10 @@
+﻿{
+    "pack":  {
+                 "pack_format":  15,
+                 "description":  "VFX+ split: falling leaves and leaf break particles",
+                 "supported_formats":  {
+                                           "min_inclusive":  15,
+                                           "max_inclusive":  99
+                                       }
+             }
+}

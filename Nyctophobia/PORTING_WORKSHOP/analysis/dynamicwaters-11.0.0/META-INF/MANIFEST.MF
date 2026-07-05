@@ -1,0 +1,10 @@
+Manifest-Version: 1.0
+Specification-Title: dynamicwaters
+Specification-Vendor: AdamNew
+Specification-Version: 1
+Implementation-Title: forge-1.20.1-47.4.10-mdk
+Implementation-Version: 11.0.0
+Implementation-Vendor: AdamNew
+Implementation-Timestamp: 2026-06-28T18:59:12+0200
+MixinConfigs: dynamicwaters.mixins.json
+

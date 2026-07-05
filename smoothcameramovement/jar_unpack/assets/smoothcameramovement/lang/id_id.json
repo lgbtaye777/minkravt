@@ -1,0 +1,12 @@
+{
+  "key.smoothcameramovement.toggle": "Toggle kamera halus",
+  "message.smoothcameramovement.toggle": "Kamera halus",
+  "message.smoothcameramovement.enabled": "Diaktifkan",
+  "message.smoothcameramovement.disabled": "Dengan disabilitas",
+  "smoothcameramovement.settings.title": "Pengaturan kamera yang halus",
+  "smoothcameramovement.settings.smoothingFactor": "Faktor perataan: %s",
+  "smoothcameramovement.settings.baseSensitivity": "Sensitivitas dasar: %s",
+  "smoothcameramovement.settings.disableInThirdPerson": "Nonaktifkan orang ketiga: %s",
+  "key.smoothcameramovement.settings": "Buka pengaturan kamera",
+  "key.categories.smoothcameramovement": "Gerakan kamera yang halus"
+}

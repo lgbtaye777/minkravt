@@ -1,0 +1,13 @@
+Manifest-Version: 1.0
+Specification-Title: Leaves Be Gone
+Specification-Version: 21.1.1
+Specification-Vendor: Fuzs
+Implementation-Title: Leaves Be Gone
+Implementation-Version: 21.1.1
+Implementation-Vendor: Fuzs
+Implementation-Timestamp: 2026-05-04T08:22:32+0200
+Implementation-Timestamp-Milli: 1777875752747
+Implementation-URL: https://github.com/Fuzss/leavesbegone
+Built-On-Java: 21.0.7+6-LTS (Amazon.com Inc.)
+Built-On-Minecraft: 1.21.1
+

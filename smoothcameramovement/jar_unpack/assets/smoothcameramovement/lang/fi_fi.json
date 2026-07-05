@@ -1,0 +1,12 @@
+{
+  "key.smoothcameramovement.toggle": "Vaihda sileä kamera",
+  "message.smoothcameramovement.toggle": "Sileä kamera",
+  "message.smoothcameramovement.enabled": "Poistettu",
+  "message.smoothcameramovement.disabled": "Disabled",
+  "smoothcameramovement.settings.title": "Sileä kamera -asetukset",
+  "smoothcameramovement.settings.smoothingFactor": "Tasoituskerroin: %s",
+  "smoothcameramovement.settings.baseSensitivity": "Perusherkkyys: %s",
+  "smoothcameramovement.settings.disableInThirdPerson": "Poista käytöstä kolmannessa henkilössä: %s",
+  "key.smoothcameramovement.settings": "Avaa kamera -asetukset",
+  "key.categories.smoothcameramovement": "Sileä kameran liike"
+}

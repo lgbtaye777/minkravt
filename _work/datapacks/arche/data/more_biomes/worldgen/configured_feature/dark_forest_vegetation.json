@@ -1,0 +1,74 @@
+{
+  "type": "minecraft:simple_block",
+  "config": {
+    "to_place": {
+      "type": "minecraft:weighted_state_provider",
+      "entries": [
+        {
+          "data": {
+            "Name": "minecraft:moss_carpet",
+            "Properties": {
+              "bottom": "true",
+              "east": "none",
+              "north": "none",
+              "south": "none",
+              "west": "none"
+            }
+          },
+          "weight": 10
+        },
+        {
+          "data": {
+            "Name": "minecraft:short_grass"
+          },
+          "weight": 25
+        },
+        {
+          "data": {
+            "Name": "minecraft:poppy"
+          },
+          "weight": 4
+        },
+        {
+          "data": {
+            "Name": "minecraft:fern"
+          },
+          "weight": 5
+        },
+        {
+          "data": {
+            "Name": "minecraft:azalea"
+          },
+          "weight": 2
+        },
+        {
+          "data": {
+            "Name": "minecraft:red_tulip"
+          },
+          "weight": 3
+        },
+        {
+          "data": {
+            "Name": "minecraft:oxeye_daisy"
+          },
+          "weight": 3
+        },
+        {
+          "data": {
+            "Name": "minecraft:tall_grass",
+            "Properties": {
+              "half": "lower"
+            }
+          },
+          "weight": 7
+        },
+        {
+          "weight": 3,
+          "data": {
+            "Name": "minecraft:dark_oak_leaves"
+          }
+        }
+      ]
+    }
+  }
+}

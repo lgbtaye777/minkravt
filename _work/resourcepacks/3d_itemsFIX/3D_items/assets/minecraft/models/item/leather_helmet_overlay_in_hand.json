@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/helmet_in_hand",
+  "textures": {
+    "1": "item/leather_helmet_overlay_in_hand",
+    "particle": "item/leather_helmet_overlay"
+  }
+}

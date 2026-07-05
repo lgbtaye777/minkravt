@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "web_orientation_fix",
+  "version": "${version}",
+  "name": "Web Orientation Fix",
+  "description": "Makes Web mod spider webs choose a better orientation when generated, replaced, or shot onto ceilings.",
+  "authors": [
+    "godbless"
+  ],
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "dev.godbless.weborientationfix.WebOrientationFix"
+    ]
+  },
+  "mixins": [
+    "web_orientation_fix.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.14",
+    "minecraft": "1.21.1",
+    "web": "*"
+  }
+}

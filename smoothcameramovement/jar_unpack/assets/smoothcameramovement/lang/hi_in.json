@@ -1,0 +1,12 @@
+{
+  "key.smoothcameramovement.toggle": "चिकनी कैमरा टॉगल करें",
+  "message.smoothcameramovement.toggle": "चिकनी कैमरा",
+  "message.smoothcameramovement.enabled": "सक्रिय",
+  "message.smoothcameramovement.disabled": "अक्षम",
+  "smoothcameramovement.settings.title": "चिकनी कैमरा सेटिंग्स",
+  "smoothcameramovement.settings.smoothingFactor": "चौरसाई फैक्टर: %s",
+  "smoothcameramovement.settings.baseSensitivity": "आधार संवेदनशीलता: %s",
+  "smoothcameramovement.settings.disableInThirdPerson": "तीसरे व्यक्ति में अक्षम करें: %s",
+  "key.smoothcameramovement.settings": "कैमरा सेटिंग्स खोलें",
+  "key.categories.smoothcameramovement": "चिकनी कैमरा आंदोलन"
+}

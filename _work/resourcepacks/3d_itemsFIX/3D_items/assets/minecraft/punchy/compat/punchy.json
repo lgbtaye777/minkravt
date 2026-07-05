@@ -1,0 +1,1368 @@
+{
+  "customGroups": [
+    {
+      "name": "HELMET",
+      "items": [
+        "minecraft:leather_helmet",
+        "minecraft:chainmail_helmet",
+        "minecraft:copper_helmet",
+        "minecraft:iron_helmet",
+        "minecraft:golden_helmet",
+        "minecraft:diamond_helmet",
+        "minecraft:netherite_helmet",
+        "minecraft:turtle_helmet"
+      ]
+    },
+    {
+      "name": "CHESTPLATE",
+      "items": [
+        "minecraft:leather_chestplate",
+        "minecraft:chainmail_chestplate",
+        "minecraft:copper_chestplate",
+        "minecraft:iron_chestplate",
+        "minecraft:golden_chestplate",
+        "minecraft:diamond_chestplate",
+        "minecraft:netherite_chestplate",
+        "minecraft:elytra"
+      ]
+    },
+    {
+      "name": "LEGGINGS",
+      "items": [
+        "minecraft:leather_leggings",
+        "minecraft:chainmail_leggings",
+        "minecraft:copper_leggings",
+        "minecraft:iron_leggings",
+        "minecraft:golden_leggings",
+        "minecraft:diamond_leggings",
+        "minecraft:netherite_leggings"
+      ]
+    },
+    {
+      "name": "BOOTS",
+      "items": [
+        "minecraft:leather_boots",
+        "minecraft:chainmail_boots",
+        "minecraft:copper_boots",
+        "minecraft:iron_boots",
+        "minecraft:golden_boots",
+        "minecraft:diamond_boots",
+        "minecraft:netherite_boots"
+      ]
+    },
+    {
+      "name": "BUCKET",
+      "items": []
+    },
+    {
+      "name": "DISC",
+      "items": [
+        "minecraft:music_disc_13",
+        "minecraft:music_disc_cat",
+        "minecraft:music_disc_blocks",
+        "minecraft:music_disc_chirp",
+        "minecraft:music_disc_far",
+        "minecraft:music_disc_mall",
+        "minecraft:music_disc_mellohi",
+        "minecraft:music_disc_stal",
+        "minecraft:music_disc_strad",
+        "minecraft:music_disc_ward",
+        "minecraft:music_disc_11",
+        "minecraft:music_disc_wait",
+        "minecraft:music_disc_otherside",
+        "minecraft:music_disc_5",
+        "minecraft:music_disc_creator",
+        "minecraft:music_disc_creator_music_box",
+        "minecraft:music_disc_pigstep",
+        "minecraft:music_disc_tears",
+        "minecraft:music_disc_relic",
+        "minecraft:disc_fragment_5",
+        "minecraft:music_disc_lava_chicken",
+        "minecraft:music_disc_precipice"
+      ]
+    },
+    {
+      "name": "HORSE_ARMOR",
+      "items": [
+        "minecraft:netherite_horse_armor",
+        "minecraft:diamond_horse_armor",
+        "minecraft:golden_horse_armor",
+        "minecraft:iron_horse_armor",
+        "minecraft:copper_horse_armor",
+        "minecraft:leather_horse_armor"
+      ]
+    },
+    {
+      "name": "INGOT",
+      "items": [
+        "minecraft:netherite_ingot",
+        "minecraft:gold_ingot",
+        "minecraft:iron_ingot",
+        "minecraft:copper_ingot",
+        "minecraft:brick",
+        "minecraft:nether_brick",
+        "minecraft:resin_brick"
+      ]
+    },
+    {
+      "name": "BANNER_PATTERN",
+      "items": [
+        "minecraft:skull_banner_pattern",
+        "minecraft:piglin_banner_pattern",
+        "minecraft:mojang_banner_pattern",
+        "minecraft:guster_banner_pattern",
+        "minecraft:globe_banner_pattern",
+        "minecraft:flow_banner_pattern",
+        "minecraft:flower_banner_pattern",
+        "minecraft:field_masoned_banner_pattern",
+        "minecraft:creeper_banner_pattern",
+        "minecraft:bordure_indented_banner_pattern"
+      ]
+    },
+    {
+      "name": "ROD",
+      "items": [
+        "minecraft:stick",
+        "minecraft:debug_stick",
+        "minecraft:bone",
+        "minecraft:blaze_rod",
+        "minecraft:breeze_rod"
+      ]
+    },
+    {
+      "name": "HARNESS",
+      "items": [
+        "minecraft:red_harness",
+        "minecraft:orange_harness",
+        "minecraft:yellow_harness",
+        "minecraft:lime_harness",
+        "minecraft:green_harness",
+        "minecraft:cyan_harness",
+        "minecraft:blue_harness",
+        "minecraft:purple_harness",
+        "minecraft:magenta_harness",
+        "minecraft:pink_harness",
+        "minecraft:brown_harness",
+        "minecraft:black_harness",
+        "minecraft:gray_harness",
+        "minecraft:light_gray_harness",
+        "minecraft:white_harness"
+      ]
+    },
+    {
+      "name": "BALL",
+      "items": [
+        "minecraft:ender_eye",
+        "minecraft:ender_pearl",
+        "minecraft:fire_charge",
+        "minecraft:heart_of_the_sea",
+        "minecraft:snowball",
+        "minecraft:clay_ball",
+        "minecraft:slime_ball",
+        "minecraft:pufferfish",
+        "minecraft:chorus_fruit",
+        "minecraft:popped_chorus_fruit",
+        "minecraft:potato",
+        "minecraft:baked_potato",
+        "minecraft:poisonous_potato",
+        "minecraft:apple",
+        "minecraft:golden_apple",
+        "minecraft:enchanted_golden_apple"
+      ]
+    },
+    {
+      "name": "BOTTLE",
+      "items": [
+        "minecraft:glass_bottle"
+      ]
+    },
+    {
+      "name": "FISH",
+      "items": [
+        "minecraft:salmon",
+        "minecraft:cooked_salmon",
+        "minecraft:cod",
+        "minecraft:cooked_cod",
+        "minecraft:tropical_fish"
+      ]
+    },
+    {
+      "name": "DUST",
+      "items": [
+        "minecraft:redstone",
+        "minecraft:gunpowder",
+        "minecraft:glowstone_dust",
+        "minecraft:sugar",
+        "minecraft:blaze_powder",
+        "minecraft:bone_meal"
+      ]
+    },
+    {
+      "name": "ARROW",
+      "items": [
+        "minecraft:arrow",
+        "minecraft:tipped_arrow",
+        "minecraft:spectral_arrow"
+      ]
+    }
+  ],
+  "item": {
+    "HELMET": {
+      "transforms": {
+        "right": {
+          "scale": 1.0,
+          "offX": 0.015000105,
+          "offY": -0.22727275,
+          "offZ": 0.47727275,
+          "rotX": 69.999985,
+          "rotY": 170.0,
+          "rotZ": -53.850006,
+          "pivotX": 0.0,
+          "pivotY": 0.0,
+          "pivotZ": 0.0
+        },
+        "left": {
+          "scale": 1.0,
+          "offX": -0.015000105,
+          "offY": -0.22727275,
+          "offZ": 0.47727275,
+          "rotX": 69.999985,
+          "rotY": -170.0,
+          "rotZ": 53.850006,
+          "pivotX": -0.0,
+          "pivotY": 0.0,
+          "pivotZ": 0.0
+        }
+      }
+    },
+    "CHESTPLATE": {
+      "armKind": "CHESTPLATE",
+      "transforms": {
+        "right": {
+          "scale": 1.0,
+          "offX": 0.0,
+          "offY": 0.008,
+          "offZ": 0.008,
+          "rotX": 0.0,
+          "rotY": 90.0,
+          "rotZ": -90.0,
+          "pivotX": 0.0,
+          "pivotY": 0.0,
+          "pivotZ": 0.0
+        },
+        "left": {
+          "scale": 1.0,
+          "offX": -0.0,
+          "offY": 0.008,
+          "offZ": 0.008,
+          "rotX": 0.0,
+          "rotY": -90.0,
+          "rotZ": 90.0,
+          "pivotX": -0.0,
+          "pivotY": 0.0,
+          "pivotZ": 0.0
+        }
+      },
+      "armTransforms": {
+        "right": {
+          "scale": 1.0,
+          "offX": 0.0,
+          "offY": -0.35,
+          "offZ": 0.0,
+          "rotX": 0.0,
+          "rotY": -90.0,
+          "rotZ": 0.0,
+          "pivotX": 0.0,
+          "pivotY": 0.0,
+          "pivotZ": 0.0
+        },
+        "left": {
+          "scale": 1.0,
+          "offX": -0.0,
+          "offY": -0.35,
+          "offZ": 0.0,
+          "rotX": 0.0,
+          "rotY": 90.0,
+          "rotZ": -0.0,
+          "pivotX": 0.0,
+          "pivotY": 0.0,
+          "pivotZ": 0.0
+        }
+      }
+    },
+    "LEGGINGS": {
+      "armKind": "LEGGINGS",
+      "transforms": {
+        "right": {
+          "scale": 1.0,
+          "offX": 0.0,
+          "offY": 0.008,
+          "offZ": 0.008,
+          "rotX": 0.0,
+          "rotY": 90.0,
+          "rotZ": -90.0,
+          "pivotX": 0.0,
+          "pivotY": 0.0,
+          "pivotZ": 0.0
+        },
+        "left": {
+          "scale": 1.0,
+          "offX": -0.0,
+          "offY": 0.008,
+          "offZ": 0.008,
+          "rotX": 0.0,
+          "rotY": -90.0,
+          "rotZ": 90.0,
+          "pivotX": -0.0,
+          "pivotY": 0.0,
+          "pivotZ": 0.0
+        }
+      },
+      "armTransforms": {
+        "right": {
+          "scale": 1.0,
+          "offX": 0.0,
+          "offY": -0.35,
+          "offZ": 0.0,
+          "rotX": 0.0,
+          "rotY": -90.0,
+          "rotZ": 0.0,
+          "pivotX": 0.0,
+          "pivotY": 0.0,
+          "pivotZ": 0.0
+        },
+        "left": {
+          "scale": 1.0,
+          "offX": -0.0,
+          "offY": -0.35,
+          "offZ": 0.0,
+          "rotX": 0.0,
+          "rotY": 90.0,
+          "rotZ": -0.0,
+          "pivotX": 0.0,
+          "pivotY": 0.0,
+          "pivotZ": 0.0
+        }
+      }
+    },
+    "BOOTS": {
+      "transforms": {
+        "right": {
+          "scale": 1.0,
+          "offX": 0.0,
+          "offY": -0.12878788,
+          "offZ": 0.55303025,
+          "rotX": 72.27272,
+          "rotY": 180.0,
+          "rotZ": 0.0,
+          "pivotX": 0.0,
+          "pivotY": 0.0,
+          "pivotZ": 0.0
+        },
+        "left": {
+          "scale": 1.0,
+          "offX": -0.0,
+          "offY": -0.12878788,
+          "offZ": 0.55303025,
+          "rotX": 72.27272,
+          "rotY": -180.0,
+          "rotZ": -0.0,
+          "pivotX": -0.0,
+          "pivotY": 0.0,
+          "pivotZ": 0.0
+        }
+      }
+    },
+    "INGOT": {
+      "transforms": {
+        "right": {
+          "scale": 1.0,
+          "offX": 0.0,
+          "offY": 0.01,
+          "offZ": 0.02,
+          "rotX": 0.0,
+          "rotY": 0.0,
+          "rotZ": 0.0,
+          "pivotX": 0.0,
+          "pivotY": 0.0,
+          "pivotZ": 0.0
+        },
+        "left": {
+          "scale": 1.0,
+          "offX": 0.0,
+          "offY": 0.01,
+          "offZ": 0.02,
+          "rotX": 0.0,
+          "rotY": 0.0,
+          "rotZ": 0.0,
+          "pivotX": 0.0,
+          "pivotY": 0.0,
+          "pivotZ": 0.0
+        }
+      }
+    },
+    "INGREDIENT": {
+      "transforms": {
+        "right": {
+          "scale": 1.0,
+          "offX": 0.0,
+          "offY": 0.04,
+          "offZ": 0.02,
+          "rotX": 0.0,
+          "rotY": 0.0,
+          "rotZ": 0.0,
+          "pivotX": 0.0,
+          "pivotY": 0.0,
+          "pivotZ": 0.0
+        },
+        "left": {
+          "scale": 1.0,
+          "offX": 0.0,
+          "offY": 0.04,
+          "offZ": 0.02,
+          "rotX": 0.0,
+          "rotY": 0.0,
+          "rotZ": 0.0,
+          "pivotX": 0.0,
+          "pivotY": 0.0,
+          "pivotZ": 0.0
+        }
+      }
+    },
+    "ARROW": {
+      "transforms": {
+        "right": {
+          "scale": 1.0,
+          "offX": 0.05,
+          "offY": 0.0,
+          "offZ": 0.025,
+          "rotX": 10.0,
+          "rotY": 0.0,
+          "rotZ": 0.0,
+          "pivotX": 0.0,
+          "pivotY": 0.0,
+          "pivotZ": 0.0
+        },
+        "left": {
+          "scale": 1.0,
+          "offX": -0.05,
+          "offY": 0.0,
+          "offZ": 0.025,
+          "rotX": 10.0,
+          "rotY": -0.0,
+          "rotZ": -0.0,
+          "pivotX": -0.0,
+          "pivotY": 0.0,
+          "pivotZ": 0.0
+        }
+      }
+    },
+    "BOW": {
+      "transforms": {
+        "right": {
+          "scale": 1.0,
+          "offX": -0.05,
+          "offY": 0.0,
+          "offZ": 0.05,
+          "rotX": 0.0,
+          "rotY": 0.0,
+          "rotZ": 0.0,
+          "pivotX": 0.0,
+          "pivotY": 0.0,
+          "pivotZ": 0.0
+        },
+        "left": {
+          "scale": 1.0,
+          "offX": 0.05,
+          "offY": 0.0,
+          "offZ": 0.05,
+          "rotX": 0.0,
+          "rotY": -0.0,
+          "rotZ": -0.0,
+          "pivotX": -0.0,
+          "pivotY": 0.0,
+          "pivotZ": 0.0
+        }
+      }
+    },
+    "CROSSBOW": {
+      "transforms": {
+        "right": {
+          "scale": 1.0,
+          "offX": 0.01,
+          "offY": -0.03,
+          "offZ": 0.05,
+          "rotX": 15.0,
+          "rotY": 13.0,
+          "rotZ": 0.0,
+          "pivotX": 0.0,
+          "pivotY": 0.05,
+          "pivotZ": 0.0
+        },
+        "left": {
+          "scale": 1.0,
+          "offX": -0.01,
+          "offY": -0.03,
+          "offZ": 0.05,
+          "rotX": 15.0,
+          "rotY": -13.0,
+          "rotZ": -0.0,
+          "pivotX": -0.0,
+          "pivotY": 0.05,
+          "pivotZ": 0.0
+        }
+      }
+    },
+    "MACE": {
+      "transforms": {
+        "right": {
+          "scale": 0.85,
+          "offX": 0.05,
+          "offY": 0.1,
+          "offZ": 0.025,
+          "rotX": 10.0,
+          "rotY": 0.0,
+          "rotZ": 0.0,
+          "pivotX": 0.0,
+          "pivotY": 0.0,
+          "pivotZ": 0.0
+        },
+        "left": {
+          "scale": 0.85,
+          "offX": -0.05,
+          "offY": 0.1,
+          "offZ": 0.025,
+          "rotX": 10.0,
+          "rotY": -0.0,
+          "rotZ": -0.0,
+          "pivotX": -0.0,
+          "pivotY": 0.0,
+          "pivotZ": 0.0
+        }
+      }
+    },
+    "FISHING_ROD": {
+      "transforms": {
+        "right": {
+          "scale": 0.85,
+          "offX": -0.091,
+          "offY": -0.07575762,
+          "offZ": 0.01999998,
+          "rotX": -56.0,
+          "rotY": 0.0,
+          "rotZ": 0.0,
+          "pivotX": 0.0,
+          "pivotY": 0.110000014,
+          "pivotZ": -0.04000002
+        },
+        "left": {
+          "scale": 0.85,
+          "offX": 0.09090912,
+          "offY": -0.07575762,
+          "offZ": 0.01999998,
+          "rotX": -56.0,
+          "rotY": -0.0,
+          "rotZ": -0.0,
+          "pivotX": -0.0,
+          "pivotY": 0.110000014,
+          "pivotZ": -0.04000002
+        }
+      }
+    },
+    "BUCKET": {
+      "transforms": {
+        "right": {
+          "scale": 1.1499999,
+          "offX": -0.23000002,
+          "offY": -0.09999999,
+          "offZ": 0.05,
+          "rotX": -12.0,
+          "rotY": 0.0,
+          "rotZ": 7.0,
+          "pivotX": 0.0,
+          "pivotY": 0.0,
+          "pivotZ": 0.0
+        },
+        "left": {
+          "scale": 1.1499999,
+          "offX": 0.23000002,
+          "offY": -0.09999999,
+          "offZ": 0.05,
+          "rotX": -12.0,
+          "rotY": -0.0,
+          "rotZ": -7.0,
+          "pivotX": -0.0,
+          "pivotY": 0.0,
+          "pivotZ": 0.0
+        }
+      }
+    },
+    "ROD": {
+      "transforms": {
+        "right": {
+          "scale": 0.85,
+          "offX": 0.05,
+          "offY": 0.0,
+          "offZ": 0.025,
+          "rotX": 10.0,
+          "rotY": 0.0,
+          "rotZ": 0.0,
+          "pivotX": 0.0,
+          "pivotY": 0.0,
+          "pivotZ": 0.0
+        },
+        "left": {
+          "scale": 0.85,
+          "offX": -0.05,
+          "offY": 0.0,
+          "offZ": 0.025,
+          "rotX": 10.0,
+          "rotY": -0.0,
+          "rotZ": -0.0,
+          "pivotX": -0.0,
+          "pivotY": 0.0,
+          "pivotZ": 0.0
+        }
+      }
+    },
+    "SWORD": {
+      "transforms": {
+        "right": {
+          "scale": 0.8499999,
+          "offX": 0.05,
+          "offY": 0.05,
+          "offZ": 0.025,
+          "rotX": 10.0,
+          "rotY": 0.0,
+          "rotZ": 0.0,
+          "pivotX": 0.0,
+          "pivotY": 0.0,
+          "pivotZ": 0.0
+        },
+        "left": {
+          "scale": 0.8499999,
+          "offX": -0.05,
+          "offY": 0.05,
+          "offZ": 0.025,
+          "rotX": 10.0,
+          "rotY": 0.0,
+          "rotZ": 0.0,
+          "pivotX": 0.0,
+          "pivotY": 0.0,
+          "pivotZ": 0.0
+        }
+      }
+    },
+    "PICKAXE": {
+      "transforms": {
+        "right": {
+          "scale": 0.85,
+          "offX": 0.05,
+          "offY": 0.05,
+          "offZ": 0.025,
+          "rotX": 10.0,
+          "rotY": 0.0,
+          "rotZ": 0.0,
+          "pivotX": 0.0,
+          "pivotY": 0.0,
+          "pivotZ": 0.0
+        },
+        "left": {
+          "scale": 0.85,
+          "offX": -0.05,
+          "offY": 0.05,
+          "offZ": 0.025,
+          "rotX": 10.0,
+          "rotY": 0.0,
+          "rotZ": 0.0,
+          "pivotX": 0.0,
+          "pivotY": 0.0,
+          "pivotZ": 0.0
+        }
+      }
+    },
+    "SHOVEL": {
+      "transforms": {
+        "right": {
+          "scale": 0.85,
+          "offX": 0.05,
+          "offY": 0.05,
+          "offZ": 0.025,
+          "rotX": 10.0,
+          "rotY": 0.0,
+          "rotZ": 0.0,
+          "pivotX": 0.0,
+          "pivotY": 0.0,
+          "pivotZ": 0.0
+        },
+        "left": {
+          "scale": 0.85,
+          "offX": -0.05,
+          "offY": 0.05,
+          "offZ": 0.025,
+          "rotX": 10.0,
+          "rotY": -0.0,
+          "rotZ": -0.0,
+          "pivotX": -0.0,
+          "pivotY": 0.0,
+          "pivotZ": 0.0
+        }
+      }
+    },
+    "AXE": {
+      "transforms": {
+        "right": {
+          "scale": 0.85,
+          "offX": 0.05,
+          "offY": 0.05,
+          "offZ": 0.025,
+          "rotX": 10.0,
+          "rotY": 0.0,
+          "rotZ": 0.0,
+          "pivotX": 0.0,
+          "pivotY": 0.0,
+          "pivotZ": 0.0
+        },
+        "left": {
+          "scale": 0.85,
+          "offX": -0.05,
+          "offY": 0.05,
+          "offZ": 0.025,
+          "rotX": 10.0,
+          "rotY": 0.0,
+          "rotZ": 0.0,
+          "pivotX": 0.0,
+          "pivotY": 0.0,
+          "pivotZ": 0.0
+        }
+      }
+    },
+    "SPEAR": {
+      "transforms": {
+        "right": {
+          "scale": 0.85,
+          "offX": 0.05,
+          "offY": 0.05,
+          "offZ": 0.025,
+          "rotX": 10.0,
+          "rotY": 0.0,
+          "rotZ": 0.0,
+          "pivotX": 0.0,
+          "pivotY": 0.0,
+          "pivotZ": 0.0
+        },
+        "left": {
+          "scale": 0.85,
+          "offX": -0.05,
+          "offY": 0.1,
+          "offZ": 0.025,
+          "rotX": 10.0,
+          "rotY": -0.0,
+          "rotZ": -0.0,
+          "pivotX": -0.0,
+          "pivotY": 0.0,
+          "pivotZ": 0.0
+        }
+      }
+    },
+    "HOE": {
+      "transforms": {
+        "right": {
+          "scale": 0.85,
+          "offX": 0.05,
+          "offY": 0.05,
+          "offZ": 0.025,
+          "rotX": 10.0,
+          "rotY": 0.0,
+          "rotZ": 0.0,
+          "pivotX": 0.0,
+          "pivotY": 0.0,
+          "pivotZ": 0.0
+        },
+        "left": {
+          "scale": 0.85,
+          "offX": -0.05,
+          "offY": 0.05,
+          "offZ": 0.025,
+          "rotX": 10.0,
+          "rotY": 0.0,
+          "rotZ": 0.0,
+          "pivotX": 0.0,
+          "pivotY": 0.0,
+          "pivotZ": 0.0
+        }
+      }
+    },
+    "FOOD": {
+      "transforms": {
+        "right": {
+          "scale": 1.0,
+          "offX": 0.0,
+          "offY": 0.04,
+          "offZ": 0.0,
+          "rotX": 0.0,
+          "rotY": 0.0,
+          "rotZ": 0.0,
+          "pivotX": 0.0,
+          "pivotY": 0.0,
+          "pivotZ": 0.0
+        },
+        "left": {
+          "scale": 1.0,
+          "offX": -0.0,
+          "offY": 0.04,
+          "offZ": 0.0,
+          "rotX": 0.0,
+          "rotY": -0.0,
+          "rotZ": -0.0,
+          "pivotX": -0.0,
+          "pivotY": 0.0,
+          "pivotZ": 0.0
+        }
+      }
+    },
+    "BOTTLE": {
+      "transforms": {
+        "right": {
+          "scale": 1.0,
+          "offX": 0.0,
+          "offY": 0.04,
+          "offZ": 0.0,
+          "rotX": 0.0,
+          "rotY": 0.0,
+          "rotZ": 0.0,
+          "pivotX": 0.0,
+          "pivotY": 0.0,
+          "pivotZ": 0.0
+        },
+        "left": {
+          "scale": 1.0,
+          "offX": -0.0,
+          "offY": 0.04,
+          "offZ": 0.0,
+          "rotX": 0.0,
+          "rotY": -0.0,
+          "rotZ": -0.0,
+          "pivotX": -0.0,
+          "pivotY": 0.0,
+          "pivotZ": 0.0
+        }
+      }
+    },
+    "FISH": {
+      "transforms": {
+        "right": {
+          "scale": 1.0,
+          "offX": 0.0,
+          "offY": 0.02,
+          "offZ": 0.0,
+          "rotX": 0.0,
+          "rotY": 0.0,
+          "rotZ": 0.0,
+          "pivotX": 0.0,
+          "pivotY": 0.0,
+          "pivotZ": 0.0
+        },
+        "left": {
+          "scale": 1.0,
+          "offX": -0.0,
+          "offY": 0.04,
+          "offZ": 0.0,
+          "rotX": 0.0,
+          "rotY": -0.0,
+          "rotZ": -0.0,
+          "pivotX": -0.0,
+          "pivotY": 0.0,
+          "pivotZ": 0.0
+        }
+      }
+    },
+    "HORSE_ARMOR": {
+      "transforms": {
+        "right": {
+          "scale": 1.0,
+          "offX": 0.0,
+          "offY": 0.0,
+          "offZ": 0.0,
+          "rotX": 0.0,
+          "rotY": 0.0,
+          "rotZ": 0.0,
+          "pivotX": 0.0,
+          "pivotY": 0.0,
+          "pivotZ": 0.0
+        },
+        "left": {
+          "scale": 1.0,
+          "offX": -0.0,
+          "offY": 0.0,
+          "offZ": 0.0,
+          "rotX": 0.0,
+          "rotY": -0.0,
+          "rotZ": -0.0,
+          "pivotX": -0.0,
+          "pivotY": 0.0,
+          "pivotZ": 0.0
+        }
+      }
+    },
+    "BALL": {
+      "transforms": {
+        "right": {
+          "scale": 1.0,
+          "offX": 0.03,
+          "offY": 0.05,
+          "offZ": 0.05,
+          "rotX": 0.0,
+          "rotY": 0.0,
+          "rotZ": 0.0,
+          "pivotX": 0.0,
+          "pivotY": 0.0,
+          "pivotZ": 0.0
+        },
+        "left": {
+          "scale": 1.0,
+          "offX": -0.03,
+          "offY": 0.05,
+          "offZ": 0.05,
+          "rotX": 0.0,
+          "rotY": -0.0,
+          "rotZ": -0.0,
+          "pivotX": -0.0,
+          "pivotY": 0.0,
+          "pivotZ": 0.0
+        }
+      }
+    },
+    "DUST": {
+      "transforms": {
+        "right": {
+          "scale": 1.0,
+          "offX": 0.0,
+          "offY": 0.03,
+          "offZ": 0.0,
+          "rotX": 0.0,
+          "rotY": 0.0,
+          "rotZ": 0.0,
+          "pivotX": 0.0,
+          "pivotY": 0.0,
+          "pivotZ": 0.0
+        },
+        "left": {
+          "scale": 1.0,
+          "offX": 0.0,
+          "offY": 0.03,
+          "offZ": 0.0,
+          "rotX": 0.0,
+          "rotY": 0.0,
+          "rotZ": 0.0,
+          "pivotX": 0.0,
+          "pivotY": 0.0,
+          "pivotZ": 0.0
+        }
+      }
+    },
+    "BANNER_PATTERN": {
+      "armKind": "BANNER_PATTERN",
+      "transforms": {
+        "right": {
+          "scale": 1.0,
+          "offX": 0.0,
+          "offY": -0.091,
+          "offZ": 0.008,
+          "rotX": 0.0,
+          "rotY": 90.0,
+          "rotZ": -90.0,
+          "pivotX": 0.0,
+          "pivotY": 0.0,
+          "pivotZ": 0.0
+        },
+        "left": {
+          "scale": 1.0,
+          "offX": -0.0,
+          "offY": -0.091,
+          "offZ": 0.008,
+          "rotX": 0.0,
+          "rotY": -90.0,
+          "rotZ": 90.0,
+          "pivotX": -0.0,
+          "pivotY": 0.0,
+          "pivotZ": 0.0
+        }
+      },
+      "armTransforms": {
+        "right": {
+          "scale": 1.0,
+          "offX": 0.0,
+          "offY": -0.35,
+          "offZ": 0.0,
+          "rotX": 0.0,
+          "rotY": -90.0,
+          "rotZ": 0.0,
+          "pivotX": 0.0,
+          "pivotY": 0.0,
+          "pivotZ": 0.0
+        },
+        "left": {
+          "scale": 1.0,
+          "offX": -0.0,
+          "offY": -0.35,
+          "offZ": 0.0,
+          "rotX": 0.0,
+          "rotY": 90.0,
+          "rotZ": -0.0,
+          "pivotX": 0.0,
+          "pivotY": 0.0,
+          "pivotZ": 0.0
+        }
+      }
+    },
+    "HARNESS": {
+      "transforms": {
+        "right": {
+          "scale": 1.1999998,
+          "offX": 0.0,
+          "offY": 0.05,
+          "offZ": 0.0,
+          "rotX": 0.0,
+          "rotY": 50.0,
+          "rotZ": 0.0,
+          "pivotX": 0.0,
+          "pivotY": 0.0,
+          "pivotZ": 0.0
+        },
+        "left": {
+          "scale": 1.1999998,
+          "offX": -0.0,
+          "offY": 0.05,
+          "offZ": 0.0,
+          "rotX": 0.0,
+          "rotY": -50.0,
+          "rotZ": -0.0,
+          "pivotX": -0.0,
+          "pivotY": 0.0,
+          "pivotZ": 0.0
+        }
+      }
+    },
+    "DISC": {
+      "transforms": {
+        "right": {
+          "scale": 1.0,
+          "offX": 0.0,
+          "offY": 0.05,
+          "offZ": 0.02,
+          "rotX": 1.0,
+          "rotY": 0.0,
+          "rotZ": -10.0,
+          "pivotX": 0.0,
+          "pivotY": 0.0,
+          "pivotZ": 0.0
+        },
+        "left": {
+          "scale": 1.0,
+          "offX": -0.0,
+          "offY": 0.05,
+          "offZ": 0.02,
+          "rotX": 1.0,
+          "rotY": -0.0,
+          "rotZ": 10.0,
+          "pivotX": -0.0,
+          "pivotY": 0.0,
+          "pivotZ": 0.0
+        }
+      }
+    }
+  },
+  "itemSpecific": {
+    "minecraft:wolf_armor": {
+      "kind": "INGREDIENT",
+      "transforms": {
+        "right": {
+          "scale": 1.0,
+          "offX": 0.0,
+          "offY": 0.0,
+          "offZ": -0.02,
+          "rotX": 0.0,
+          "rotY": 45.0,
+          "rotZ": 0.0,
+          "pivotX": 0.0,
+          "pivotY": 0.0,
+          "pivotZ": 0.0
+        },
+        "left": {
+          "scale": 1.0,
+          "offX": -0.0,
+          "offY": 0.0,
+          "offZ": -0.02,
+          "rotX": 0.0,
+          "rotY": -45.0,
+          "rotZ": -0.0,
+          "pivotX": -0.0,
+          "pivotY": 0.0,
+          "pivotZ": 0.0
+        }
+      }
+    },
+    "minecraft:totem_of_undying": {
+      "kind": "INGREDIENT",
+      "transforms": {
+        "right": {
+          "scale": 0.9,
+          "offX": 0.0,
+          "offY": 0.026515245,
+          "offZ": 0.22348475,
+          "rotX": 90.0,
+          "rotY": 140.11365,
+          "rotZ": -90.0,
+          "pivotX": 0.0,
+          "pivotY": 0.0,
+          "pivotZ": 0.0
+        },
+        "left": {
+          "scale": 0.9,
+          "offX": -0.0,
+          "offY": 0.026515245,
+          "offZ": 0.22348475,
+          "rotX": 90.0,
+          "rotY": -140.0,
+          "rotZ": 90.0,
+          "pivotX": -0.0,
+          "pivotY": 0.0,
+          "pivotZ": 0.0
+        }
+      }
+    },
+    "minecraft:nether_star": {
+      "kind": "INGREDIENT",
+      "transforms": {
+        "right": {
+          "scale": 1.0,
+          "offX": 0.0,
+          "offY": 0.0,
+          "offZ": -0.05,
+          "rotX": 10.0,
+          "rotY": 0.0,
+          "rotZ": 8.0,
+          "pivotX": 0.0,
+          "pivotY": 0.0,
+          "pivotZ": 0.0
+        },
+        "left": {
+          "scale": 1.0,
+          "offX": -0.0,
+          "offY": 0.0,
+          "offZ": -0.05,
+          "rotX": 10.0,
+          "rotY": -0.0,
+          "rotZ": -8.0,
+          "pivotX": -0.0,
+          "pivotY": 0.0,
+          "pivotZ": 0.0
+        }
+      }
+    },
+    "minecraft:compass": {
+      "kind": "INGREDIENT",
+      "transforms": {
+        "right": {
+          "scale": 1.1499999,
+          "offX": 0.0,
+          "offY": 0.05,
+          "offZ": 0.05,
+          "rotX": 0.0,
+          "rotY": 0.0,
+          "rotZ": 0.0,
+          "pivotX": 0.0,
+          "pivotY": 0.0,
+          "pivotZ": 0.0
+        },
+        "left": {
+          "scale": 1.1499999,
+          "offX": -0.0,
+          "offY": 0.05,
+          "offZ": 0.05,
+          "rotX": 0.0,
+          "rotY": -0.0,
+          "rotZ": -0.0,
+          "pivotX": -0.0,
+          "pivotY": 0.0,
+          "pivotZ": 0.0
+        }
+      }
+    },
+    "minecraft:recovery_compass": {
+      "kind": "INGREDIENT",
+      "transforms": {
+        "right": {
+          "scale": 1.1499999,
+          "offX": 0.0,
+          "offY": 0.05,
+          "offZ": 0.05,
+          "rotX": 0.0,
+          "rotY": 0.0,
+          "rotZ": 0.0,
+          "pivotX": 0.0,
+          "pivotY": 0.0,
+          "pivotZ": 0.0
+        },
+        "left": {
+          "scale": 1.1499999,
+          "offX": -0.0,
+          "offY": 0.05,
+          "offZ": 0.05,
+          "rotX": 0.0,
+          "rotY": -0.0,
+          "rotZ": -0.0,
+          "pivotX": -0.0,
+          "pivotY": 0.0,
+          "pivotZ": 0.0
+        }
+      }
+    },
+    "minecraft:clock": {
+      "kind": "INGREDIENT",
+      "transforms": {
+        "right": {
+          "scale": 1.0,
+          "offX": 0.0,
+          "offY": 0.05,
+          "offZ": 0.05,
+          "rotX": 0.0,
+          "rotY": 0.0,
+          "rotZ": 0.0,
+          "pivotX": 0.0,
+          "pivotY": 0.0,
+          "pivotZ": 0.0
+        },
+        "left": {
+          "scale": 1.1499999,
+          "offX": -0.0,
+          "offY": 0.05,
+          "offZ": 0.05,
+          "rotX": 0.0,
+          "rotY": -0.0,
+          "rotZ": -0.0,
+          "pivotX": -0.0,
+          "pivotY": 0.0,
+          "pivotZ": 0.0
+        }
+      }
+    },
+    "minecraft:shears": {
+      "kind": "INGREDIENT",
+      "transforms": {
+        "right": {
+          "scale": 1.0,
+          "offX": 0.0,
+          "offY": 0.0,
+          "offZ": -0.04,
+          "rotX": -95.0,
+          "rotY": 110.0,
+          "rotZ": 90.0,
+          "pivotX": 0.0,
+          "pivotY": 0.0,
+          "pivotZ": 0.0
+        },
+        "left": {
+          "scale": 1.0,
+          "offX": -0.0,
+          "offY": 0.0,
+          "offZ": -0.04,
+          "rotX": -95.0,
+          "rotY": -110.0,
+          "rotZ": -90.0,
+          "pivotX": -0.0,
+          "pivotY": 0.0,
+          "pivotZ": 0.0
+        }
+      }
+    },
+    "minecraft:disc_fragment_5": {
+      "kind": "INGREDIENT",
+      "transforms": {
+        "right": {
+          "scale": 1.0,
+          "offX": 0.04,
+          "offY": 0.05,
+          "offZ": 0.02,
+          "rotX": 0.0,
+          "rotY": 0.0,
+          "rotZ": 0.0,
+          "pivotX": 0.0,
+          "pivotY": 0.0,
+          "pivotZ": 0.0
+        },
+        "left": {
+          "scale": 1.0,
+          "offX": -0.04,
+          "offY": 0.05,
+          "offZ": 0.02,
+          "rotX": 0.0,
+          "rotY": -0.0,
+          "rotZ": -0.0,
+          "pivotX": -0.0,
+          "pivotY": 0.0,
+          "pivotZ": 0.0
+        }
+      }
+    },
+    "minecraft:flint_and_steel": {
+      "kind": "FLINT",
+      "transforms": {
+        "right": {
+          "scale": 1.0,
+          "offX": 0.0,
+          "offY": 0.0,
+          "offZ": -0.01,
+          "rotX": 10.0,
+          "rotY": 0.0,
+          "rotZ": 0.0,
+          "pivotX": 0.0,
+          "pivotY": 0.0,
+          "pivotZ": 0.0
+        },
+        "left": {
+          "scale": 1.0,
+          "offX": -0.0,
+          "offY": 0.0,
+          "offZ": -0.01,
+          "rotX": 10.0,
+          "rotY": -0.0,
+          "rotZ": -0.0,
+          "pivotX": -0.0,
+          "pivotY": 0.0,
+          "pivotZ": 0.0
+        }
+      }
+    },
+    "minecraft:brush": {
+      "kind": "INGREDIENT",
+      "transforms": {
+        "right": {
+          "scale": 0.85,
+          "offX": 0.05,
+          "offY": 0.05,
+          "offZ": 0.025,
+          "rotX": 10.0,
+          "rotY": 0.0,
+          "rotZ": 0.0,
+          "pivotX": 0.0,
+          "pivotY": 0.0,
+          "pivotZ": 0.0
+        },
+        "left": {
+          "scale": 0.85,
+          "offX": -0.05,
+          "offY": 0.05,
+          "offZ": 0.025,
+          "rotX": 10.0,
+          "rotY": -0.0,
+          "rotZ": -0.0,
+          "pivotX": -0.0,
+          "pivotY": 0.0,
+          "pivotZ": 0.0
+        }
+      }
+    }
+  }
+}

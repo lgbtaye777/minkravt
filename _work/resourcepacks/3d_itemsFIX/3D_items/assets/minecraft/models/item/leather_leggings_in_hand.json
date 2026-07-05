@@ -1,0 +1,7 @@
+{
+	"parent": "minecraft:item/leggings_in_hand",
+	"textures": {
+		"1": "item/leather_leggings_in_hand",
+		"particle": "item/leather_leggings"
+	}
+}

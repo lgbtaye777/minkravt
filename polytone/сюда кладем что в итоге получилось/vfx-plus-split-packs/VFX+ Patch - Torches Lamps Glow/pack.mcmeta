@@ -1,0 +1,10 @@
+﻿{
+    "pack":  {
+                 "pack_format":  15,
+                 "description":  "VFX+ split: torches, lanterns and lamps glow",
+                 "supported_formats":  {
+                                           "min_inclusive":  15,
+                                           "max_inclusive":  99
+                                       }
+             }
+}

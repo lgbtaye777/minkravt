@@ -1,0 +1,10 @@
+﻿{
+    "pack":  {
+                 "pack_format":  15,
+                 "description":  "VFX+ split: crop and bone meal sparkle",
+                 "supported_formats":  {
+                                           "min_inclusive":  15,
+                                           "max_inclusive":  99
+                                       }
+             }
+}

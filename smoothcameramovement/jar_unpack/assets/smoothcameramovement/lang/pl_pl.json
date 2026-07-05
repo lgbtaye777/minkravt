@@ -1,0 +1,12 @@
+{
+  "key.smoothcameramovement.toggle": "Przełącz gładki aparat",
+  "message.smoothcameramovement.toggle": "Gładki aparat",
+  "message.smoothcameramovement.enabled": "Włączony",
+  "message.smoothcameramovement.disabled": "Wyłączony",
+  "smoothcameramovement.settings.title": "Gładkie ustawienia aparatu",
+  "smoothcameramovement.settings.smoothingFactor": "Współczynnik wygładzania: %s",
+  "smoothcameramovement.settings.baseSensitivity": "Wrażliwość podstawy: %s",
+  "smoothcameramovement.settings.disableInThirdPerson": "Wyłącz się w trzeciej osobie: %s",
+  "key.smoothcameramovement.settings": "Otwórz ustawienia aparatu",
+  "key.categories.smoothcameramovement": "Gładki ruch aparatu"
+}

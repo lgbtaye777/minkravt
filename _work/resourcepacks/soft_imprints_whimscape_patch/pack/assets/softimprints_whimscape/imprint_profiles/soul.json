@@ -1,0 +1,44 @@
+{
+  "version": 2,
+  "priority": 8,
+  "surface": {
+    "mode": "repaint",
+    "zero_layer_source": "surface"
+  },
+  "supported_blocks": [
+    "minecraft:soul_sand",
+    "minecraft:soul_soil"
+  ],
+  "preview": {
+    "base": "minecraft:block/soul_sand",
+    "icon": "minecraft:block/soul_sand"
+  },
+  "texture_sets": {
+    "selected": "whimscape",
+    "zero_layer": "minecraft:block/soul_sand",
+    "textures_by_value": {
+      "whimscape": {
+        "1": "softimprints_whimscape:block/imprints/soul/sets/soul_layer_1",
+        "2": "softimprints_whimscape:block/imprints/soul/sets/soul_layer_2"
+      }
+    }
+  },
+  "layers": [
+    {
+      "value": 1,
+      "enable": true,
+      "expand": 0,
+      "inner_jitter": 0.04,
+      "outer_jitter": 0.12,
+      "erosion": 0.18
+    },
+    {
+      "value": 2,
+      "enable": true,
+      "expand": 1,
+      "inner_jitter": 0.14,
+      "outer_jitter": 0.32,
+      "erosion": 0.34
+    }
+  ]
+}

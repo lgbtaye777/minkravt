@@ -1,0 +1,29 @@
+{
+  "minVersion": "0.8",
+  "required": true,
+  "compatibilityLevel": "JAVA_17",
+  "package": "net.mehvahdjukaar.polytone.mixins.fabric",
+  "mixins": [
+  ],
+  "client": [
+    "AbstractContainerScreenMixin",
+    "BlockColorsAccessor",
+    "BlockModelDeserializerMixin",
+    "ClientLevelFabricMixin",
+    "ColorResolverRegistryAccessor",
+    "CreativeTabAccessor",
+    "FabricBlockRenderContextMixin",
+    "FabricItemGroupEntriesAccessor",
+    "FabricTerrainRendererContextMixin",
+    "InventoryScreenMixin",
+    "ItemBlockRenderTypeAccessor",
+    "ModelBlockRendererMixin",
+    "ParticleEngineAccessor",
+    "ParticleResourcesAccessor",
+    "RegistrySyncManagerMixin",
+    "TerrainParticleMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

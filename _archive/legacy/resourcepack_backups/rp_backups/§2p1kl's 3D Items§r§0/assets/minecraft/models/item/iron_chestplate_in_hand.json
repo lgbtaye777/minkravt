@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/chestplate_in_hand",
+  "textures": {
+    "1": "minecraft:item/iron_chestplate_in_hand",
+    "particle": "minecraft:item/iron_chestplate"
+  }
+}

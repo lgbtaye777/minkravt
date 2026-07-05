@@ -1,0 +1,212 @@
+package net.mehvahdjukaar.polytone.content.slotify;
+
+import com.google.gson.JsonElement;
+import com.mojang.blaze3d.pipeline.RenderPipeline;
+import net.mehvahdjukaar.polytone.Polytone;
+import net.mehvahdjukaar.polytone.common.Parsed;
+import net.mehvahdjukaar.polytone.common.Targets;
+import net.mehvahdjukaar.polytone.common.reloader.JsonPartialReloader;
+import net.minecraft.client.gui.Gui;
+import net.minecraft.client.gui.GuiGraphics;
+import net.minecraft.client.renderer.RenderPipelines;
+import net.minecraft.client.renderer.texture.TextureAtlasSprite;
+import net.minecraft.core.HolderLookup;
+import net.minecraft.resources.RegistryOps;
+import net.minecraft.resources.Identifier;
+import net.minecraft.server.packs.resources.PreparableReloadListener;
+import net.minecraft.server.packs.resources.ResourceManager;
+
+import java.util.*;
+
+public class GuiOverlayManager extends JsonPartialReloader {
+
+    private final Map<Gui.HeartType, HeartSprites> heartSprites = new EnumMap<>(Gui.HeartType.class);
+    private final List<BlitModifier> blitModifiers = new ArrayList<>();
+    private final Map<Identifier, BlitModifier> blitModifiersCache = new HashMap<>();
+
+    public GuiOverlayManager() {
+        super("overlay_modifiers");
+    }
+
+    @Override
+    protected void resetWithLevel(boolean logOff) {
+        blitModifiers .clear();
+        blitModifiersCache.clear();
+    }
+
+    @Override
+    protected void parseWithLevel(Map<Identifier, JsonElement> jsons, RegistryOps<JsonElement> ops,
+                                  HolderLookup.Provider access) {
+        for (var j : Parsed.batchParseOnlyEnabled(jsons, BlitModifier.CODEC,
+                ops, "overlay modifier")) {
+            blitModifiers.add(j.getValue());
+        }
+    }
+
+    @Override
+    protected void applyWithLevel(HolderLookup.Provider access, boolean isLogIn) {
+
+    }
+
+    @Override
+    protected Map<Identifier, JsonElement> prepare(PreparableReloadListener.SharedState sharedState) {
+        var resourceManager = sharedState.resourceManager();
+        reloadHearths(resourceManager);
+        return super.prepare(sharedState);
+    }
+
+    private int index = 0;
+    private boolean active = false;
+
+    public boolean maybeModifyBlit(GuiGraphics gui, RenderPipeline pipeline, TextureAtlasSprite sprite,
+                                   int x, int y, int width, int height, int color) {
+        if (!active || blitModifiers.isEmpty()) return false;
+        var mod = getMod(sprite);
+        if (mod != null) {
+            int ind = mod.index();
+            if (ind == -1 || ind == index) {
+                mod.blitModified(gui, pipeline, sprite,
+                        x, x + width, y, y + height,
+                        sprite.getU0(), sprite.getU1(), sprite.getV0(), sprite.getV1(),
+                        color);
+                return true;
+            }
+            index++;
+        }
+        return false;
+    }
+
+    private BlitModifier getMod(TextureAtlasSprite sprite) {
+        return blitModifiersCache.computeIfAbsent(sprite.contents().name(),
+                id-> {
+                    for (var m : blitModifiers) {
+                        if (m.target().test(id)) {
+                            return m;
+                        }
+                    }
+                    return null;
+                });
+    }
+
+    //partial blit
+    public boolean maybeModifyBlit(GuiGraphics gui, RenderPipeline pipeline, TextureAtlasSprite sprite,
+                                   int x, int y,
+                                   int textureWidth, int textureHeight,
+                                   int uPosition, int vPosition, int uWidth, int vHeight,
+                                   int color) {
+        if (!active || blitModifiers.isEmpty()) return false;
+        var mod = getMod(sprite);
+        if (mod != null) {
+            int ind = mod.index();
+            if (ind == -1 || ind == index) {
+                mod.blitModified(gui, pipeline, sprite,
+                        x, x + uWidth, y, y + vHeight,
+                        sprite.getU((float) uPosition / (float) textureWidth),
+                        sprite.getU((float) (uPosition + uWidth) / (float) textureWidth),
+                        sprite.getV((float) vPosition / (float) textureHeight),
+                        sprite.getV((float) (vPosition + vHeight) / (float) textureHeight),
+                        color);
+                return true;
+            }
+            index++;
+        }
+        return false;
+    }
+
+    public void onStartRenderingOverlay() {
+        index = 0;
+        active = true;
+    }
+
+    public void onEndRenderingOverlay() {
+        active = false;
+    }
+
+
+    private void reloadHearths(ResourceManager manager) {
+        heartSprites.clear();
+        for (var h : Gui.HeartType.values()) {
+            if (h != Gui.HeartType.CONTAINER && h != Gui.HeartType.NORMAL) {
+                String name = h.name().toLowerCase(Locale.ROOT);
+                Identifier fullRes = Identifier.parse("textures/gui/sprites/polytone/heart/container_" + name + "_full.png");
+                Identifier halfRes = Identifier.parse("textures/gui/sprites/polytone/heart/container_" + name + "_half.png");
+                if (manager.getResource(fullRes).isPresent() && manager.getResource(halfRes).isPresent()) {
+                    Identifier fullBlinkingRes = Polytone.res("textures/gui/sprites/polytone/heart/container_" + name + "_full_blinking.png");
+                    var fullBlinking = manager.getResource(fullBlinkingRes);
+                    Identifier halfBlinkingRes = Polytone.res("textures/gui/sprites/polytone/heart/container_" + name + "_half_blinking.png");
+                    var halfBlinking = manager.getResource(halfBlinkingRes);
+                    Identifier hardcoreFullRes = Polytone.res("textures/gui/sprites/polytone/heart/container_" + name + "_hardcore_full.png");
+                    var hardcoreFull = manager.getResource(hardcoreFullRes);
+                    Identifier hardcoreFullBlinkingRes = Polytone.res("textures/gui/sprites/polytone/heart/container_" + name + "_hardcore_full_blinking.png");
+                    var hardcoreFullBlinking = manager.getResource(hardcoreFullBlinkingRes);
+                    Identifier hardcoreHalfRes = Polytone.res("textures/gui/sprites/polytone/heart/container_" + name + "_hardcore_half.png");
+                    var hardcoreHalf = manager.getResource(hardcoreHalfRes);
+                    Identifier hardcoreHalfBlinkingRes = Polytone.res("textures/gui/sprites/polytone/heart/container_" + name + "_hardcore_half_blinking.png");
+                    var hardcoreHalfBlinking = manager.getResource(hardcoreHalfBlinkingRes);
+
+                    if (fullBlinking.isEmpty()) {
+                        fullBlinkingRes = fullRes;
+                    }
+                    if (halfBlinking.isEmpty()) {
+                        halfBlinkingRes = halfRes;
+                    }
+                    if (hardcoreFull.isEmpty()) {
+                        hardcoreFullRes = fullRes;
+                    }
+                    if (hardcoreFullBlinking.isEmpty()) {
+                        hardcoreFullBlinkingRes = hardcoreFullRes;
+                    }
+                    if (hardcoreHalf.isEmpty()) {
+                        hardcoreHalfRes = halfRes;
+                    }
+                    if (hardcoreHalfBlinking.isEmpty()) {
+                        hardcoreHalfBlinkingRes = hardcoreHalfRes;
+                    }
+                    fullRes = fullRes.withPath(p -> p.replace("textures/gui/sprites/", "").replace(".png", ""));
+                    halfRes = halfRes.withPath(p -> p.replace("textures/gui/sprites/", "").replace(".png", ""));
+                    fullBlinkingRes = fullBlinkingRes.withPath(p -> p.replace("textures/gui/sprites/", "").replace(".png", ""));
+                    halfBlinkingRes = halfBlinkingRes.withPath(p -> p.replace("textures/gui/sprites/", "").replace(".png", ""));
+                    hardcoreFullRes = hardcoreFullRes.withPath(p -> p.replace("textures/gui/sprites/", "").replace(".png", ""));
+                    hardcoreFullBlinkingRes = hardcoreFullBlinkingRes.withPath(p -> p.replace("textures/gui/sprites/", "").replace(".png", ""));
+                    hardcoreHalfRes = hardcoreHalfRes.withPath(p -> p.replace("textures/gui/sprites/", "").replace(".png", ""));
+                    hardcoreHalfBlinkingRes = hardcoreHalfBlinkingRes.withPath(p -> p.replace("textures/gui/sprites/", "").replace(".png", ""));
+                    heartSprites.put(h, new HeartSprites(fullRes, halfRes, fullBlinkingRes, halfBlinkingRes,
+                            hardcoreFullRes, hardcoreHalfRes, hardcoreFullBlinkingRes, hardcoreHalfBlinkingRes));
+                }
+            }
+        }
+    }
+
+    public boolean maybeFancifyHeart(Gui instance, GuiGraphics graphics, Gui.HeartType actualType, int i, int j, boolean bl, boolean bl2, boolean bl3) {
+        if (heartSprites.isEmpty()) return false;
+        HeartSprites sprites = heartSprites.get(actualType);
+        if (sprites != null) {
+            graphics.blitSprite(RenderPipelines.GUI_TEXTURED, sprites.getSprite(bl, bl3, bl2), i, j, 9, 9);
+            return true;
+        }
+        return false;
+    }
+
+
+    private record HeartSprites(Identifier full, Identifier half, Identifier fullBlinking,
+                                Identifier halfBlinking, Identifier hardcoreFull,
+                                Identifier hardcoreHalf, Identifier hardcoreFullBlinking,
+                                Identifier hardcoreHalfBlinking) {
+
+        public Identifier getSprite(boolean bl, boolean bl2, boolean bl3) {
+            if (!bl) {
+                if (bl2) {
+                    return bl3 ? this.halfBlinking : this.half;
+                } else {
+                    return bl3 ? this.fullBlinking : this.full;
+                }
+            } else if (bl2) {
+                return bl3 ? this.hardcoreHalfBlinking : this.hardcoreHalf;
+            } else {
+                return bl3 ? this.hardcoreFullBlinking : this.hardcoreFull;
+            }
+        }
+
+    }
+
+}

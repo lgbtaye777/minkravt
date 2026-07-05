@@ -1,0 +1,129 @@
+{
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "entries": [
+      {
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:display_context",
+          "cases": [
+            {
+              "when": [
+                "gui",
+                "fixed",
+              ],
+              "model": {
+                "type": "minecraft:model",
+                "model": "minecraft:item/brush_brushing_0",
+                "tints": []
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "minecraft:item/brush_brushing_0_in_hand"
+          }
+        },
+        "threshold": 0.25
+      },
+      {
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:display_context",
+          "cases": [
+            {
+              "when": [
+                "gui",
+                "fixed",
+              ],
+              "model": {
+                "type": "minecraft:model",
+                "model": "minecraft:item/brush_brushing_1"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "minecraft:item/brush_brushing_1_in_hand"
+          }
+        },
+        "threshold": 0.5
+      },
+      {
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:display_context",
+          "cases": [
+            {
+              "when": [
+                "gui",
+                "fixed",
+              ],
+              "model": {
+                "type": "minecraft:model",
+                "model": "minecraft:item/brush_brushing_2"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "minecraft:item/brush_brushing_2_in_hand"
+          }
+        },
+        "threshold": 0.75
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:select",
+      "property": "minecraft:display_context",
+      "cases": [
+        {
+          "when": [
+            "gui",
+            "fixed"
+          ],
+          "model": {
+            "type": "minecraft:select",
+            "property": "minecraft:component",
+            "component": "minecraft:custom_name",
+            "cases": [
+              {
+                "when": "Brush",
+                "model": {
+                  "type": "minecraft:select",
+                  "property": "minecraft:display_context",
+                  "cases": [
+                    {
+                      "when": [
+                        "fixed"
+                      ],
+                      "model": {
+                        "type": "minecraft:model",
+                        "model": "minecraft:item/brush_in_hand"
+                      }
+                    }
+                  ],
+                  "fallback": {
+                    "type": "minecraft:model",
+                    "model": "minecraft:item/brush"
+                  }
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/brush"
+            }
+          }
+        }
+      ],
+      "fallback": {
+        "type": "minecraft:model",
+        "model": "minecraft:item/brush_in_hand"
+      }
+    },
+    "period": 10,
+    "property": "minecraft:use_cycle",
+    "scale": 0.1
+  }
+}

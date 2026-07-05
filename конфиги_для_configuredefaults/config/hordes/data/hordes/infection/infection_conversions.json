@@ -1,0 +1,28 @@
+[
+	{
+		"entity": "minecraft:villager",
+		"converts_to": "minecraft:zombie_villager",
+		"protection": 0.15
+	},
+	{
+		"entity": "minecraft:horse",
+		"converts_to": "minecraft:zombie_horse",
+		"protection": 0.35
+	},
+	{
+		"entity": "minecraft:piglin",
+		"converts_to": "minecraft:zombified_piglin",
+		"protection": 0.15
+	},
+	{
+		"entity": "minecraft:piglin_brute",
+		"converts_to": "minecraft:zombified_piglin",
+		"protection": 0.65,
+		"nbt": "{Attributes:[{Name:\"generic.max_health\",Base:50f}], texture:\"hordes:textures/entity/zombified_piglin_brute.png\", chat_name:\"entity.hordes.ZombifiedPiglinBrute.name\"}"
+	},
+	{
+		"entity": "minecraft:hoglin",
+		"converts_to": "minecraft:zoglin",
+		"protection": 0.85
+	}
+]

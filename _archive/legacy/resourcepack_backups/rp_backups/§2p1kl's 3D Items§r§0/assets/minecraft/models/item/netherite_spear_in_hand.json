@@ -1,0 +1,110 @@
+{
+	"format_version": "1.21.6",
+	"credit": "Made with Blockbench",
+	"textures": {
+		"3": "item/stick_in_hand",
+		"5": "item/netherite_spear_in_hand",
+		"particle": "item/netherite_spear"
+	},
+	"elements": [
+		{
+			"from": [7, -4, 7],
+			"to": [9, -2, 9],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 13.5, 8]},
+			"faces": {
+				"north": {"uv": [2, 14, 4, 12], "rotation": 180, "texture": "#5"},
+				"east": {"uv": [4, 14, 2, 12], "rotation": 180, "texture": "#5"},
+				"south": {"uv": [2, 14, 4, 12], "rotation": 180, "texture": "#5"},
+				"west": {"uv": [4, 14, 2, 12], "rotation": 180, "texture": "#5"},
+				"down": {"uv": [2, 13, 4, 15], "rotation": 90, "texture": "#5"}
+			}
+		},
+		{
+			"from": [7, -2, 7],
+			"to": [9, 23, 9],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 13.5, 8]},
+			"faces": {
+				"north": {"uv": [0, 5, 12.5, 6], "rotation": 270, "texture": "#3"},
+				"east": {"uv": [0, 6, 12.5, 5], "rotation": 270, "texture": "#3"},
+				"south": {"uv": [0, 5, 12.5, 6], "rotation": 270, "texture": "#3"},
+				"west": {"uv": [12.5, 5, 0, 6], "rotation": 90, "texture": "#3"},
+				"up": {"uv": [0, 5, 1, 6], "rotation": 270, "texture": "#3"},
+				"down": {"uv": [1, 5, 2, 6], "rotation": 90, "texture": "#3"}
+			}
+		},
+		{
+			"from": [7, 23, 7],
+			"to": [9, 26, 9],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 13.5, 8]},
+			"faces": {
+				"north": {"uv": [3, 14, 4, 11], "rotation": 180, "texture": "#5"},
+				"east": {"uv": [4, 14, 2, 11], "rotation": 180, "texture": "#5"},
+				"south": {"uv": [2, 14, 3, 11], "rotation": 180, "texture": "#5"},
+				"west": {"uv": [2, 14, 4, 11], "rotation": 180, "texture": "#5"},
+				"up": {"uv": [2, 10, 4, 11], "rotation": 270, "texture": "#5"}
+			}
+		},
+		{
+			"from": [7.5, 23, 6],
+			"to": [8.5, 29, 10],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 27.25, 8]},
+			"faces": {
+				"north": {"uv": [4, 3, 5, 9], "texture": "#5"},
+				"east": {"uv": [1, 3, 5, 9], "texture": "#5"},
+				"south": {"uv": [1, 3, 2, 9], "texture": "#5"},
+				"west": {"uv": [5, 3, 1, 9], "texture": "#5"},
+				"up": {"uv": [5, 3, 1, 4], "rotation": 90, "texture": "#5"},
+				"down": {"uv": [1, 8, 5, 9], "rotation": 90, "texture": "#5"}
+			}
+		},
+		{
+			"from": [8, 22, 5],
+			"to": [8.001, 32, 11],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 22, 6]},
+			"faces": {
+				"east": {"uv": [0, 0, 6, 10], "texture": "#5"},
+				"west": {"uv": [6, 0, 0, 10], "texture": "#5"}
+			}
+		}
+	],
+	"gui_light": "front",
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [-10, 0, 0],
+			"translation": [0, -4, 2]
+		},
+		"thirdperson_lefthand": {
+			"rotation": [-10, 0, 0],
+			"translation": [0, -4, 2]
+		},
+		"firstperson_righthand": {
+			"rotation": [-10, 0, 0],
+			"translation": [3.25, 3.5, 0],
+			"scale": [0.6, 0.6, 0.6]
+		},
+		"firstperson_lefthand": {
+			"rotation": [-10, 0, 0],
+			"translation": [3.25, 3.5, 0],
+			"scale": [0.6, 0.6, 0.6]
+		},
+		"ground": {
+			"rotation": [90, 90, 0],
+			"translation": [0, 0, -5],
+			"scale": [0.65, 0.65, 0.65]
+		},
+		"gui": {
+			"rotation": [-108.88, -41.63, -117.25],
+			"translation": [-1.5, -2, 0],
+			"scale": [0.9, 0.9, 0.9]
+		},
+		"head": {
+			"rotation": [25, 0, 25],
+			"translation": [7.5, -0.25, -14.5]
+		},
+		"fixed": {
+			"rotation": [0, -90, 0],
+			"translation": [0, -5, -2],
+			"scale": [2, 2, 2]
+		}
+	}
+}

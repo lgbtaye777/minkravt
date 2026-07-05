@@ -1,0 +1,12 @@
+{
+  "key.smoothcameramovement.toggle": "Attiva / disattiva la fotocamera liscia",
+  "message.smoothcameramovement.toggle": "Telecamera liscia",
+  "message.smoothcameramovement.enabled": "Abilitato",
+  "message.smoothcameramovement.disabled": "Disabile",
+  "smoothcameramovement.settings.title": "Impostazioni della fotocamera liscia",
+  "smoothcameramovement.settings.smoothingFactor": "Fattore di levigatura: %s",
+  "smoothcameramovement.settings.baseSensitivity": "Sensibilità base: %s",
+  "smoothcameramovement.settings.disableInThirdPerson": "Disabilita in terza persona: %s",
+  "key.smoothcameramovement.settings": "Apri le impostazioni della fotocamera",
+  "key.categories.smoothcameramovement": "Movimento della fotocamera liscio"
+}

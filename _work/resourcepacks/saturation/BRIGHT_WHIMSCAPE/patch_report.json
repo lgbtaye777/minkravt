@@ -1,0 +1,354 @@
+{
+  "source": "C:\\Users\\godbless\\Desktop\\dsds\\saturation\\Whimscape_master",
+  "output": "C:\\Users\\godbless\\Desktop\\dsds\\saturation\\Whimscape_master__bright",
+  "strength": 2.0,
+  "dry_run": false,
+  "processed": 4008,
+  "skipped_total": 1733,
+  "profiles": {
+    "item": 776,
+    "end": 28,
+    "nether": 152,
+    "wood": 770,
+    "foliage": 435,
+    "default": 453,
+    "water": 374,
+    "earth": 106,
+    "sand": 48,
+    "ore": 180,
+    "stone": 174,
+    "metal": 63,
+    "particle": 294,
+    "colormap": 6,
+    "flower": 59,
+    "plant": 40,
+    "snow": 18,
+    "sky": 17,
+    "armor": 15
+  },
+  "skipped": {
+    "outside_world_texture_scope": 66,
+    "protected_path:textures/gui": 603,
+    "protected_path:textures/entity": 672,
+    "protected_path:textures/mob_effect": 43,
+    "protected_path:optifine/cem": 14,
+    "fully_transparent": 3,
+    "pbr_or_emissive_suffix": 128,
+    "pbr_or_emissive_name": 13,
+    "protected_path:textures/font": 4,
+    "protected_path:textures/map": 38,
+    "protected_path:textures/misc": 9,
+    "protected_path:textures/painting": 46,
+    "protected_path:textures/trims": 93,
+    "protected_path:optifine/random/entity": 1
+  },
+  "errors": [],
+  "avg_luma_delta": 0.102792,
+  "avg_sat_delta": -0.024074,
+  "profile_settings": {
+    "default": {
+      "name": "default",
+      "lift": 0.046,
+      "gamma": 0.94,
+      "saturation": 1.014,
+      "vibrance": 0.022,
+      "contrast": 1.002,
+      "warmth": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "green_warm": 0.0,
+      "cyan_clean": 0.0,
+      "max_value": 0.988
+    },
+    "foliage": {
+      "name": "foliage",
+      "lift": 0.074,
+      "gamma": 0.912,
+      "saturation": 1.018,
+      "vibrance": 0.042,
+      "contrast": 1.0,
+      "warmth": [
+        1.012,
+        1.006,
+        0.986
+      ],
+      "green_warm": 0.026,
+      "cyan_clean": 0.0,
+      "max_value": 0.982
+    },
+    "plant": {
+      "name": "plant",
+      "lift": 0.07,
+      "gamma": 0.918,
+      "saturation": 1.024,
+      "vibrance": 0.044,
+      "contrast": 1.0,
+      "warmth": [
+        1.01,
+        1.006,
+        0.988
+      ],
+      "green_warm": 0.022,
+      "cyan_clean": 0.0,
+      "max_value": 0.984
+    },
+    "flower": {
+      "name": "flower",
+      "lift": 0.06,
+      "gamma": 0.925,
+      "saturation": 1.032,
+      "vibrance": 0.05,
+      "contrast": 1.0,
+      "warmth": [
+        1.006,
+        1.003,
+        0.996
+      ],
+      "green_warm": 0.0,
+      "cyan_clean": 0.0,
+      "max_value": 0.986
+    },
+    "wood": {
+      "name": "wood",
+      "lift": 0.055,
+      "gamma": 0.928,
+      "saturation": 1.024,
+      "vibrance": 0.025,
+      "contrast": 1.004,
+      "warmth": [
+        1.017,
+        1.007,
+        0.992
+      ],
+      "green_warm": 0.0,
+      "cyan_clean": 0.0,
+      "max_value": 0.988
+    },
+    "earth": {
+      "name": "earth",
+      "lift": 0.057,
+      "gamma": 0.925,
+      "saturation": 1.02,
+      "vibrance": 0.024,
+      "contrast": 1.003,
+      "warmth": [
+        1.014,
+        1.006,
+        0.993
+      ],
+      "green_warm": 0.0,
+      "cyan_clean": 0.0,
+      "max_value": 0.988
+    },
+    "sand": {
+      "name": "sand",
+      "lift": 0.061,
+      "gamma": 0.92,
+      "saturation": 1.018,
+      "vibrance": 0.02,
+      "contrast": 1.0,
+      "warmth": [
+        1.012,
+        1.008,
+        0.996
+      ],
+      "green_warm": 0.0,
+      "cyan_clean": 0.0,
+      "max_value": 0.985
+    },
+    "stone": {
+      "name": "stone",
+      "lift": 0.04,
+      "gamma": 0.945,
+      "saturation": 1.004,
+      "vibrance": 0.006,
+      "contrast": 1.004,
+      "warmth": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "green_warm": 0.0,
+      "cyan_clean": 0.0,
+      "max_value": 0.988
+    },
+    "ore": {
+      "name": "ore",
+      "lift": 0.045,
+      "gamma": 0.94,
+      "saturation": 1.016,
+      "vibrance": 0.018,
+      "contrast": 1.004,
+      "warmth": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "green_warm": 0.0,
+      "cyan_clean": 0.0,
+      "max_value": 0.988
+    },
+    "metal": {
+      "name": "metal",
+      "lift": 0.034,
+      "gamma": 0.955,
+      "saturation": 1.004,
+      "vibrance": 0.006,
+      "contrast": 1.004,
+      "warmth": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "green_warm": 0.0,
+      "cyan_clean": 0.0,
+      "max_value": 0.988
+    },
+    "water": {
+      "name": "water",
+      "lift": 0.047,
+      "gamma": 0.936,
+      "saturation": 1.02,
+      "vibrance": 0.026,
+      "contrast": 1.0,
+      "warmth": [
+        0.996,
+        1.004,
+        1.01
+      ],
+      "green_warm": 0.0,
+      "cyan_clean": 0.016,
+      "max_value": 0.986
+    },
+    "snow": {
+      "name": "snow",
+      "lift": 0.03,
+      "gamma": 0.965,
+      "saturation": 1.002,
+      "vibrance": 0.003,
+      "contrast": 1.002,
+      "warmth": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "green_warm": 0.0,
+      "cyan_clean": 0.0,
+      "max_value": 0.975
+    },
+    "nether": {
+      "name": "nether",
+      "lift": 0.036,
+      "gamma": 0.952,
+      "saturation": 1.012,
+      "vibrance": 0.014,
+      "contrast": 1.004,
+      "warmth": [
+        1.01,
+        1.002,
+        0.992
+      ],
+      "green_warm": 0.0,
+      "cyan_clean": 0.0,
+      "max_value": 0.988
+    },
+    "end": {
+      "name": "end",
+      "lift": 0.032,
+      "gamma": 0.958,
+      "saturation": 1.01,
+      "vibrance": 0.012,
+      "contrast": 1.002,
+      "warmth": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "green_warm": 0.0,
+      "cyan_clean": 0.0,
+      "max_value": 0.988
+    },
+    "item": {
+      "name": "item",
+      "lift": 0.042,
+      "gamma": 0.943,
+      "saturation": 1.016,
+      "vibrance": 0.02,
+      "contrast": 1.002,
+      "warmth": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "green_warm": 0.0,
+      "cyan_clean": 0.0,
+      "max_value": 0.988
+    },
+    "colormap": {
+      "name": "colormap",
+      "lift": 0.05,
+      "gamma": 0.93,
+      "saturation": 1.024,
+      "vibrance": 0.036,
+      "contrast": 1.0,
+      "warmth": [
+        1.01,
+        1.006,
+        0.988
+      ],
+      "green_warm": 0.022,
+      "cyan_clean": 0.0,
+      "max_value": 0.982
+    },
+    "sky": {
+      "name": "sky",
+      "lift": 0.036,
+      "gamma": 0.95,
+      "saturation": 1.012,
+      "vibrance": 0.014,
+      "contrast": 1.0,
+      "warmth": [
+        0.996,
+        1.004,
+        1.01
+      ],
+      "green_warm": 0.0,
+      "cyan_clean": 0.012,
+      "max_value": 0.985
+    },
+    "particle": {
+      "name": "particle",
+      "lift": 0.034,
+      "gamma": 0.952,
+      "saturation": 1.012,
+      "vibrance": 0.014,
+      "contrast": 1.001,
+      "warmth": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "green_warm": 0.0,
+      "cyan_clean": 0.0,
+      "max_value": 0.988
+    },
+    "armor": {
+      "name": "armor",
+      "lift": 0.03,
+      "gamma": 0.96,
+      "saturation": 1.006,
+      "vibrance": 0.006,
+      "contrast": 1.002,
+      "warmth": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "green_warm": 0.0,
+      "cyan_clean": 0.0,
+      "max_value": 0.988
+    }
+  }
+}

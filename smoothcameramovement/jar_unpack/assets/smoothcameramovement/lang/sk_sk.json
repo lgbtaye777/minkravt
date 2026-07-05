@@ -1,0 +1,12 @@
+{
+  "key.smoothcameramovement.toggle": "Prepínať hladký fotoaparát",
+  "message.smoothcameramovement.toggle": "Hladký fotoaparát",
+  "message.smoothcameramovement.enabled": "Povolený",
+  "message.smoothcameramovement.disabled": "Zakázaný",
+  "smoothcameramovement.settings.title": "Hladké nastavenia fotoaparátu",
+  "smoothcameramovement.settings.smoothingFactor": "Vyhladenie: %s",
+  "smoothcameramovement.settings.baseSensitivity": "Citlivosť na základňu: %s",
+  "smoothcameramovement.settings.disableInThirdPerson": "Zakážte v tretej osobe: %s",
+  "key.smoothcameramovement.settings": "Otvorte nastavenia fotoaparátu",
+  "key.categories.smoothcameramovement": "Hladký pohyb fotoaparátu"
+}

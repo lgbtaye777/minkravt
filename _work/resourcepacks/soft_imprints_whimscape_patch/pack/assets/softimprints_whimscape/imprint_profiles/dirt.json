@@ -1,0 +1,45 @@
+{
+  "version": 2,
+  "priority": 6,
+  "surface": {
+    "mode": "repaint",
+    "zero_layer_source": "surface"
+  },
+  "supported_blocks": [
+    "minecraft:dirt_path",
+    "minecraft:coarse_dirt",
+    "minecraft:rooted_dirt"
+  ],
+  "preview": {
+    "base": "minecraft:block/dirt_path_top",
+    "icon": "minecraft:block/dirt_path_top"
+  },
+  "texture_sets": {
+    "selected": "whimscape",
+    "zero_layer": "minecraft:block/dirt_path_top",
+    "textures_by_value": {
+      "whimscape": {
+        "1": "softimprints_whimscape:block/imprints/dirt/sets/dirt_layer_1",
+        "2": "softimprints_whimscape:block/imprints/dirt/sets/dirt_layer_2"
+      }
+    }
+  },
+  "layers": [
+    {
+      "value": 1,
+      "enable": true,
+      "expand": 0,
+      "inner_jitter": 0.02,
+      "outer_jitter": 0.14,
+      "erosion": 0.22
+    },
+    {
+      "value": 2,
+      "enable": true,
+      "expand": 1,
+      "inner_jitter": 0.12,
+      "outer_jitter": 0.34,
+      "erosion": 0.42
+    }
+  ]
+}

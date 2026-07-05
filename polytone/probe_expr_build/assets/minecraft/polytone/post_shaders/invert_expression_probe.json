@@ -1,0 +1,7 @@
+{
+  "post_chain": "minecraft:invert_expression_probe",
+  "expression_uniforms": {
+    "InverseAmount": "0.5 + 0.5 * sin(g.time() / 8.0)"
+  },
+  "priority": 0.0
+}

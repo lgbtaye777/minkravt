@@ -1,0 +1,38 @@
+modLoader = "javafml"
+loaderVersion = "[2,)"
+#issueTrackerURL = ""
+license = "All Rights Reserved"
+
+[[mods]]
+modId = "smoothcameramovement"
+version = "1.0.2"
+displayName = "SmoothCameraMovement"
+authors = "HubDEV"
+description = '''
+A mod that modifies the camera movement to be more Smooth and Realistic
+'''
+#logoFile = ""
+
+[[dependencies.smoothcameramovement]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21,)"
+ordering = "NONE"
+side = "CLIENT"
+
+[[dependencies.smoothcameramovement]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1,)"
+ordering = "NONE"
+side = "CLIENT"
+
+[[dependencies.smoothcameramovement]]
+modId = "architectury"
+type = "required"
+versionRange = "[13.0.8,)"
+ordering = "AFTER"
+side = "CLIENT"
+
+[[mixins]]
+config = "smoothcameramovement.mixins.json"

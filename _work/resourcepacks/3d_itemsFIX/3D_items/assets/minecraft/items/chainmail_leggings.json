@@ -1,0 +1,839 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "cases": [
+      {
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:display_context",
+          "cases": [
+            {
+              "when": [
+                "gui",
+                "fixed",
+                "on_shelf"
+              ],
+              "model": {
+                "type": "minecraft:select",
+                "property": "minecraft:component",
+                "component": "minecraft:custom_name",
+                "cases": [
+                  {
+                    "when": "Chainmail Leggings",
+                    "model": {
+                      "type": "minecraft:select",
+                      "property": "minecraft:display_context",
+                      "cases": [
+                        {
+                          "when": [
+                            "fixed"
+                          ],
+                          "model": {
+                            "type": "minecraft:composite",
+                            "models": [
+                              {
+                                "type": "minecraft:model",
+                                "model": "minecraft:item/chainmail_leggings_in_hand"
+                              },
+                              {
+                                "type": "minecraft:model",
+                                "model": "minecraft:item/leggings_trim_in_hand_quartz"
+                              }
+                            ]
+                          }
+                        }
+                      ],
+                      "fallback": {
+                        "type": "minecraft:model",
+                        "model": "minecraft:item/chainmail_leggings_quartz_trim"
+                      }
+                    }
+                  }
+                ],
+                "fallback": {
+                  "type": "minecraft:model",
+                  "model": "minecraft:item/chainmail_leggings_quartz_trim"
+                }
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:composite",
+            "models": [
+              {
+                "type": "minecraft:model",
+                "model": "minecraft:item/chainmail_leggings_in_hand"
+              },
+              {
+                "type": "minecraft:model",
+                "model": "minecraft:item/leggings_trim_in_hand_quartz"
+              }
+            ]
+          }
+        },
+        "when": "minecraft:quartz"
+      },
+      {
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:display_context",
+          "cases": [
+            {
+              "when": [
+                "gui",
+                "fixed",
+                "on_shelf"
+              ],
+              "model": {
+                "type": "minecraft:select",
+                "property": "minecraft:component",
+                "component": "minecraft:custom_name",
+                "cases": [
+                  {
+                    "when": "Chainmail Leggings",
+                    "model": {
+                      "type": "minecraft:select",
+                      "property": "minecraft:display_context",
+                      "cases": [
+                        {
+                          "when": [
+                            "fixed"
+                          ],
+                          "model": {
+                            "type": "minecraft:composite",
+                            "models": [
+                              {
+                                "type": "minecraft:model",
+                                "model": "minecraft:item/chainmail_leggings_in_hand"
+                              },
+                              {
+                                "type": "minecraft:model",
+                                "model": "minecraft:item/leggings_trim_in_hand_iron"
+                              }
+                            ]
+                          }
+                        }
+                      ],
+                      "fallback": {
+                        "type": "minecraft:model",
+                        "model": "minecraft:item/chainmail_leggings_iron_trim"
+                      }
+                    }
+                  }
+                ],
+                "fallback": {
+                  "type": "minecraft:model",
+                  "model": "minecraft:item/chainmail_leggings_iron_trim"
+                }
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:composite",
+            "models": [
+              {
+                "type": "minecraft:model",
+                "model": "minecraft:item/chainmail_leggings_in_hand"
+              },
+              {
+                "type": "minecraft:model",
+                "model": "minecraft:item/leggings_trim_in_hand_iron"
+              }
+            ]
+          }
+        },
+        "when": "minecraft:iron"
+      },
+      {
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:display_context",
+          "cases": [
+            {
+              "when": [
+                "gui",
+                "fixed",
+                "on_shelf"
+              ],
+              "model": {
+                "type": "minecraft:select",
+                "property": "minecraft:component",
+                "component": "minecraft:custom_name",
+                "cases": [
+                  {
+                    "when": "Chainmail Leggings",
+                    "model": {
+                      "type": "minecraft:select",
+                      "property": "minecraft:display_context",
+                      "cases": [
+                        {
+                          "when": [
+                            "fixed"
+                          ],
+                          "model": {
+                            "type": "minecraft:composite",
+                            "models": [
+                              {
+                                "type": "minecraft:model",
+                                "model": "minecraft:item/chainmail_leggings_in_hand"
+                              },
+                              {
+                                "type": "minecraft:model",
+                                "model": "minecraft:item/leggings_trim_in_hand_netherite"
+                              }
+                            ]
+                          }
+                        }
+                      ],
+                      "fallback": {
+                        "type": "minecraft:model",
+                        "model": "minecraft:item/chainmail_leggings_netherite_trim"
+                      }
+                    }
+                  }
+                ],
+                "fallback": {
+                  "type": "minecraft:model",
+                  "model": "minecraft:item/chainmail_leggings_netherite_trim"
+                }
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:composite",
+            "models": [
+              {
+                "type": "minecraft:model",
+                "model": "minecraft:item/chainmail_leggings_in_hand"
+              },
+              {
+                "type": "minecraft:model",
+                "model": "minecraft:item/leggings_trim_in_hand_netherite"
+              }
+            ]
+          }
+        },
+        "when": "minecraft:netherite"
+      },
+      {
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:display_context",
+          "cases": [
+            {
+              "when": [
+                "gui",
+                "fixed",
+                "on_shelf"
+              ],
+              "model": {
+                "type": "minecraft:select",
+                "property": "minecraft:component",
+                "component": "minecraft:custom_name",
+                "cases": [
+                  {
+                    "when": "Chainmail Leggings",
+                    "model": {
+                      "type": "minecraft:select",
+                      "property": "minecraft:display_context",
+                      "cases": [
+                        {
+                          "when": [
+                            "fixed"
+                          ],
+                          "model": {
+                            "type": "minecraft:composite",
+                            "models": [
+                              {
+                                "type": "minecraft:model",
+                                "model": "minecraft:item/chainmail_leggings_in_hand"
+                              },
+                              {
+                                "type": "minecraft:model",
+                                "model": "minecraft:item/leggings_trim_in_hand_redstone"
+                              }
+                            ]
+                          }
+                        }
+                      ],
+                      "fallback": {
+                        "type": "minecraft:model",
+                        "model": "minecraft:item/chainmail_leggings_redstone_trim"
+                      }
+                    }
+                  }
+                ],
+                "fallback": {
+                  "type": "minecraft:model",
+                  "model": "minecraft:item/chainmail_leggings_redstone_trim"
+                }
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:composite",
+            "models": [
+              {
+                "type": "minecraft:model",
+                "model": "minecraft:item/chainmail_leggings_in_hand"
+              },
+              {
+                "type": "minecraft:model",
+                "model": "minecraft:item/leggings_trim_in_hand_redstone"
+              }
+            ]
+          }
+        },
+        "when": "minecraft:redstone"
+      },
+      {
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:display_context",
+          "cases": [
+            {
+              "when": [
+                "gui",
+                "fixed",
+                "on_shelf"
+              ],
+              "model": {
+                "type": "minecraft:select",
+                "property": "minecraft:component",
+                "component": "minecraft:custom_name",
+                "cases": [
+                  {
+                    "when": "Chainmail Leggings",
+                    "model": {
+                      "type": "minecraft:select",
+                      "property": "minecraft:display_context",
+                      "cases": [
+                        {
+                          "when": [
+                            "fixed"
+                          ],
+                          "model": {
+                            "type": "minecraft:composite",
+                            "models": [
+                              {
+                                "type": "minecraft:model",
+                                "model": "minecraft:item/chainmail_leggings_in_hand"
+                              },
+                              {
+                                "type": "minecraft:model",
+                                "model": "minecraft:item/leggings_trim_in_hand_copper"
+                              }
+                            ]
+                          }
+                        }
+                      ],
+                      "fallback": {
+                        "type": "minecraft:model",
+                        "model": "minecraft:item/chainmail_leggings_copper_trim"
+                      }
+                    }
+                  }
+                ],
+                "fallback": {
+                  "type": "minecraft:model",
+                  "model": "minecraft:item/chainmail_leggings_copper_trim"
+                }
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:composite",
+            "models": [
+              {
+                "type": "minecraft:model",
+                "model": "minecraft:item/chainmail_leggings_in_hand"
+              },
+              {
+                "type": "minecraft:model",
+                "model": "minecraft:item/leggings_trim_in_hand_copper"
+              }
+            ]
+          }
+        },
+        "when": "minecraft:copper"
+      },
+      {
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:display_context",
+          "cases": [
+            {
+              "when": [
+                "gui",
+                "fixed",
+                "on_shelf"
+              ],
+              "model": {
+                "type": "minecraft:select",
+                "property": "minecraft:component",
+                "component": "minecraft:custom_name",
+                "cases": [
+                  {
+                    "when": "Chainmail Leggings",
+                    "model": {
+                      "type": "minecraft:select",
+                      "property": "minecraft:display_context",
+                      "cases": [
+                        {
+                          "when": [
+                            "fixed"
+                          ],
+                          "model": {
+                            "type": "minecraft:composite",
+                            "models": [
+                              {
+                                "type": "minecraft:model",
+                                "model": "minecraft:item/chainmail_leggings_in_hand"
+                              },
+                              {
+                                "type": "minecraft:model",
+                                "model": "minecraft:item/leggings_trim_in_hand_gold"
+                              }
+                            ]
+                          }
+                        }
+                      ],
+                      "fallback": {
+                        "type": "minecraft:model",
+                        "model": "minecraft:item/chainmail_leggings_gold_trim"
+                      }
+                    }
+                  }
+                ],
+                "fallback": {
+                  "type": "minecraft:model",
+                  "model": "minecraft:item/chainmail_leggings_gold_trim"
+                }
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:composite",
+            "models": [
+              {
+                "type": "minecraft:model",
+                "model": "minecraft:item/chainmail_leggings_in_hand"
+              },
+              {
+                "type": "minecraft:model",
+                "model": "minecraft:item/leggings_trim_in_hand_gold"
+              }
+            ]
+          }
+        },
+        "when": "minecraft:gold"
+      },
+      {
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:display_context",
+          "cases": [
+            {
+              "when": [
+                "gui",
+                "fixed",
+                "on_shelf"
+              ],
+              "model": {
+                "type": "minecraft:select",
+                "property": "minecraft:component",
+                "component": "minecraft:custom_name",
+                "cases": [
+                  {
+                    "when": "Chainmail Leggings",
+                    "model": {
+                      "type": "minecraft:select",
+                      "property": "minecraft:display_context",
+                      "cases": [
+                        {
+                          "when": [
+                            "fixed"
+                          ],
+                          "model": {
+                            "type": "minecraft:composite",
+                            "models": [
+                              {
+                                "type": "minecraft:model",
+                                "model": "minecraft:item/chainmail_leggings_in_hand"
+                              },
+                              {
+                                "type": "minecraft:model",
+                                "model": "minecraft:item/leggings_trim_in_hand_emerald"
+                              }
+                            ]
+                          }
+                        }
+                      ],
+                      "fallback": {
+                        "type": "minecraft:model",
+                        "model": "minecraft:item/chainmail_leggings_emerald_trim"
+                      }
+                    }
+                  }
+                ],
+                "fallback": {
+                  "type": "minecraft:model",
+                  "model": "minecraft:item/chainmail_leggings_emerald_trim"
+                }
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:composite",
+            "models": [
+              {
+                "type": "minecraft:model",
+                "model": "minecraft:item/chainmail_leggings_in_hand"
+              },
+              {
+                "type": "minecraft:model",
+                "model": "minecraft:item/leggings_trim_in_hand_emerald"
+              }
+            ]
+          }
+        },
+        "when": "minecraft:emerald"
+      },
+      {
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:display_context",
+          "cases": [
+            {
+              "when": [
+                "gui",
+                "fixed",
+                "on_shelf"
+              ],
+              "model": {
+                "type": "minecraft:select",
+                "property": "minecraft:component",
+                "component": "minecraft:custom_name",
+                "cases": [
+                  {
+                    "when": "Chainmail Leggings",
+                    "model": {
+                      "type": "minecraft:select",
+                      "property": "minecraft:display_context",
+                      "cases": [
+                        {
+                          "when": [
+                            "fixed"
+                          ],
+                          "model": {
+                            "type": "minecraft:composite",
+                            "models": [
+                              {
+                                "type": "minecraft:model",
+                                "model": "minecraft:item/chainmail_leggings_in_hand"
+                              },
+                              {
+                                "type": "minecraft:model",
+                                "model": "minecraft:item/leggings_trim_in_hand_diamond"
+                              }
+                            ]
+                          }
+                        }
+                      ],
+                      "fallback": {
+                        "type": "minecraft:model",
+                        "model": "minecraft:item/chainmail_leggings_diamond_trim"
+                      }
+                    }
+                  }
+                ],
+                "fallback": {
+                  "type": "minecraft:model",
+                  "model": "minecraft:item/chainmail_leggings_diamond_trim"
+                }
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:composite",
+            "models": [
+              {
+                "type": "minecraft:model",
+                "model": "minecraft:item/chainmail_leggings_in_hand"
+              },
+              {
+                "type": "minecraft:model",
+                "model": "minecraft:item/leggings_trim_in_hand_diamond"
+              }
+            ]
+          }
+        },
+        "when": "minecraft:diamond"
+      },
+      {
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:display_context",
+          "cases": [
+            {
+              "when": [
+                "gui",
+                "fixed",
+                "on_shelf"
+              ],
+              "model": {
+                "type": "minecraft:select",
+                "property": "minecraft:component",
+                "component": "minecraft:custom_name",
+                "cases": [
+                  {
+                    "when": "Chainmail Leggings",
+                    "model": {
+                      "type": "minecraft:select",
+                      "property": "minecraft:display_context",
+                      "cases": [
+                        {
+                          "when": [
+                            "fixed"
+                          ],
+                          "model": {
+                            "type": "minecraft:composite",
+                            "models": [
+                              {
+                                "type": "minecraft:model",
+                                "model": "minecraft:item/chainmail_leggings_in_hand"
+                              },
+                              {
+                                "type": "minecraft:model",
+                                "model": "minecraft:item/leggings_trim_in_hand_lapis"
+                              }
+                            ]
+                          }
+                        }
+                      ],
+                      "fallback": {
+                        "type": "minecraft:model",
+                        "model": "minecraft:item/chainmail_leggings_lapis_trim"
+                      }
+                    }
+                  }
+                ],
+                "fallback": {
+                  "type": "minecraft:model",
+                  "model": "minecraft:item/chainmail_leggings_lapis_trim"
+                }
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:composite",
+            "models": [
+              {
+                "type": "minecraft:model",
+                "model": "minecraft:item/chainmail_leggings_in_hand"
+              },
+              {
+                "type": "minecraft:model",
+                "model": "minecraft:item/leggings_trim_in_hand_lapis"
+              }
+            ]
+          }
+        },
+        "when": "minecraft:lapis"
+      },
+      {
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:display_context",
+          "cases": [
+            {
+              "when": [
+                "gui",
+                "fixed",
+                "on_shelf"
+              ],
+              "model": {
+                "type": "minecraft:select",
+                "property": "minecraft:component",
+                "component": "minecraft:custom_name",
+                "cases": [
+                  {
+                    "when": "Chainmail Leggings",
+                    "model": {
+                      "type": "minecraft:select",
+                      "property": "minecraft:display_context",
+                      "cases": [
+                        {
+                          "when": [
+                            "fixed"
+                          ],
+                          "model": {
+                            "type": "minecraft:composite",
+                            "models": [
+                              {
+                                "type": "minecraft:model",
+                                "model": "minecraft:item/chainmail_leggings_in_hand"
+                              },
+                              {
+                                "type": "minecraft:model",
+                                "model": "minecraft:item/leggings_trim_in_hand_amethyst"
+                              }
+                            ]
+                          }
+                        }
+                      ],
+                      "fallback": {
+                        "type": "minecraft:model",
+                        "model": "minecraft:item/chainmail_leggings_amethyst_trim"
+                      }
+                    }
+                  }
+                ],
+                "fallback": {
+                  "type": "minecraft:model",
+                  "model": "minecraft:item/chainmail_leggings_amethyst_trim"
+                }
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:composite",
+            "models": [
+              {
+                "type": "minecraft:model",
+                "model": "minecraft:item/chainmail_leggings_in_hand"
+              },
+              {
+                "type": "minecraft:model",
+                "model": "minecraft:item/leggings_trim_in_hand_amethyst"
+              }
+            ]
+          }
+        },
+        "when": "minecraft:amethyst"
+      },
+      {
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:display_context",
+          "cases": [
+            {
+              "when": [
+                "gui",
+                "fixed",
+                "on_shelf"
+              ],
+              "model": {
+                "type": "minecraft:select",
+                "property": "minecraft:component",
+                "component": "minecraft:custom_name",
+                "cases": [
+                  {
+                    "when": "Chainmail Leggings",
+                    "model": {
+                      "type": "minecraft:select",
+                      "property": "minecraft:display_context",
+                      "cases": [
+                        {
+                          "when": [
+                            "fixed"
+                          ],
+                          "model": {
+                            "type": "minecraft:composite",
+                            "models": [
+                              {
+                                "type": "minecraft:model",
+                                "model": "minecraft:item/chainmail_leggings_in_hand"
+                              },
+                              {
+                                "type": "minecraft:model",
+                                "model": "minecraft:item/leggings_trim_in_hand_resin"
+                              }
+                            ]
+                          }
+                        }
+                      ],
+                      "fallback": {
+                        "type": "minecraft:model",
+                        "model": "minecraft:item/chainmail_leggings_resin_trim"
+                      }
+                    }
+                  }
+                ],
+                "fallback": {
+                  "type": "minecraft:model",
+                  "model": "minecraft:item/chainmail_leggings_resin_trim"
+                }
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:composite",
+            "models": [
+              {
+                "type": "minecraft:model",
+                "model": "minecraft:item/chainmail_leggings_in_hand"
+              },
+              {
+                "type": "minecraft:model",
+                "model": "minecraft:item/leggings_trim_in_hand_resin"
+              }
+            ]
+          }
+        },
+        "when": "minecraft:resin"
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:select",
+      "property": "minecraft:display_context",
+      "cases": [
+        {
+          "when": [
+            "gui",
+            "fixed",
+            "on_shelf"
+          ],
+          "model": {
+            "type": "minecraft:select",
+            "property": "minecraft:component",
+            "component": "minecraft:custom_name",
+            "cases": [
+              {
+                "when": "Chainmail Leggings",
+                "model": {
+                  "type": "minecraft:select",
+                  "property": "minecraft:display_context",
+                  "cases": [
+                    {
+                      "when": [
+                        "fixed"
+                      ],
+                      "model": {
+                        "type": "minecraft:model",
+                        "model": "minecraft:item/chainmail_leggings_in_hand"
+                      }
+                    }
+                  ],
+                  "fallback": {
+                    "type": "minecraft:model",
+                    "model": "minecraft:item/chainmail_leggings"
+                  }
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/chainmail_leggings"
+            }
+          }
+        }
+      ],
+      "fallback": {
+        "type": "minecraft:model",
+        "model": "minecraft:item/chainmail_leggings_in_hand"
+      }
+    },
+    "property": "minecraft:trim_material"
+  }
+}

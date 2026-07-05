@@ -1,0 +1,219 @@
+﻿{
+    "CLOUDS_RENDERED":  true,
+    "lastModificationTime":  1782961231897,
+    "CLOUD_COLOR":  [
+                        {
+                            "time":  0,
+                            "color":  16767144
+                        },
+                        {
+                            "time":  3000,
+                            "color":  16777215
+                        },
+                        {
+                            "time":  6000,
+                            "color":  16777215
+                        },
+                        {
+                            "time":  9000,
+                            "color":  16054008
+                        },
+                        {
+                            "time":  12000,
+                            "color":  16752222
+                        },
+                        {
+                            "time":  13000,
+                            "color":  16757626
+                        },
+                        {
+                            "time":  14000,
+                            "color":  8029864
+                        },
+                        {
+                            "time":  18000,
+                            "color":  2764613
+                        },
+                        {
+                            "time":  22000,
+                            "color":  4871802
+                        },
+                        {
+                            "time":  23999,
+                            "color":  16767144
+                        }
+                    ],
+    "COLOR_MODE":  "VANILLA",
+    "LIGHTING":  {
+                     "AMBIENT_LIGHTING_STRENGTH":  0.82,
+                     "MAX_LIGHTING_SHADING":  0.94,
+                     "SHADING_MODE":  "GOURAUD",
+                     "LIGHTING_TYPE":  "STATIC",
+                     "DAY_START":  0,
+                     "DAY_END":  13000,
+                     "DAY_NOON":  6000,
+                     "lights":  [
+                                    {
+                                        "directionX":  0.36369646,
+                                        "directionY":  -0.58191437,
+                                        "directionZ":  0.7273929,
+                                        "color":  {
+                                                      "x":  1.0,
+                                                      "y":  1.0,
+                                                      "z":  1.0
+                                                  },
+                                        "intensity":  0.62,
+                                        "useAzimuthPlane":  true
+                                    },
+                                    {
+                                        "directionX":  -0.40824828,
+                                        "directionY":  -0.40824828,
+                                        "directionZ":  0.81649655,
+                                        "color":  {
+                                                      "x":  1.0,
+                                                      "y":  1.0,
+                                                      "z":  1.0
+                                                  },
+                                        "intensity":  0.42,
+                                        "useAzimuthPlane":  true
+                                    }
+                                ]
+                 },
+    "WEATHER_COLOR":  {
+                          "rainColor":  11579568,
+                          "thunderColor":  8421504,
+                          "rainStrength":  0.3,
+                          "thunderStrength":  0.4
+                      },
+    "CLOUD_GRID_SIZE":  128,
+    "LAYERS":  {
+                   "layers":  [
+                                  {
+                                      "BEVEL":  {
+                                                    "BEVEL_SIZE":  0.05,
+                                                    "BEVEL_EDGE_SEGMENTS":  2,
+                                                    "BEVEL_CORNER_SEGMENTS":  2
+                                                },
+                                      "APPEARANCE":  {
+                                                         "SHADING_ENABLED":  false,
+                                                         "USES_CUSTOM_ALPHA":  true,
+                                                         "CUSTOM_BRIGHTNESS":  false,
+                                                         "USES_CUSTOM_COLOR":  false,
+                                                         "BASE_ALPHA":  20,
+                                                         "BRIGHTNESS":  0.55,
+                                                         "LAYER_COLOR":  16777215,
+                                                         "CLOUD_Y_SCALE":  0.12,
+                                                         "LAYER_OFFSET_X":  -32,
+                                                         "LAYER_OFFSET_Z":  18,
+                                                         "LAYER_SPEED_X":  0.35,
+                                                         "LAYER_SPEED_Z":  0.12
+                                                     },
+                                      "FADE":  {
+                                                   "FADE_ENABLED":  true,
+                                                   "FADE_ALPHA":  18,
+                                                   "TRANSITION_RANGE":  42,
+                                                   "FADE_TO_COLOR":  16777215,
+                                                   "COLOR_FADE":  false,
+                                                   "INVERTED_FADE":  false,
+                                                   "FADE_TYPE":  "DYNAMIC_POSITIONAL",
+                                                   "STATIC_FADE_REL_Y":  6
+                                               },
+                                      "FOG":  {
+                                                  "FOG_START_DISTANCE":  90,
+                                                  "FOG_END_DISTANCE":  360
+                                              },
+                                      "LAYER_IDX":  0,
+                                      "NAME":  "Ambient atmospheric wash",
+                                      "FOG_ENABLED":  true,
+                                      "IS_ENABLED":  true,
+                                      "LAYER_RENDERED":  true,
+                                      "LAYER_HEIGHT":  190,
+                                      "MODE":  "NORMAL_FAST"
+                                  },
+                                  {
+                                      "BEVEL":  {
+                                                    "BEVEL_SIZE":  0.05,
+                                                    "BEVEL_EDGE_SEGMENTS":  2,
+                                                    "BEVEL_CORNER_SEGMENTS":  2
+                                                },
+                                      "APPEARANCE":  {
+                                                         "SHADING_ENABLED":  true,
+                                                         "USES_CUSTOM_ALPHA":  true,
+                                                         "CUSTOM_BRIGHTNESS":  false,
+                                                         "USES_CUSTOM_COLOR":  false,
+                                                         "BASE_ALPHA":  198,
+                                                         "BRIGHTNESS":  1,
+                                                         "LAYER_COLOR":  16777215,
+                                                         "CLOUD_Y_SCALE":  3.8,
+                                                         "LAYER_OFFSET_X":  56,
+                                                         "LAYER_OFFSET_Z":  -44,
+                                                         "LAYER_SPEED_X":  1.2,
+                                                         "LAYER_SPEED_Z":  0.45
+                                                     },
+                                      "FADE":  {
+                                                   "FADE_ENABLED":  true,
+                                                   "FADE_ALPHA":  34,
+                                                   "TRANSITION_RANGE":  34,
+                                                   "FADE_TO_COLOR":  16777215,
+                                                   "COLOR_FADE":  false,
+                                                   "INVERTED_FADE":  false,
+                                                   "FADE_TYPE":  "DYNAMIC_POSITIONAL",
+                                                   "STATIC_FADE_REL_Y":  12
+                                               },
+                                      "FOG":  {
+                                                  "FOG_START_DISTANCE":  70,
+                                                  "FOG_END_DISTANCE":  340
+                                              },
+                                      "LAYER_IDX":  1,
+                                      "NAME":  "Core rolling shelf",
+                                      "FOG_ENABLED":  true,
+                                      "IS_ENABLED":  true,
+                                      "LAYER_RENDERED":  true,
+                                      "LAYER_HEIGHT":  203,
+                                      "MODE":  "NORMAL"
+                                  }
+                              ]
+               },
+    "template":  {
+                     "BEVEL":  {
+                                   "BEVEL_SIZE":  0.05,
+                                   "BEVEL_EDGE_SEGMENTS":  2,
+                                   "BEVEL_CORNER_SEGMENTS":  2
+                               },
+                     "APPEARANCE":  {
+                                        "SHADING_ENABLED":  false,
+                                        "USES_CUSTOM_ALPHA":  true,
+                                        "CUSTOM_BRIGHTNESS":  false,
+                                        "USES_CUSTOM_COLOR":  false,
+                                        "BASE_ALPHA":  200,
+                                        "BRIGHTNESS":  1.0,
+                                        "LAYER_COLOR":  16777215,
+                                        "CLOUD_Y_SCALE":  3,
+                                        "LAYER_OFFSET_X":  0,
+                                        "LAYER_OFFSET_Z":  0,
+                                        "LAYER_SPEED_X":  1,
+                                        "LAYER_SPEED_Z":  0.4
+                                    },
+                     "FADE":  {
+                                  "FADE_ENABLED":  true,
+                                  "FADE_ALPHA":  34,
+                                  "TRANSITION_RANGE":  34,
+                                  "FADE_TO_COLOR":  16777215,
+                                  "COLOR_FADE":  false,
+                                  "INVERTED_FADE":  false,
+                                  "FADE_TYPE":  "DYNAMIC_POSITIONAL",
+                                  "STATIC_FADE_REL_Y":  8.0
+                              },
+                     "FOG":  {
+                                 "FOG_START_DISTANCE":  50.0,
+                                 "FOG_END_DISTANCE":  220.0
+                             },
+                     "LAYER_IDX":  0,
+                     "NAME":  "Cloud layer template",
+                     "FOG_ENABLED":  true,
+                     "IS_ENABLED":  true,
+                     "LAYER_RENDERED":  true,
+                     "LAYER_HEIGHT":  201,
+                     "MODE":  "NORMAL"
+                 }
+}

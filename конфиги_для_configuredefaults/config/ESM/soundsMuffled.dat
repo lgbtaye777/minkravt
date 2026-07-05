@@ -1,0 +1,5 @@
+{
+  "minecraft:block.grass.break": 0.18,
+  "minecraft:block.azalea_leaves.break": 0.18,
+  "minecraft:block.cherry_leaves.break": 0.18
+}

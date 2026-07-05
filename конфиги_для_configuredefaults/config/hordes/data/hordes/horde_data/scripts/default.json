@@ -1,0 +1,262 @@
+[
+  {
+    "function": "hordes:weighted_random",
+    "value": [
+      {
+        "function": "hordes:multiple",
+        "weight": 8,
+        "conditions": [],
+        "value": [
+          {
+            "function": "hordes:set_spawntable",
+            "value": [
+              "hordes:default"
+            ],
+            "conditions": []
+          },
+          {
+            "function": "hordes:set_spawn_amount",
+            "value": 4,
+            "conditions": []
+          },
+          {
+            "function": "hordes:set_spawn_duration",
+            "value": 1400,
+            "conditions": []
+          },
+          {
+            "function": "hordes:set_spawn_interval",
+            "value": 700,
+            "conditions": []
+          },
+          {
+            "function": "hordes:set_entity_speed",
+            "value": 0.9,
+            "conditions": []
+          }
+        ]
+      },
+      {
+        "function": "hordes:multiple",
+        "weight": 8,
+        "conditions": [],
+        "value": [
+          {
+            "function": "hordes:set_spawntable",
+            "value": [
+              "hordes:default",
+              "hordes:skeletons"
+            ],
+            "conditions": []
+          },
+          {
+            "function": "hordes:set_spawn_amount",
+            "value": 7,
+            "conditions": []
+          },
+          {
+            "function": "hordes:set_spawn_duration",
+            "value": 2200,
+            "conditions": []
+          },
+          {
+            "function": "hordes:set_spawn_interval",
+            "value": 650,
+            "conditions": []
+          },
+          {
+            "function": "hordes:set_entity_speed",
+            "value": 0.98,
+            "conditions": []
+          }
+        ]
+      },
+      {
+        "function": "hordes:multiple",
+        "weight": 9,
+        "conditions": [],
+        "value": [
+          {
+            "function": "hordes:set_spawntable",
+            "value": [
+              "hordes:default",
+              "hordes:skeletons",
+              "hordes:mixed_mobs"
+            ],
+            "conditions": []
+          },
+          {
+            "function": "hordes:set_spawn_amount",
+            "value": 11,
+            "conditions": []
+          },
+          {
+            "function": "hordes:set_spawn_duration",
+            "value": 3200,
+            "conditions": []
+          },
+          {
+            "function": "hordes:set_spawn_interval",
+            "value": 500,
+            "conditions": []
+          },
+          {
+            "function": "hordes:set_entity_speed",
+            "value": 1.05,
+            "conditions": []
+          }
+        ]
+      },
+      {
+        "function": "hordes:multiple",
+        "weight": 6,
+        "conditions": [],
+        "value": [
+          {
+            "function": "hordes:set_spawntable",
+            "value": [
+              "hordes:default",
+              "hordes:mixed_mobs"
+            ],
+            "conditions": []
+          },
+          {
+            "function": "hordes:set_spawn_amount",
+            "value": 16,
+            "conditions": []
+          },
+          {
+            "function": "hordes:set_spawn_duration",
+            "value": 3800,
+            "conditions": []
+          },
+          {
+            "function": "hordes:set_spawn_interval",
+            "value": 380,
+            "conditions": []
+          },
+          {
+            "function": "hordes:set_entity_speed",
+            "value": 1.12,
+            "conditions": []
+          }
+        ]
+      },
+      {
+        "function": "hordes:multiple",
+        "weight": 4,
+        "conditions": [
+          {
+            "name": "hordes:day",
+            "value": 20
+          }
+        ],
+        "value": [
+          {
+            "function": "hordes:set_spawntable",
+            "value": [
+              "hordes:mixed_mobs",
+              "hordes:skeletons",
+              "hordes:illagers"
+            ],
+            "conditions": []
+          },
+          {
+            "function": "hordes:set_spawn_amount",
+            "value": 21,
+            "conditions": []
+          },
+          {
+            "function": "hordes:set_spawn_duration",
+            "value": 4200,
+            "conditions": []
+          },
+          {
+            "function": "hordes:set_spawn_interval",
+            "value": 320,
+            "conditions": []
+          },
+          {
+            "function": "hordes:set_entity_speed",
+            "value": 1.18,
+            "conditions": []
+          }
+        ]
+      },
+      {
+        "function": "hordes:multiple",
+        "weight": 3,
+        "conditions": [
+          {
+            "name": "hordes:day",
+            "value": 35
+          }
+        ],
+        "value": [
+          {
+            "function": "hordes:set_spawntable",
+            "value": [
+              "hordes:mixed_mobs",
+              "hordes:illagers"
+            ],
+            "conditions": []
+          },
+          {
+            "function": "hordes:set_spawn_amount",
+            "value": 28,
+            "conditions": []
+          },
+          {
+            "function": "hordes:set_spawn_duration",
+            "value": 5000,
+            "conditions": []
+          },
+          {
+            "function": "hordes:set_spawn_interval",
+            "value": 260,
+            "conditions": []
+          },
+          {
+            "function": "hordes:set_entity_speed",
+            "value": 1.25,
+            "conditions": []
+          }
+        ]
+      }
+    ],
+    "conditions": []
+  },
+  {
+    "function": "hordes:multiple",
+    "value": [
+      {
+        "function": "hordes:set_spawntable",
+        "value": [
+          "hordes:drowned"
+        ],
+        "conditions": []
+      },
+      {
+        "function": "hordes:set_spawn_type",
+        "value": "prefer_water",
+        "conditions": []
+      }
+    ],
+    "conditions": [
+      {
+        "name": "hordes:biome",
+        "value": "#minecraft:is_ocean"
+      },
+      {
+        "name": "hordes:not",
+        "value": {
+          "name": "hordes:biome",
+          "value": [
+            "minecraft:frozen_ocean",
+            "minecraft:deep_frozen_ocean"
+          ]
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "pack": {
+    "pack_format": 18,
+    "supported_formats": [
+      18,
+      75
+    ],
+    "description": "Water Caustics WHIMSCAPE Patch"
+  }
+}

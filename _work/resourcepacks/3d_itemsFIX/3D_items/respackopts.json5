@@ -1,0 +1,10 @@
+{
+  id: "pikl",
+  version: 13,
+  capabilities: ["FileFilter", "DirFilter"],
+  conf: {
+      tools: true,
+      armor: true,
+      buckets: true
+    }
+  }

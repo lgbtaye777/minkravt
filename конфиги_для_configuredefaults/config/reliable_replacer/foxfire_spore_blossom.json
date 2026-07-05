@@ -1,0 +1,22 @@
+[
+  {
+    "inputs": [
+      "subwild:short_foxfire"
+    ],
+    "output": "minecraft:spore_blossom",
+    "state_properties": {
+      "facing": "down"
+    },
+    "keep_states": false
+  },
+  {
+    "inputs": [
+      "subwild:long_foxfire"
+    ],
+    "output": "minecraft:spore_blossom",
+    "state_properties": {
+      "facing": "down"
+    },
+    "keep_states": false
+  }
+]

@@ -1,0 +1,6 @@
+{
+  "type": "minecraft:add_features",
+  "biomes": "#minecraft:is_overworld",
+  "features": "clumpy_grass:extra_grass",
+  "step": "vegetal_decoration"
+}

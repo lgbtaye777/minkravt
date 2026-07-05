@@ -1,0 +1,35 @@
+modLoader = "javafml" 
+loaderVersion = "[4,)" 
+license = "GNU LESSER GENERAL PUBLIC LICENSE" 
+licenseURL = "https://github.com/LeoBeliik/ExtremeSoundMuffler/blob/master/LICENSE.txt"
+issueTrackerURL = "https://github.com/LeoBeliik/ExtremeSoundMuffler/issues"
+[[mods]] 
+    modId = "extremesoundmuffler"
+    version = "3.56"
+    displayName = "Extreme Sound Muffler"
+    logoFile = "esm_logo.png"
+    credits=""
+    authors = "LeoBeliik"
+    description = '''This mod allows you to muffle (almost) any sound selectively,
+allowing you to choose the volume of the sound you want between mute and 90%.
+This mod also works Clientside only.'''
+[[mixins]]
+    config = "extremesoundmuffler.mixins.json"
+[[dependencies.extremesoundmuffler]] 
+    modId = "neoforge"
+    type="required"
+    versionRange = "[21.0.143,)"
+    ordering = "NONE"
+    side = "BOTH"
+[[dependencies.extremesoundmuffler]]
+    modId = "minecraft"
+    type="required"
+    versionRange = "[1.21, 1.21.1)"
+    ordering = "NONE"
+    side = "BOTH"
+
+
+
+
+
+

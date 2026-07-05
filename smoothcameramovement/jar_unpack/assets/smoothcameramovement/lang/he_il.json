@@ -1,0 +1,12 @@
+{
+  "key.smoothcameramovement.toggle": "החלף מצלמה חלקה",
+  "message.smoothcameramovement.toggle": "מצלמה חלקה",
+  "message.smoothcameramovement.enabled": "מופעל",
+  "message.smoothcameramovement.disabled": "נָכֶה",
+  "smoothcameramovement.settings.title": "הגדרות מצלמה חלקה",
+  "smoothcameramovement.settings.smoothingFactor": "גורם החלקה: %s",
+  "smoothcameramovement.settings.baseSensitivity": "רגישות לבסיס: %s",
+  "smoothcameramovement.settings.disableInThirdPerson": "השבתת בגוף שלישי: %s",
+  "key.smoothcameramovement.settings": "פתח הגדרות מצלמה",
+  "key.categories.smoothcameramovement": "תנועת מצלמה חלקה"
+}

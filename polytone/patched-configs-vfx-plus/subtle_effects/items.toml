@@ -1,0 +1,38 @@
+﻿# Don't change this! Version used to track needed updates.
+version = 0
+axeStripParticles = true
+axeScrapeParticlesDisplayType = "DEFAULT"
+axeWaxOffParticlesDisplayType = "DEFAULT"
+boneMealUsingParticles = true
+flintAndSteelParticles = false
+increasedItemBreakParticles = true
+waterEvaporateFromBucketSteam = false
+fluidBucketUseParticles = false
+powderSnowBucketUseParticles = false
+powderSnowBucketBlockPlaceSound = true
+lingeringPotionClouds = true
+splashPotionClouds = true
+structureVoidItemMarker = true
+armadilloBrushParticles = true
+spawnEggUseSoundVolume = 0.5
+spawnEggUseParticles = true
+
+[itemRarity]
+particlesDisplayType = "OFF"
+particleColorType = "NAME_COLOR"
+mixedColorName = true
+useItemBorder = false
+colorOverrides = [  ]
+particleMaxHeight = 0.0
+particleMaxSpeed = 0.0
+particleDensity = 0.0
+
+[projectiles]
+enderPearlTrailDensity = 0.5
+xpBottleParticlesDisplayType = "DEFAULT"
+xpBottleParticlesDensity = 10
+eggSmashSoundVolume = 0.5
+eggSplatParticles = true
+snowballTrailDensity = 0.5
+snowballPoofsHaveSnowflakes = false
+snowballPoofSoundVolume = 0.3

@@ -1,0 +1,43 @@
+{
+  "version": 2,
+  "priority": 5,
+  "surface": {
+    "mode": "repaint",
+    "zero_layer_source": "surface"
+  },
+  "supported_blocks": [
+    "minecraft:gravel"
+  ],
+  "preview": {
+    "base": "minecraft:block/gravel",
+    "icon": "minecraft:block/gravel"
+  },
+  "texture_sets": {
+    "selected": "whimscape",
+    "zero_layer": "minecraft:block/gravel",
+    "textures_by_value": {
+      "whimscape": {
+        "1": "softimprints_whimscape:block/imprints/gravel/sets/gravel_layer_1",
+        "2": "softimprints_whimscape:block/imprints/gravel/sets/gravel_layer_2"
+      }
+    }
+  },
+  "layers": [
+    {
+      "value": 1,
+      "enable": true,
+      "expand": 0,
+      "inner_jitter": 0.06,
+      "outer_jitter": 0.2,
+      "erosion": 0.3
+    },
+    {
+      "value": 2,
+      "enable": true,
+      "expand": 1,
+      "inner_jitter": 0.2,
+      "outer_jitter": 0.46,
+      "erosion": 0.48
+    }
+  ]
+}

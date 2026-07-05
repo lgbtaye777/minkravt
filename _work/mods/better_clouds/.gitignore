@@ -1,0 +1,8 @@
+# Project files
+.gradle/
+build/
+run/
+.vscode/
+bin/
+*.sh
+.architectury-transformer/

@@ -1,0 +1,16 @@
+{
+  "pack": {
+    "pack_format": 34,
+    "description": [
+      {
+        "text": "Reshaded 1.21.1 Sodium extended fixed ",
+        "color": "aqua",
+        "bold": true
+      },
+      {
+        "text": "world/entity effects, no GUI, native fog",
+        "color": "gray"
+      }
+    ]
+  }
+}

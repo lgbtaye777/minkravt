@@ -1,0 +1,12 @@
+{
+  "key.smoothcameramovement.toggle": "Chuyển đổi camera trơn tru",
+  "message.smoothcameramovement.toggle": "Camera mịn",
+  "message.smoothcameramovement.enabled": "Đã bật",
+  "message.smoothcameramovement.disabled": "Tàn tật",
+  "smoothcameramovement.settings.title": "Cài đặt máy ảnh trơn tru",
+  "smoothcameramovement.settings.smoothingFactor": "Yếu tố làm mịn: %s",
+  "smoothcameramovement.settings.baseSensitivity": "Độ nhạy cơ sở: %s",
+  "smoothcameramovement.settings.disableInThirdPerson": "Tắt ở người thứ ba: %s",
+  "key.smoothcameramovement.settings": "Mở cài đặt camera",
+  "key.categories.smoothcameramovement": "Chuyển động máy ảnh trơn tru"
+}

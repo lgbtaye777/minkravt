@@ -1,0 +1,4 @@
+{
+    condition: "armor",
+    fallback: "assets/minecraft/holdmyitems/rpo_alt/armor_disabled_punchy"
+}

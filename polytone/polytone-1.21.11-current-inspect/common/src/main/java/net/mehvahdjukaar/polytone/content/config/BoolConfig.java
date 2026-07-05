@@ -1,0 +1,64 @@
+package net.mehvahdjukaar.polytone.content.config;
+
+import com.google.common.collect.ImmutableList;
+import com.mojang.serialization.Codec;
+import com.mojang.serialization.codecs.RecordCodecBuilder;
+import net.minecraft.client.OptionInstance;
+import net.minecraft.client.Options;
+import net.minecraft.client.gui.components.AbstractWidget;
+import net.minecraft.client.gui.components.CycleButton;
+import net.minecraft.network.chat.Component;
+
+import java.util.List;
+import java.util.Map;
+import java.util.Objects;
+import java.util.Optional;
+import java.util.function.Consumer;
+import java.util.function.Function;
+import java.util.function.Supplier;
+
+public class BoolConfig extends PolyConfig<Boolean> implements OptionInstance.CycleableValueSet<Boolean> {
+
+    public static final Codec<BoolConfig> CODEC = RecordCodecBuilder.<BoolConfig>create(instance ->
+                    commonFields(instance, Codec.BOOL)
+                            .apply(instance, BoolConfig::new))
+            .validate(PolyConfig::validatePresets);
+
+    private static final List<Boolean> VALUES = ImmutableList.of(Boolean.TRUE, Boolean.FALSE);
+
+
+    protected BoolConfig(Optional<String> valueTranslation, Map<String, Boolean> presets, int priority, boolean defaultValue) {
+        super(valueTranslation, presets, priority, defaultValue);
+    }
+
+    @Override
+    public Optional<Boolean> validateValue(Boolean object) {
+        return Optional.of(object);
+    }
+
+    @Override
+    public Codec<Boolean> codec() {
+        return Codec.BOOL;
+    }
+
+    public CycleButton.ValueListSupplier<Boolean> valueListSupplier() {
+        return CycleButton.ValueListSupplier.create(VALUES);
+    }
+
+    @Override
+    public Function<OptionInstance<Boolean>, AbstractWidget> createButton(OptionInstance.TooltipSupplier<Boolean> tooltipSupplier, Options options, int i, int j, int k, Consumer<Boolean> consumer) {
+        return (optionInstance) -> {
+            Objects.requireNonNull(optionInstance);
+            return CycleButton.builder(optionInstance.toString, (Supplier<Boolean>) optionInstance::get)
+                    .withValues(this.valueListSupplier())
+                    .withTooltip(tooltipSupplier)
+                    .displayState(CycleButton.DisplayState.VALUE)
+                    .create(i, j, k, 20, Component.empty(), (cycleButton, object) -> {
+                        this.valueSetter().set(optionInstance, object);
+                        consumer.accept(object);
+                        //Update text again
+                        cycleButton.setMessage(cycleButton.createLabelForValue(object));
+                    });
+        };
+    }
+}

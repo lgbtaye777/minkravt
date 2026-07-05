@@ -1,0 +1,12 @@
+{
+  "key.smoothcameramovement.toggle": "Kapcsolja be a sima kamerát",
+  "message.smoothcameramovement.toggle": "Sima kamera",
+  "message.smoothcameramovement.enabled": "Engedélyezve",
+  "message.smoothcameramovement.disabled": "Fogyatékkal élők",
+  "smoothcameramovement.settings.title": "Sima kamerabeállítások",
+  "smoothcameramovement.settings.smoothingFactor": "Simító tényező: %s",
+  "smoothcameramovement.settings.baseSensitivity": "Alapérzékenység: %s",
+  "smoothcameramovement.settings.disableInThirdPerson": "Tiltsa le harmadik személyt: %s",
+  "key.smoothcameramovement.settings": "Nyissa meg a Kamera beállításait",
+  "key.categories.smoothcameramovement": "Zökkenőmentes kamera mozgás"
+}

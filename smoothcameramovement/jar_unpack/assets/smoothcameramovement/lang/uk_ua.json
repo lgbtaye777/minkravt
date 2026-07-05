@@ -1,0 +1,12 @@
+{
+  "key.smoothcameramovement.toggle": "Перемикайте гладку камеру",
+  "message.smoothcameramovement.toggle": "Гладка камера",
+  "message.smoothcameramovement.enabled": "Увімкнено",
+  "message.smoothcameramovement.disabled": "Інвалід",
+  "smoothcameramovement.settings.title": "Гладкі налаштування камери",
+  "smoothcameramovement.settings.smoothingFactor": "Коефіцієнт згладжування: %s",
+  "smoothcameramovement.settings.baseSensitivity": "Основна чутливість: %s",
+  "smoothcameramovement.settings.disableInThirdPerson": "Відключити третю особу: %s",
+  "key.smoothcameramovement.settings": "Відкриті налаштування камери",
+  "key.categories.smoothcameramovement": "Гладкий рух камери"
+}

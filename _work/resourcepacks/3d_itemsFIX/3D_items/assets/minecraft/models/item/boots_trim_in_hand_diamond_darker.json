@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/boots_in_hand",
+  "textures": {
+    "1": "minecraft:item/boots_trim_in_hand_diamond_darker",
+    "particle": "minecraft:item/boots_trim_in_hand_diamond_darker"
+  }
+}

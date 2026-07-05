@@ -1,0 +1,12 @@
+{
+  "sounds:block.acacia_leaves.break": 0.06,
+  "sounds:block.birch_leaves.break": 0.06,
+  "minecraft:block.azalea_leaves.break": 0.06,
+  "minecraft:block.cherry_leaves.break": 0.06,
+  "sounds:block.jungle_leaves.break": 0.06,
+  "minecraft:block.azalea.break": 0.06,
+  "sounds:block.mangrove_leaves.break": 0.06,
+  "minecraft:block.grass.break": 0.06,
+  "minecraft:block.flowering_azalea.break": 0.06,
+  "sounds:block.spruce_leaves.break": 0.06
+}

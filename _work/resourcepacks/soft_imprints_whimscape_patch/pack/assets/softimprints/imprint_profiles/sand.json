@@ -1,0 +1,51 @@
+{
+  "version": 2,
+  "surface": {
+    "mode": "repaint",
+    "zero_layer_source": "surface"
+  },
+  "supported_blocks": [
+    "minecraft:sand"
+  ],
+  "preview": {
+    "base": "minecraft:block/sand",
+    "icon": "softimprints:icon/sand/sand_icon"
+  },
+  "texture_sets": {
+    "selected": "whimscape",
+    "zero_layer": "minecraft:block/sand",
+    "textures_by_value": {
+      "whimscape": {
+        "1": "softimprints_whimscape:block/imprints/sand/sets/sand_layer_1",
+        "2": "softimprints_whimscape:block/imprints/sand/sets/sand_layer_2",
+        "3": "softimprints_whimscape:block/imprints/sand/sets/sand_layer_3"
+      }
+    }
+  },
+  "layers": [
+    {
+      "value": 1,
+      "enable": true,
+      "expand": 0,
+      "inner_jitter": 0.02,
+      "outer_jitter": 0.12,
+      "erosion": 0.16
+    },
+    {
+      "value": 2,
+      "enable": true,
+      "expand": 1,
+      "inner_jitter": 0.18,
+      "outer_jitter": 0.46,
+      "erosion": 0.28
+    },
+    {
+      "value": 3,
+      "enable": true,
+      "expand": 1,
+      "inner_jitter": 0.04,
+      "outer_jitter": 0.34,
+      "erosion": 0.46
+    }
+  ]
+}

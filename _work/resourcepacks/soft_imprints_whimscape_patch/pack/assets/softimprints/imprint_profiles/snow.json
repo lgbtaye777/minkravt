@@ -1,0 +1,53 @@
+{
+  "version": 2,
+  "surface": {
+    "mode": "repaint",
+    "zero_layer_source": "surface"
+  },
+  "supported_blocks": [
+    "minecraft:snow",
+    "minecraft:snow_block",
+    "minecraft:powder_snow"
+  ],
+  "preview": {
+    "base": "minecraft:block/snow",
+    "icon": "softimprints:icon/snow/snow_icon"
+  },
+  "texture_sets": {
+    "selected": "whimscape_visible",
+    "zero_layer": "minecraft:block/snow",
+    "textures_by_value": {
+      "whimscape_visible": {
+        "1": "softimprints_whimscape:block/imprints/snow/sets/snow_layer_1",
+        "2": "softimprints_whimscape:block/imprints/snow/sets/snow_layer_2",
+        "3": "softimprints_whimscape:block/imprints/snow/sets/snow_layer_3"
+      }
+    }
+  },
+  "layers": [
+    {
+      "value": 1,
+      "enable": true,
+      "expand": 0,
+      "inner_jitter": 0.0,
+      "outer_jitter": 0.04,
+      "erosion": 0.18
+    },
+    {
+      "value": 2,
+      "enable": true,
+      "expand": 2,
+      "inner_jitter": 0.04,
+      "outer_jitter": 0.28,
+      "erosion": 0.08
+    },
+    {
+      "value": 3,
+      "enable": true,
+      "expand": 1,
+      "inner_jitter": 0.08,
+      "outer_jitter": 0.22,
+      "erosion": 0.2
+    }
+  ]
+}

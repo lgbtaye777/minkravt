@@ -1,0 +1,83 @@
+//this block is executed for each subproject, as if it was copied and pasted into the buildscript
+subprojects {
+	apply plugin: "java"
+	
+	//defines a function available through ext.gimmeJava (basically, a crude form of gradle plugin)
+	//this configures a project-specific gradle toolchain
+	project.ext.gimmeJava = (int ver) -> {
+		if(ver <= 8) {
+			//For java 6-8 projects, use a java 8 toolchain and set target/source compatibility
+			//It's hard to get actual java 6 toolchains so this will do
+			java.toolchain {
+				project.logger.lifecycle("{}: configuring Java 8 toolchain", project.displayName)
+				languageVersion = JavaLanguageVersion.of(8)
+				vendor = JvmVendorSpec.ADOPTIUM
+			}
+			
+			String compat = "1." + ver
+			//i forgor if setting these on project scope does anything but it can't hurt..?????
+			it.sourceCompatibility = compat
+			it.targetCompatibility = compat
+			tasks.withType(JavaCompile).configureEach {
+				project.logger.lifecycle("{}: setting source/target compatibility to {} on task {}", project.displayName, compat, it.name)
+				sourceCompatibility = compat
+				targetCompatibility = compat
+			}
+		} else {
+			//For newer versions, use the exact requested toolchain and set -release flag
+			java.toolchain {
+				project.logger.lifecycle("{}: configuring Java {} toolchain", project.displayName, ver)
+				languageVersion = JavaLanguageVersion.of(ver)
+				vendor = JvmVendorSpec.ADOPTIUM
+			}
+			
+			tasks.withType(JavaCompile).configureEach {
+				project.logger.lifecycle("{}: setting release to {} on task {}", project.displayName, ver, it.name)
+				options.release = ver
+			}
+		}
+	}
+	
+	//i heard this is good practice? sure
+	tasks.withType(JavaCompile).configureEach {
+		it.options.encoding = "UTF-8"
+	}
+	
+	//probably broken due to all the remapping nonsense that minecraft gradle plugins do
+	//not entirely sure, though (and also not really sure what this does in the first place)
+	tasks.withType(GenerateModuleMetadata) {
+		enabled = false
+	}
+	
+	//substitute ${version} placeholders in certain files in /resources
+	processResources {
+		inputs.property "version", project.version
+		
+		filesMatching(["**/fabric.mod.json", "**/mods.toml", "**/version.properties", "**/mcmod.info", "**/neoforge.mods.toml"]) {
+			expand "version": project.version
+		}
+	}
+	
+	repositories {
+		//mainly so i don't have to keep configuring where to get mixin stuff from a zillion times on forge projects
+		maven {
+			name = "spunchbob"
+			url = "https://repo.spongepowered.org/repository/maven-public/"
+			content {
+				includeGroup "org.spongepowered"
+			}
+		}
+		
+		//i want my nonnull annotations
+		mavenCentral({
+			content {
+				includeGroup("org.jetbrains")
+			}
+		})
+	}
+	
+	//give me my nonnull annotations
+	dependencies {
+		implementation "org.jetbrains:annotations:16.0.2"
+	}
+}

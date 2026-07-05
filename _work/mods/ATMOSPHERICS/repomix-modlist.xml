@@ -1,0 +1,1169 @@
+This file is a merged representation of the entire codebase, combined into a single document by Repomix.
+
+<file_summary>
+This section contains a summary of this file.
+
+<purpose>
+This file contains a packed representation of the entire repository's contents.
+It is designed to be easily consumable by AI systems for analysis, code review,
+or other automated processes.
+</purpose>
+
+<file_format>
+The content is organized as follows:
+1. This summary section
+2. Repository information
+3. Directory structure
+4. Repository files (if enabled)
+5. Multiple file entries, each consisting of:
+  - File path as an attribute
+  - Full contents of the file
+</file_format>
+
+<usage_guidelines>
+- This file should be treated as read-only. Any changes should be made to the
+  original repository files, not this packed version.
+- When processing this file, use the file path to distinguish
+  between different files in the repository.
+- Be aware that this file may contain sensitive information. Handle it with
+  the same level of security as you would the original repository.
+</usage_guidelines>
+
+<notes>
+- Some files may have been excluded based on .gitignore rules and Repomix's configuration
+- Binary files are not included in this packed representation. Please refer to the Repository Structure section for a complete list of file paths, including binary files
+- Files matching patterns in .gitignore are excluded
+- Files matching default ignore patterns are excluded
+- Files are sorted by Git change count (files with more changes are at the bottom)
+</notes>
+
+</file_summary>
+
+<directory_structure>
+.connector/continuity-3.0.0+1.21.neoforge_mapped_moj_1.21.1.jar
+.connector/continuity-3.0.0+1.21.neoforge_mapped_moj_1.21.1.jar.input
+.connector/fabricskyboxes-0.7.4+mc1.21 (1)_mapped_moj_1.21.1.jar
+.connector/fabricskyboxes-0.7.4+mc1.21 (1)_mapped_moj_1.21.1.jar.input
+.connector/fsb-interop-1.4.0+mc1.21-build.54 (1)_mapped_moj_1.21.1.jar
+.connector/fsb-interop-1.4.0+mc1.21-build.54 (1)_mapped_moj_1.21.1.jar.input
+.connector/mob-ai-tweaks-1.11.3-1.21.1_mapped_moj_1.21.1.jar
+.connector/mob-ai-tweaks-1.11.3-1.21.1_mapped_moj_1.21.1.jar.input
+.connector/patch_audit.txt
+.index/amplified-nether.pw.toml
+.index/architectury-api.pw.toml
+.index/atmospherics.pw.toml
+.index/autohud.pw.toml
+.index/c2me-neoforge.pw.toml
+.index/cameraoverhaul.pw.toml
+.index/chunks-fade-in.pw.toml
+.index/cloth-config.pw.toml
+.index/cloud_tweaks.pw.toml
+.index/connector-extras.pw.toml
+.index/connector.pw.toml
+.index/continuity.pw.toml
+.index/dreamwoods-original.pw.toml
+.index/entity-model-features.pw.toml
+.index/entitytexturefeatures.pw.toml
+.index/forgified-fabric-api.pw.toml
+.index/fzzy-config.pw.toml
+.index/gardens-of-the-dead.pw.toml
+.index/incendium.pw.toml
+.index/kotlin-for-forge.pw.toml
+.index/lambdynamiclights.pw.toml
+.index/mob-ai-tweaks.pw.toml
+.index/mru.pw.toml
+.index/nullscape.pw.toml
+.index/oh-the-trees-youll-grow.pw.toml
+.index/paxi.pw.toml
+.index/polytone.pw.toml
+.index/punchy-fpa.pw.toml
+.index/registry-dump.pw.toml
+.index/registry-dumper-3000.pw.toml
+.index/resourcify.pw.toml
+.index/smooth-camera-movement.pw.toml
+.index/sodium-core-shader-support.pw.toml
+.index/sodium.pw.toml
+.index/sound-physics-perfected.pw.toml
+.index/sound.pw.toml
+.index/subtle-effects.pw.toml
+.index/treechop.pw.toml
+.index/yacl.pw.toml
+.index/yungs-api.pw.toml
+Amplified_Nether_26.1_v1.2.14.jar
+architectury-13.0.8-neoforge.jar
+atmospherica-1.0.0.jar
+autohud-8.11+1.21.1-neoforge.jar
+c2me-neoforge-mc1.21.1-0.4.0-alpha.0.112.jar
+CameraOverhaul-v2.1.1-neoforge+mc[1.21-1.21.1].jar
+chunksfadein-neoforge-3.0.23-1.21.jar
+cloth-config-15.0.140-neoforge.jar
+cloud_tweaks+1.21-0.3.1-neoforge.jar.disabled
+connector-2.0.0-beta.14+1.21.1-full.jar
+ConnectorExtras-1.12.1+1.21.1.jar
+continuity-3.0.0+1.21.neoforge.jar
+dreamwoods_original-1.0.2-1.21.1.jar
+entity_model_features-3.2.4-1.21-neoforge.jar
+entity_texture_features_1.21-neoforge-7.1.jar
+fabricskyboxes-0.7.4+mc1.21 (1).jar
+forgified-fabric-api-0.116.7+2.2.4+1.21.1.jar
+fsb-interop-1.4.0+mc1.21-build.54 (1).jar
+fzzy_config-0.7.6+1.21+neoforge.jar
+gardens-of-the-dead-neoforge-5.0.2.jar
+Incendium_1.21.x_v5.4.4.jar
+kotlinforforge-5.11.0-all.jar
+lambdynamiclights-4.8.10+1.21.1.jar
+mob-ai-tweaks-1.11.3-1.21.1.jar
+mru-1.0.19+LTS+1.21.1+neoforge.jar
+Nullscape_1.21.x_v1.2.14.jar
+Oh-The-Trees-Youll-Grow-neoforge-1.21.1-5.0.3.jar
+Paxi-1.21.1-NeoForge-5.1.3.jar
+polytone-neoforge-1.21-3.8.1.jar
+punchy-2.5.8-neoforge-1.21.1.jar
+registry_dump-neoforge-3.0.0.jar
+registry_dumper_3000-neoforge-1.1.0.jar
+Resourcify (1.21.1-neoforge)-1.8.3.jar
+smoothcameramovement-neoforge-1.21.1-1.0.2.jar
+sodium-neoforge-0.6.13+mc1.21.1.jar
+sodiumcoreshadersupport-1.3.4-mc1.21.1-sodium0.6.13-neoforge.jar
+sound_physics_perfected-1.17.3+1.21.1-neoforge.jar
+sounds-2.4.22+lts+1.21.1-neoforge.jar
+SubtleEffects-neoforge-1.21.1-1.14.3.jar
+TreeChop-1.21.1-neoforge-0.19.3.jar
+yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar
+YungsApi-1.21.1-NeoForge-5.1.6.jar
+</directory_structure>
+
+<files>
+This section contains the contents of the repository's files.
+
+<file path=".connector/continuity-3.0.0+1.21.neoforge_mapped_moj_1.21.1.jar.input">
+2.0.0-beta.14+1.21.1,client,4cc0a4a09ae09c64bb567e42381652b700f9cade5067a75e83115662cc475f0a
+</file>
+
+<file path=".connector/fabricskyboxes-0.7.4+mc1.21 (1)_mapped_moj_1.21.1.jar.input">
+2.0.0-beta.14+1.21.1,client,2f5ac4450a5ba163946aa73fe84f989f99f0b216d7703a38bd9e75f630571efd
+</file>
+
+<file path=".connector/fsb-interop-1.4.0+mc1.21-build.54 (1)_mapped_moj_1.21.1.jar.input">
+2.0.0-beta.14+1.21.1,client,2910e0dbf307409801b36bda5ac353bfe3e48d7d0891bcdbe397ee27b6e0d455
+</file>
+
+<file path=".connector/mob-ai-tweaks-1.11.3-1.21.1_mapped_moj_1.21.1.jar.input">
+2.0.0-beta.14+1.21.1,client,86d762a91cbdbcf475ff9dfced7179f83491c2f2943d8bab6e34e374aa043cb5
+</file>
+
+<file path=".connector/patch_audit.txt">
+==== Connector Mixin Patch Audit Summary ====
+Successful: 3
+Partial: 0
+Failed: 0 (2 ignored)
+Success rate: 60.00%        Accuracy: 60.00%
+=============================================
+
+=============== Failed mixins ===============
+(ignored) com/notunanancyowen/mait/mixin/SkeletonTrapMixin spawnThisGuyAndAddEmToTheTeam(Lnet/minecraft/world/entity/Entity;)Lnet/minecraft/world/entity/Entity;
+(ignored) com/notunanancyowen/mait/mixin/SkeletonTrapMixin doTheThing(Lorg/spongepowered/asm/mixin/injection/callback/CallbackInfo;)V
+=============================================
+
+Mixin method com/notunanancyowen/mait/mixin/RangedCrossbowAttackGoalMixin fixCrossbowUseBug(Lnet/minecraft/world/InteractionHand;)Lnet/minecraft/world/InteractionHand;
+  >> Using org.sinytra.adapter.patch.processor.PropertyProcessor
+     - Set property 'method' to: MethodQualifier[owner=null, name=tick, desc=()V]
+     - Set property 'at' to: AtData{value=INVOKE, target=Lnet/minecraft/world/entity/projectile/ProjectileUtil;getWeaponHoldingHand(Lnet/minecraft/world/entity/LivingEntity;Ljava/util/function/Predicate;)Lnet/minecraft/world/InteractionHand;}
+
+Mixin method com/notunanancyowen/mait/mixin/RangedBowAttackGoalMixin fixBowUseBug(Lnet/minecraft/world/InteractionHand;)Lnet/minecraft/world/InteractionHand;
+  >> Using org.sinytra.adapter.patch.processor.PropertyProcessor
+     - Set property 'method' to: MethodQualifier[owner=null, name=tick, desc=()V]
+     - Set property 'at' to: AtData{value=INVOKE, target=Lnet/minecraft/world/entity/projectile/ProjectileUtil;getWeaponHoldingHand(Lnet/minecraft/world/entity/LivingEntity;Ljava/util/function/Predicate;)Lnet/minecraft/world/InteractionHand;}
+
+Mixin method com/notunanancyowen/mait/mixin/RangedBowAttackGoalMixin suppressThisBowPull(Lorg/spongepowered/asm/mixin/injection/callback/CallbackInfo;)V
+  >> Using org.sinytra.adapter.patch.processor.PropertyProcessor
+     - Set property 'method' to: MethodQualifier[owner=null, name=tick, desc=()V]
+     - Set property 'at' to: AtData{value=INVOKE, target=Lnet/minecraft/world/entity/Mob;startUsingItem(Lnet/minecraft/world/InteractionHand;)V}
+</file>
+
+<file path=".index/amplified-nether.pw.toml">
+filename = 'Amplified_Nether_26.1_v1.2.14.jar'
+name = 'Amplified Nether'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge', 'forge', 'quilt', 'fabric' ]
+x-prismlauncher-mc-versions = [
+    '1.20',
+    '1.20.1',
+    '1.20.2',
+    '1.20.3',
+    '1.20.4',
+    '1.20.5',
+    '1.20.6',
+    '1.21',
+    '1.21.1',
+    '1.21.2',
+    '1.21.3',
+    '1.21.4',
+    '1.21.5',
+    '1.21.6',
+    '1.21.7',
+    '1.21.8',
+    '1.21.9',
+    '1.21.10',
+    '1.21.11',
+    '26.1',
+    '26.1.1',
+    '26.1.2'
+]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.2.14'
+
+[download]
+hash = '4b065fdb8ed5c6d2e6f6e3e94e8f856d9c3e97672e09e068be492234f7dddc4f81497ba77c032a33c5b34fb9ba6bdf5e75e38c5b445ca1ef2861794ef7156a62'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/wXiGiyGX/versions/rp2A0tDf/Amplified_Nether_26.1_v1.2.14.jar'
+
+[update.modrinth]
+mod-id = 'wXiGiyGX'
+version = 'rp2A0tDf'
+</file>
+
+<file path=".index/architectury-api.pw.toml">
+filename = 'architectury-13.0.8-neoforge.jar'
+name = 'Architectury API'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '13.0.8+neoforge'
+
+[download]
+hash = '65e3664953385d880320dd6bb818bcb96d361c07c53e2a7f65e64c6a47720ee26b233224ae9cad465ef0b2bbaefdaf30fb0175a983cecd91de058817d6fcf57e'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/lhGA9TYQ/versions/ZxYGwlk0/architectury-13.0.8-neoforge.jar'
+
+[update.modrinth]
+mod-id = 'lhGA9TYQ'
+version = 'ZxYGwlk0'
+</file>
+
+<file path=".index/atmospherics.pw.toml">
+filename = 'atmospherica-1.0.0.jar'
+name = 'ATMOSPHERICS'
+side = 'client'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'alpha'
+x-prismlauncher-version-number = '1.0'
+
+[download]
+hash = '08c8c0865cdc500ac5ddde1c97c3d1a69ddd9bfbc21d828f13905ded6571d68752f2ba3c648537966f07932a72827e72c15aae74b1d010c2617765646a378752'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/ft2cYBpB/versions/5Z6JuGV7/atmospherica-1.0.0.jar'
+
+[update.modrinth]
+mod-id = 'ft2cYBpB'
+version = '5Z6JuGV7'
+</file>
+
+<file path=".index/autohud.pw.toml">
+filename = 'autohud-8.11+1.21.1-neoforge.jar'
+name = 'Auto HUD'
+side = 'client'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '8.11+1.21.1-neoforge'
+
+[download]
+hash = '6d007ca6d35b751e0c9a079d00f4a816fd03d4d79aa23c09d80f453853f0b67a538bc311b56cbd491275983d26a86293f3efc8feacef46bb48cc9f67ea07cd07'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/temczoTQ/versions/JlBOYx2k/autohud-8.11%2B1.21.1-neoforge.jar'
+
+[update.modrinth]
+mod-id = 'temczoTQ'
+version = 'JlBOYx2k'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'mOgUt4GM'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '1eAoo2KR'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'P7dR8mSH'
+type = 'REQUIRED'
+</file>
+
+<file path=".index/c2me-neoforge.pw.toml">
+filename = 'c2me-neoforge-mc1.21.1-0.4.0-alpha.0.112.jar'
+name = 'Concurrent Chunk Management Engine (NeoForge)'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'alpha'
+x-prismlauncher-version-number = '0.4.0-alpha.0.112+1.21.1'
+
+[download]
+hash = '45894703cd7c8169f967552db2fd62570d97baf5fbc14cd6f1349c724b4b5844ee0da27200a54f92cfc5a480265e9f5f65a081b5a7b82162407595a7bd539259'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/COlSi5iR/versions/GzlGNw5O/c2me-neoforge-mc1.21.1-0.4.0-alpha.0.112.jar'
+
+[update.modrinth]
+mod-id = 'COlSi5iR'
+version = 'GzlGNw5O'
+</file>
+
+<file path=".index/cameraoverhaul.pw.toml">
+filename = 'CameraOverhaul-v2.1.1-neoforge+mc[1.21-1.21.1].jar'
+name = 'Camera Overhaul'
+side = 'client'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '2.1.1-neoforge+mc.1.21-1.21.1'
+
+[download]
+hash = 'dd49b1269f8459d58d6157f5ed1b3cf77c9c42d67d726f7d18fd25b48339a56c192dd303892032f38c5cd8754be718cdb5b26d2f8d47284791ff14fa70ce7b7b'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/m0oRwcZx/versions/VJYAujQV/CameraOverhaul-v2.1.1-neoforge%2Bmc%5B1.21-1.21.1%5D.jar'
+
+[update.modrinth]
+mod-id = 'm0oRwcZx'
+version = 'VJYAujQV'
+
+[[x-prismlauncher-dependencies]]
+addonId = '9s6osm5g'
+type = 'REQUIRED'
+</file>
+
+<file path=".index/chunks-fade-in.pw.toml">
+filename = 'chunksfadein-neoforge-3.0.23-1.21.jar'
+name = 'Chunks fade in'
+side = 'client'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'v3.0.23-1.21-neoforge'
+
+[download]
+hash = '2ff97e30e035726e1d8f79a0f0f483a475fda003fdb8fa885dd5306cffae69f8667be8a953b48eba7463f7981d1153c500eddebb9dbbf2803dec48c8056fc530'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/JaNmzvA8/versions/2hqhJET1/chunksfadein-neoforge-3.0.23-1.21.jar'
+
+[update.modrinth]
+mod-id = 'JaNmzvA8'
+version = '2hqhJET1'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'AANobbMI'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'YL57xq9U'
+type = 'OPTIONAL'
+</file>
+
+<file path=".index/cloth-config.pw.toml">
+filename = 'cloth-config-15.0.140-neoforge.jar'
+name = 'Cloth Config API'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '15.0.140+neoforge'
+
+[download]
+hash = 'aaf9b010955b8cd294e5a92f069985b18729fd5e2cf22d351f1dff9680f15488688803ec41e77e941cbde130ceb535014ca4c868047d80ab69c2d508e216654d'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/9s6osm5g/versions/izKINKFg/cloth-config-15.0.140-neoforge.jar'
+
+[update.modrinth]
+mod-id = '9s6osm5g'
+version = 'izKINKFg'
+</file>
+
+<file path=".index/cloud_tweaks.pw.toml">
+filename = 'cloud_tweaks+1.21-0.3.1-neoforge.jar'
+name = 'Cloud Tweaks'
+side = 'client'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '0.3.1+1.21'
+
+[download]
+hash = '86bb33fd559478e826a8457d619acc7889fcd49ba9ae96566a1fabce024fb29fd69db8c5c777fa920dce36a54ef1cc58e0cdbd140d71ccf95c0ab8c3ab43fb8f'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/3VF0kOsp/versions/aYC3kS0y/cloud_tweaks%2B1.21-0.3.1-neoforge.jar'
+
+[update.modrinth]
+mod-id = '3VF0kOsp'
+version = 'aYC3kS0y'
+</file>
+
+<file path=".index/connector-extras.pw.toml">
+filename = 'ConnectorExtras-1.12.1+1.21.1.jar'
+name = 'Connector Extras'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.12.1+1.21.1'
+
+[download]
+hash = 'ff9fc5d48a81e820c8c26b8a045e0ab7a3b0e9b5eaee7369b2eadb3f93d7eb423255073dfc327d131cb667df93be066560f3704b4cc8a12b07486b98a12bad1d'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/FYpiwiBR/versions/dgLCqZyo/ConnectorExtras-1.12.1%2B1.21.1.jar'
+
+[update.modrinth]
+mod-id = 'FYpiwiBR'
+version = 'dgLCqZyo'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'lhGA9TYQ'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'nfn13YXA'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'kkmrDlKT'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'u6dRKJwZ'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'umyGl7zF'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 't5W7Jfwy'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '8BmcQJ2H'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'fRiHVvU7'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'u58R1TMW'
+type = 'REQUIRED'
+</file>
+
+<file path=".index/connector.pw.toml">
+filename = 'connector-2.0.0-beta.14+1.21.1-full.jar'
+name = 'Sinytra Connector'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'beta'
+x-prismlauncher-version-number = '2.0.0-beta.14+1.21.1'
+
+[download]
+hash = '6ed3168c2c7dad2606ada1fdf63ee412bb8bb5620718a702f6ac51310e671f2f93ab46fc96400e258f4433e51b96f9dd21441e1a8963d8b356c75b578e156dcc'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/u58R1TMW/versions/1i8teo7m/connector-2.0.0-beta.14%2B1.21.1-full.jar'
+
+[update.modrinth]
+mod-id = 'u58R1TMW'
+version = '1i8teo7m'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'FYpiwiBR'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'Aqlf1Shp'
+type = 'REQUIRED'
+</file>
+
+<file path=".index/continuity.pw.toml">
+filename = 'continuity-3.0.0+1.21.neoforge.jar'
+name = 'Continuity'
+side = 'client'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '3.0.0+1.21.neoforge'
+
+[download]
+hash = '320b6def6073ce0ffc0ce2bd7cdb66324467ea3e7cec05508f32d78f65c60ff3e155394b94c60f62e059404ec0ca3fc6112987a5764a8f85241d3026a2ee4935'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/1IjD5062/versions/eXGUs5sy/continuity-3.0.0%2B1.21.neoforge.jar'
+
+[update.modrinth]
+mod-id = '1IjD5062'
+version = 'eXGUs5sy'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'u58R1TMW'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'Aqlf1Shp'
+type = 'REQUIRED'
+</file>
+
+<file path=".index/dreamwoods-original.pw.toml">
+filename = 'dreamwoods_original-1.0.2-1.21.1.jar'
+name = 'Dreamwoods Original'
+side = 'server'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge', 'forge', 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'dreamwoods_original-1.0.2-1.21.1.jar'
+
+[download]
+hash = 'c3ceb64d76c093476cfe272871edddfc849844a6'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 6775715
+project-id = 1300890
+</file>
+
+<file path=".index/entity-model-features.pw.toml">
+filename = 'entity_model_features-3.2.4-1.21-neoforge.jar'
+name = '[EMF] Entity Model Features'
+side = 'client'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '3.2.4-neoforge-1.21'
+
+[download]
+hash = '840866c0b5168b04713652cf31d8a8bc6ed47d9748a78e0e9f07d201e03d2a276f0edfe727a8bffebe7396595876499d8d4f420fc2ff2e71fbc45128ca6c4e11'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/4I1XuqiY/versions/PAYgk63v/entity_model_features-3.2.4-1.21-neoforge.jar'
+
+[update.modrinth]
+mod-id = '4I1XuqiY'
+version = 'PAYgk63v'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'BVzZfTc1'
+type = 'REQUIRED'
+</file>
+
+<file path=".index/entitytexturefeatures.pw.toml">
+filename = 'entity_texture_features_1.21-neoforge-7.1.jar'
+name = '[ETF] Entity Texture Features'
+side = 'client'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '7.1-neoforge-1.21'
+
+[download]
+hash = 'fc4b6a75ad57defb944d188fac78e45a33342a2c2a2b0e673c81ac370df09335d4371c8e10bea8f593da4b1f1c2fcc361c124b274ee4b3c2ae75571f00742059'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/BVzZfTc1/versions/YEMROAHv/entity_texture_features_1.21-neoforge-7.1.jar'
+
+[update.modrinth]
+mod-id = 'BVzZfTc1'
+version = 'YEMROAHv'
+</file>
+
+<file path=".index/forgified-fabric-api.pw.toml">
+filename = 'forgified-fabric-api-0.116.7+2.2.4+1.21.1.jar'
+name = 'Forgified Fabric API'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '0.116.7+2.2.4+1.21.1'
+
+[download]
+hash = '858acb32a79e7ed1f37472bd7c50e3d2f47c7d7f6e734a8cece3800eb30d565a09580c261778ea73a0ae25e10e9eb9b16866012fe61d24f671b0ffe3ae2377dd'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/Aqlf1Shp/versions/7nHK7hMg/forgified-fabric-api-0.116.7%2B2.2.4%2B1.21.1.jar'
+
+[update.modrinth]
+mod-id = 'Aqlf1Shp'
+version = '7nHK7hMg'
+</file>
+
+<file path=".index/fzzy-config.pw.toml">
+filename = 'fzzy_config-0.7.6+1.21+neoforge.jar'
+name = 'Fzzy Config'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '0.7.6+1.21+neoforge'
+
+[download]
+hash = '6071890aba7f2273c9fd508914acc7850de9d986423760f9ce416875ffa04eea2ad71a7a6f4d5f90f0625a672f6f54606778d11151b155f3fd98c223c61a4a6d'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/hYykXjDp/versions/MAPG6cXE/fzzy_config-0.7.6%2B1.21%2Bneoforge.jar'
+
+[update.modrinth]
+mod-id = 'hYykXjDp'
+version = 'MAPG6cXE'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'ordsPcFz'
+type = 'REQUIRED'
+</file>
+
+<file path=".index/gardens-of-the-dead.pw.toml">
+filename = 'gardens-of-the-dead-neoforge-5.0.2.jar'
+name = 'Gardens of the Dead'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '5.0.2'
+
+[download]
+hash = '862a8a7cc63f80a07a626b91d9d1319c8fbb71610ad2b525b6af955bcd0622cfd39c16fe2b0376f6c71cf2a02dc0568b3540812bbb79518399bb475160d75183'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/lg1TPRFm/versions/YfbXE0Lc/gardens-of-the-dead-neoforge-5.0.2.jar'
+
+[update.modrinth]
+mod-id = 'lg1TPRFm'
+version = 'YfbXE0Lc'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'lhGA9TYQ'
+type = 'REQUIRED'
+</file>
+
+<file path=".index/incendium.pw.toml">
+filename = 'Incendium_1.21.x_v5.4.4.jar'
+name = 'Incendium'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge', 'forge', 'quilt', 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1', '1.21.2', '1.21.3', '1.21.4' ]
+x-prismlauncher-release-type = 'alpha'
+x-prismlauncher-version-number = '5.4.4'
+
+[download]
+hash = 'ca897be9059ea691860715dac6c0ccd934720d7d42c8af45b95257e8f91a6c9470f506bfb9ef3c770e6a6c57e58885add2126150a35927848817433fd227ce0e'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/ZVzW5oNS/versions/7mVvV9Th/Incendium_1.21.x_v5.4.4.jar'
+
+[update.modrinth]
+mod-id = 'ZVzW5oNS'
+version = '7mVvV9Th'
+</file>
+
+<file path=".index/kotlin-for-forge.pw.toml">
+filename = 'kotlinforforge-5.11.0-all.jar'
+name = 'Kotlin for Forge'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge', 'forge' ]
+x-prismlauncher-mc-versions = [ '1.20.6', '1.21', '1.21.1', '1.21.2', '1.21.3', '1.21.4', '1.21.5' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '5.11.0'
+
+[download]
+hash = 'b32faa6d616511aff4f8b32197877c53b9f8bee103884ec37c632b5d017bb59a498ec971b68d8d94787043b0c5be666a330b61d285033c341bff83ac28a90992'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/ordsPcFz/versions/NrSebcsG/kotlinforforge-5.11.0-all.jar'
+
+[update.modrinth]
+mod-id = 'ordsPcFz'
+version = 'NrSebcsG'
+</file>
+
+<file path=".index/lambdynamiclights.pw.toml">
+filename = 'lambdynamiclights-4.8.10+1.21.1.jar'
+name = 'LambDynamicLights - Dynamic Lights'
+side = 'client'
+x-prismlauncher-loaders = [ 'neoforge', 'quilt', 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '4.8.10+1.21.1'
+
+[download]
+hash = '2a8ca94cd56e9e5ed046126f4b03edba2965c8fe76210ebc5ca53bb075832274dce1cb438082fbc2aea268f93986ad17b6231afad7c100359a9185bba517c4f9'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/yBW8D80W/versions/DZDOX6ps/lambdynamiclights-4.8.10%2B1.21.1.jar'
+
+[update.modrinth]
+mod-id = 'yBW8D80W'
+version = 'DZDOX6ps'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'reCfnRvJ'
+type = 'INCOMPATIBLE'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'PxQSWIcD'
+type = 'INCOMPATIBLE'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'P7dR8mSH'
+type = 'REQUIRED'
+</file>
+
+<file path=".index/mob-ai-tweaks.pw.toml">
+filename = 'mob-ai-tweaks-1.11.3-1.21.1.jar'
+name = 'Mob AI Tweaks'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge', 'forge', 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.11.3'
+
+[download]
+hash = '2382dfd0c44fd9e9c118c3ce8c4daacefb9cb7a9fe297b283721bfbceb05540b20d85cec07e0ff4712402d1a343180858b3ff5df7bcbd5c7ca52f7344968f885'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/egIM2bKK/versions/GkSAJ4i8/mob-ai-tweaks-1.11.3-1.21.1.jar'
+
+[update.modrinth]
+mod-id = 'egIM2bKK'
+version = 'GkSAJ4i8'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'u58R1TMW'
+type = 'OPTIONAL'
+</file>
+
+<file path=".index/mru.pw.toml">
+filename = 'mru-1.0.19+LTS+1.21.1+neoforge.jar'
+name = 'M.R.U'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.0.19+LTS+1.21.1-neoforge'
+
+[download]
+hash = 'c0b39727c6d4e312cc6a6e6e5137149ecf907f3c9a518313e4188a05c8301b80c088fb62f7096831e9aa1026fc95a09d79b99fc43456f8da2a1ee36e9a86154d'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/SNVQ2c0g/versions/qYqVf5jP/mru-1.0.19%2BLTS%2B1.21.1%2Bneoforge.jar'
+
+[update.modrinth]
+mod-id = 'SNVQ2c0g'
+version = 'qYqVf5jP'
+</file>
+
+<file path=".index/nullscape.pw.toml">
+filename = 'Nullscape_1.21.x_v1.2.14.jar'
+name = 'Nullscape'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge', 'forge', 'quilt', 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1', '1.21.2', '1.21.3', '1.21.4', '1.21.5', '1.21.6', '1.21.7', '1.21.8', '1.21.9', '1.21.10' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.2.14'
+
+[download]
+hash = 'b35a9dfdc7180ca851aea378ee4687e18b3aae717c16870a7762afc67dc0c77598fb2c4a62cb12d6ed0eacf7c9166520e0a3e7dce20da09817065d27e62c8b44'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/LPjGiSO4/versions/3fv8O3xX/Nullscape_1.21.x_v1.2.14.jar'
+
+[update.modrinth]
+mod-id = 'LPjGiSO4'
+version = '3fv8O3xX'
+</file>
+
+<file path=".index/oh-the-trees-youll-grow.pw.toml">
+filename = 'Oh-The-Trees-Youll-Grow-neoforge-1.21.1-5.0.3.jar'
+name = "Oh The Trees You'll Grow"
+side = 'server'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = "Oh-The-Trees-You'll-Grow-NeoForge-1.21.1-5.0.3"
+
+[download]
+hash = '7e419f6c05662b76ec88da60583960ed3f3095ff'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 5691181
+project-id = 962544
+</file>
+
+<file path=".index/paxi.pw.toml">
+filename = 'Paxi-1.21.1-NeoForge-5.1.3.jar'
+name = 'Paxi'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.21.1-NeoForge-5.1.3'
+
+[download]
+hash = 'ed6a33eb9a4ac6ce4dd0cd03a45aba6068536121ab89cd4040d8c53964d59a7a8ceaee2f3bae13a3df3813eaf8d4fc4f82883e28ac4577b53aa26b750a181699'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/CU0PAyzb/versions/CLZfFbCx/Paxi-1.21.1-NeoForge-5.1.3.jar'
+
+[update.modrinth]
+mod-id = 'CU0PAyzb'
+version = 'CLZfFbCx'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'Ua7DFN59'
+type = 'REQUIRED'
+</file>
+
+<file path=".index/polytone.pw.toml">
+filename = 'polytone-neoforge-1.21-3.8.1.jar'
+name = 'Polytone'
+side = 'client'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'beta'
+x-prismlauncher-version-number = '1.21-3.8.1'
+
+[download]
+hash = '4e8956f2bbfbe99cc854a551473d9275b3c6cd5e187c9ad6a2006ded12d18e9fe114465b3bf17329ff2d2639e9a4e8999169bcb56979436e3f06f6a6c5392b79'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/3qAYkBMB/versions/bxNMDINa/polytone-neoforge-1.21-3.8.1.jar'
+
+[update.modrinth]
+mod-id = '3qAYkBMB'
+version = 'bxNMDINa'
+</file>
+
+<file path=".index/punchy-fpa.pw.toml">
+filename = 'punchy-2.5.8-neoforge-1.21.1.jar'
+name = 'Punchy!'
+side = 'client'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '2.5.8'
+
+[download]
+hash = '76ad8154ecc2845f79681d77735f808795945cfd8b2e5e95d6ccc57cc380fc40c5d70af317642603aecf9446bccb3231690a34e65f45ca6844d33d40d2decdfa'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/8aoMKplv/versions/wO1AycnO/punchy-2.5.8-neoforge-1.21.1.jar'
+
+[update.modrinth]
+mod-id = '8aoMKplv'
+version = 'wO1AycnO'
+</file>
+
+<file path=".index/registry-dump.pw.toml">
+filename = 'registry_dump-neoforge-3.0.0.jar'
+name = 'Registry Dump'
+side = 'server'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '3.0.0'
+
+[download]
+hash = '42e050f52f5e9cb6def6e535f6215b360c46031fc463f86a19199d9317f2d0da847a01c5a9a182914edb08f3c58d09769a10b09fd664ec16cd1b5001e740587d'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/UAzbcRGX/versions/Iq83Su0A/registry_dump-neoforge-3.0.0.jar'
+
+[update.modrinth]
+mod-id = 'UAzbcRGX'
+version = 'Iq83Su0A'
+</file>
+
+<file path=".index/registry-dumper-3000.pw.toml">
+filename = 'registry_dumper_3000-neoforge-1.1.0.jar'
+name = 'Registry Dumper 3000'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'v1.1.0'
+
+[download]
+hash = 'd06ca1f262520b8eb69277da6f339f0cd43c365e4f307f3ec52c7bfea3c485a767c452cfb3fb33bcee4ad2227390ae407e99f82c42aeef302a68ee6151218059'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/TrVqGBB2/versions/n7r6EVFv/registry_dumper_3000-neoforge-1.1.0.jar'
+
+[update.modrinth]
+mod-id = 'TrVqGBB2'
+version = 'n7r6EVFv'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'lhGA9TYQ'
+type = 'REQUIRED'
+</file>
+
+<file path=".index/resourcify.pw.toml">
+filename = 'Resourcify (1.21.1-neoforge)-1.8.3.jar'
+name = 'Resourcify'
+side = 'client'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.8.3'
+
+[download]
+hash = '9e3a0f2a4d39a5ae413c726c6000a5158660c760c0735a46bda139792b4027b3288dec778226d40bdf16a8a9b742d26f25ceb87d1817f716244212ece439c168'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/RLzHAoZe/versions/SgqYYRyl/Resourcify %281.21.1-neoforge%29-1.8.3.jar'
+
+[update.modrinth]
+mod-id = 'RLzHAoZe'
+version = 'SgqYYRyl'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'ordsPcFz'
+type = 'REQUIRED'
+</file>
+
+<file path=".index/smooth-camera-movement.pw.toml">
+filename = 'smoothcameramovement-neoforge-1.21.1-1.0.2.jar'
+name = 'Smooth Camera Movement'
+side = 'client'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1', '1.21.2', '1.21.3', '1.21.4', '1.21.5' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.0.2'
+
+[download]
+hash = '4d65857b45992332496ba802ced601c37db8eefd34c01752e3c57b25467bccd79a6bdf30cb11255027756d9f62839cf3db14052182b1bb2ab5ee326cc6806715'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/LT2f8jPF/versions/Atba2uui/smoothcameramovement-neoforge-1.21.1-1.0.2.jar'
+
+[update.modrinth]
+mod-id = 'LT2f8jPF'
+version = 'Atba2uui'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'lhGA9TYQ'
+type = 'REQUIRED'
+</file>
+
+<file path=".index/sodium-core-shader-support.pw.toml">
+filename = 'sodiumcoreshadersupport-1.3.4-mc1.21.1-sodium0.6.13-neoforge.jar'
+name = 'Sodium Core Shader Support'
+side = 'client'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.3.4-sodium0.6.13-neoforge'
+
+[download]
+hash = 'f859ce57011071dded63b1db625e194eb7b3717e25c18e6be2611ab7cb5a7ff9923dafc216e5666726ca1f8c7d78e8216b56dce91544fe517388dbb127e515dd'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/G8yJPRdl/versions/vnyCIona/sodiumcoreshadersupport-1.3.4-mc1.21.1-sodium0.6.13-neoforge.jar'
+
+[update.modrinth]
+mod-id = 'G8yJPRdl'
+version = 'vnyCIona'
+</file>
+
+<file path=".index/sodium.pw.toml">
+filename = 'sodium-neoforge-0.6.13+mc1.21.1.jar'
+name = 'Sodium'
+side = 'client'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'mc1.21.1-0.6.13-neoforge'
+
+[download]
+hash = 'ce58f34d05d96c0a109a5cea23c741f6bdb2e6be31fc087c5989274cefca5f10ba0c08c62083cf554a51f2c7667bf46e4164383f675c844e77633aef2659996b'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/AANobbMI/versions/Pb3OXVqC/sodium-neoforge-0.6.13%2Bmc1.21.1.jar'
+
+[update.modrinth]
+mod-id = 'AANobbMI'
+version = 'Pb3OXVqC'
+</file>
+
+<file path=".index/sound-physics-perfected.pw.toml">
+filename = 'sound_physics_perfected-1.17.3+1.21.1-neoforge.jar'
+name = 'Sound Physics Perfected'
+side = 'client'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.17.3'
+
+[download]
+hash = 'e144d069007c58a784c6ca488996d82c77fefc6e7d1749943d1c3f80f9f24fb3ef2ee53ffd48fe5ded1900f6417b87505bc20c5dbfd17e69ab6110fef19baf46'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/KS6Hbu9Z/versions/rljqrkhf/sound_physics_perfected-1.17.3%2B1.21.1-neoforge.jar'
+
+[update.modrinth]
+mod-id = 'KS6Hbu9Z'
+version = 'rljqrkhf'
+
+[[x-prismlauncher-dependencies]]
+addonId = '1eAoo2KR'
+type = 'REQUIRED'
+</file>
+
+<file path=".index/sound.pw.toml">
+filename = 'sounds-2.4.22+lts+1.21.1-neoforge.jar'
+name = 'Sounds'
+side = 'client'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '2.4.22+lts+1.21.1-neoforge'
+
+[download]
+hash = '0dbfe1cd74be45241c5e95354e6466af10cb50ce780d87672337bd4de03fa708dc56eb013040bb2a02a941cf19b2b282385c6a5305695a4de3534627c645f053'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/ZouiUX7t/versions/kti7i9SG/sounds-2.4.22%2Blts%2B1.21.1-neoforge.jar'
+
+[update.modrinth]
+mod-id = 'ZouiUX7t'
+version = 'kti7i9SG'
+
+[[x-prismlauncher-dependencies]]
+addonId = '1eAoo2KR'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'SKW62Pht'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'SNVQ2c0g'
+type = 'REQUIRED'
+</file>
+
+<file path=".index/subtle-effects.pw.toml">
+filename = 'SubtleEffects-neoforge-1.21.1-1.14.3.jar'
+name = 'Subtle Effects'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.14.3'
+
+[download]
+hash = 'efaf415d9dad768ac9b3893973349db65d7848b42d99952e82dbd1b0e66163ba09cfc2233953a8887b54da5ef52e366d7fa18f1b467e05780639be10a0e1e0ef'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/4q8UOK1d/versions/s3Fo4cDk/SubtleEffects-neoforge-1.21.1-1.14.3.jar'
+
+[update.modrinth]
+mod-id = '4q8UOK1d'
+version = 's3Fo4cDk'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'hYykXjDp'
+type = 'REQUIRED'
+</file>
+
+<file path=".index/treechop.pw.toml">
+filename = 'TreeChop-1.21.1-neoforge-0.19.3.jar'
+name = "HT's TreeChop"
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '0.19.3'
+
+[download]
+hash = 'f7e2dba5b40d544383048e9cb846977b01eca7f653d6513cf9d2b26abd10ab5d73eefe3956a0759cb342c7ac8af41e61fc338873ca47a8e4899e4407cb44b17d'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/gHoB7SHO/versions/iLXWmfax/TreeChop-1.21.1-neoforge-0.19.3.jar'
+
+[update.modrinth]
+mod-id = 'gHoB7SHO'
+version = 'iLXWmfax'
+</file>
+
+<file path=".index/yacl.pw.toml">
+filename = 'yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar'
+name = 'YetAnotherConfigLib (YACL)'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '3.8.2+1.21.1-neoforge'
+
+[download]
+hash = '583de19b927ce8050c2b7d5e60b75accc69e325e5aac85c27994c82a9dec2e4e078343fa1d4c3a10d4bd7e0e524e0b3b246a18cf03db01e363a1e6f865adcf48'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/1eAoo2KR/versions/7TVdVtxF/yet_another_config_lib_v3-3.8.2%2B1.21.1-neoforge.jar'
+
+[update.modrinth]
+mod-id = '1eAoo2KR'
+version = '7TVdVtxF'
+</file>
+
+<file path=".index/yungs-api.pw.toml">
+filename = 'YungsApi-1.21.1-NeoForge-5.1.6.jar'
+name = "YUNG's API"
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.21.1-NeoForge-5.1.6'
+
+[download]
+hash = '5f36d5166a67a156df52699071f20219bc2320b3c4fbcd9dac38631f66136f034e3219ac89ff4bfb6e26e4c68513a94c833797f2e5ed5bf58cfa1531eeed162d'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/Ua7DFN59/versions/ZB22DE9q/YungsApi-1.21.1-NeoForge-5.1.6.jar'
+
+[update.modrinth]
+mod-id = 'Ua7DFN59'
+version = 'ZB22DE9q'
+</file>
+
+</files>

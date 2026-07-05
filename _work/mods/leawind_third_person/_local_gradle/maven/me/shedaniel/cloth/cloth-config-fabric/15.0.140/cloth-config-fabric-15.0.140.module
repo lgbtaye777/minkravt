@@ -1,0 +1,189 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "me.shedaniel.cloth",
+    "module": "cloth-config-fabric",
+    "version": "15.0.140",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.9"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "net.fabricmc",
+          "module": "fabric-loader",
+          "version": {
+            "requires": "0.16.0"
+          }
+        },
+        {
+          "group": "net.fabricmc.fabric-api",
+          "module": "fabric-resource-loader-v0",
+          "version": {
+            "requires": "1.3.0+56599129d1"
+          }
+        },
+        {
+          "group": "net.fabricmc.fabric-api",
+          "module": "fabric-screen-api-v1",
+          "version": {
+            "requires": "2.0.24+b5597344d1"
+          }
+        },
+        {
+          "group": "net.fabricmc.fabric-api",
+          "module": "fabric-key-binding-api-v1",
+          "version": {
+            "requires": "1.0.47+0af3f5a7d1"
+          }
+        },
+        {
+          "group": "net.fabricmc.fabric-api",
+          "module": "fabric-lifecycle-events-v1",
+          "version": {
+            "requires": "2.3.12+6c1df360d1"
+          }
+        },
+        {
+          "group": "me.shedaniel.cloth",
+          "module": "basic-math",
+          "version": {
+            "requires": "0.6.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "cloth-config-fabric-15.0.140-fabric.jar",
+          "url": "cloth-config-fabric-15.0.140-fabric.jar",
+          "size": 1157166,
+          "sha512": "1b3f5db4fc1d481704053db9837d530919374bf7518d7cede607360f0348c04fc6347a3a72ccfef355559e1f4aef0b650cd58e5ee79c73b12ff0fc2746797a00",
+          "sha256": "33894e95da3af59014b39d126586d5241e07ea39f8618763e30dab637405f95f",
+          "sha1": "5d82342a2df53fd6df712bfdd583a811572918a4",
+          "md5": "a2c091b027ad6ba8e54b07020fd45884"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "blue.endless",
+          "module": "jankson",
+          "version": {
+            "requires": "1.2.0"
+          }
+        },
+        {
+          "group": "com.moandjiezana.toml",
+          "module": "toml4j",
+          "version": {
+            "requires": "0.7.2"
+          }
+        },
+        {
+          "group": "org.yaml",
+          "module": "snakeyaml",
+          "version": {
+            "requires": "1.27"
+          }
+        },
+        {
+          "group": "net.fabricmc",
+          "module": "fabric-loader",
+          "version": {
+            "requires": "0.16.0"
+          }
+        },
+        {
+          "group": "net.fabricmc.fabric-api",
+          "module": "fabric-resource-loader-v0",
+          "version": {
+            "requires": "1.3.0+56599129d1"
+          }
+        },
+        {
+          "group": "net.fabricmc.fabric-api",
+          "module": "fabric-screen-api-v1",
+          "version": {
+            "requires": "2.0.24+b5597344d1"
+          }
+        },
+        {
+          "group": "net.fabricmc.fabric-api",
+          "module": "fabric-key-binding-api-v1",
+          "version": {
+            "requires": "1.0.47+0af3f5a7d1"
+          }
+        },
+        {
+          "group": "net.fabricmc.fabric-api",
+          "module": "fabric-lifecycle-events-v1",
+          "version": {
+            "requires": "2.3.12+6c1df360d1"
+          }
+        },
+        {
+          "group": "me.shedaniel.cloth",
+          "module": "basic-math",
+          "version": {
+            "requires": "0.6.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "cloth-config-fabric-15.0.140-fabric.jar",
+          "url": "cloth-config-fabric-15.0.140-fabric.jar",
+          "size": 1157166,
+          "sha512": "1b3f5db4fc1d481704053db9837d530919374bf7518d7cede607360f0348c04fc6347a3a72ccfef355559e1f4aef0b650cd58e5ee79c73b12ff0fc2746797a00",
+          "sha256": "33894e95da3af59014b39d126586d5241e07ea39f8618763e30dab637405f95f",
+          "sha1": "5d82342a2df53fd6df712bfdd583a811572918a4",
+          "md5": "a2c091b027ad6ba8e54b07020fd45884"
+        }
+      ]
+    },
+    {
+      "name": "shadowRuntimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "shadowed",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "cloth-config-fabric-15.0.140-shadow.jar",
+          "url": "cloth-config-fabric-15.0.140-shadow.jar",
+          "size": 1118207,
+          "sha512": "09a8175fffb51850d68961e47701805d9c441a1f9ba6eb91d612fbbbbf3837e8427cb2723fec0b9e75082393a5c0303ef7571b74591c0d812c265a6aa2ae55c4",
+          "sha256": "fea2953718be7eda349947f68b8af2daef8680978e77f12f9c32656b2faca984",
+          "sha1": "c2cac9e8d9d17f2fb3a79073af61bdba3d057802",
+          "md5": "2f035e78b8dad67bfe9b6ac73ecf0840"
+        }
+      ]
+    }
+  ]
+}

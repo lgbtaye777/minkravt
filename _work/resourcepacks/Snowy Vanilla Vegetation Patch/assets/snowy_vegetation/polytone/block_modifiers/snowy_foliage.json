@@ -1,0 +1,6 @@
+{
+  "targets": [
+    "#minecraft:leaves"
+  ],
+  "colormap": "snowy_vegetation:snowy_foliage"
+}

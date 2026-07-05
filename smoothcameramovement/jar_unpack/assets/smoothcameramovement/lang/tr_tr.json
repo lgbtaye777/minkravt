@@ -1,0 +1,12 @@
+{
+  "key.smoothcameramovement.toggle": "Pürüzsüz kamerayı değiştirin",
+  "message.smoothcameramovement.toggle": "Pürüzsüz kamera",
+  "message.smoothcameramovement.enabled": "Etkinleştirilmiş",
+  "message.smoothcameramovement.disabled": "Engelli",
+  "smoothcameramovement.settings.title": "Pürüzsüz Kamera Ayarları",
+  "smoothcameramovement.settings.smoothingFactor": "Yumuşatma faktörü: %s",
+  "smoothcameramovement.settings.baseSensitivity": "Temel hassasiyet: %s",
+  "smoothcameramovement.settings.disableInThirdPerson": "Üçüncü Kişiyi Devre Dışı Bırak: %s",
+  "key.smoothcameramovement.settings": "Kamera ayarlarını açın",
+  "key.categories.smoothcameramovement": "Pürüzsüz kamera hareketi"
+}

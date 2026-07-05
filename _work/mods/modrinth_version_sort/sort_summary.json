@@ -1,0 +1,93 @@
+{
+  "generated_at": "2026-07-02T18:42:24.237326+00:00",
+  "source_mods": "C:\\Users\\godbless\\AppData\\Roaming\\ElyPrismLauncher\\instances\\Optimized fps(1)\\minecraft\\mods",
+  "counts": {
+    "1.21.1": 91,
+    "1.20.1": 89,
+    "1.21.2_plus": 80
+  },
+  "unmatched": [
+    {
+      "file_name": "atmospherica-1.0.2-underground-density-cloudtint.jar",
+      "path": "C:\\Users\\godbless\\AppData\\Roaming\\ElyPrismLauncher\\instances\\Optimized fps(1)\\minecraft\\mods\\atmospherica-1.0.2-underground-density-cloudtint.jar",
+      "size": 81270,
+      "sha512": "244872acd0226b8d0b5b606ba15975b54d008147dfd31429a9849bd63a4b58a64858cf53da1440d2a8c64cb78c6da458ac06e086b51fd2d83e6cce1b8b235f29"
+    },
+    {
+      "file_name": "auto_third_person-neo-1.21.1-2.2-combat-godbless.jar",
+      "path": "C:\\Users\\godbless\\AppData\\Roaming\\ElyPrismLauncher\\instances\\Optimized fps(1)\\minecraft\\mods\\auto_third_person-neo-1.21.1-2.2-combat-godbless.jar",
+      "size": 52017,
+      "sha512": "3d32729088f54fcef8d6cdbfe3e6506db9fb54d921f5db5bfaf21e50c6fb5d5452a0aee53e08fc2332d695a154582546bfae0cc0522f5cba92fc02fe6e87e9b7"
+    },
+    {
+      "file_name": "cloud_tweaks+1.21-0.3.1-neoforge-no-nether-clouds-bundled.jar",
+      "path": "C:\\Users\\godbless\\AppData\\Roaming\\ElyPrismLauncher\\instances\\Optimized fps(1)\\minecraft\\mods\\cloud_tweaks+1.21-0.3.1-neoforge-no-nether-clouds-bundled.jar",
+      "size": 620577,
+      "sha512": "d5b77922b4ed9382041ced10a417e2131f8214996a9ddb1106014396bbc0a372e42796f679c468617c51ff46e26c4c40d34824493548555c7304590d7f0188fa"
+    },
+    {
+      "file_name": "dreamwoods_original-1.0.2-1.21.1.jar",
+      "path": "C:\\Users\\godbless\\AppData\\Roaming\\ElyPrismLauncher\\instances\\Optimized fps(1)\\minecraft\\mods\\dreamwoods_original-1.0.2-1.21.1.jar",
+      "size": 6650144,
+      "sha512": "9e85dca59572a34e89d66f4b11f5d973febbf99ecb3ec9d79e1e49bf7b060b7cc83aad1563967ca3894cc39b906cac72ec80ba784bde8fa204c12a6e4a9e7068"
+    },
+    {
+      "file_name": "nyctophobia-1.21.1-0.1.0.jar",
+      "path": "C:\\Users\\godbless\\AppData\\Roaming\\ElyPrismLauncher\\instances\\Optimized fps(1)\\minecraft\\mods\\nyctophobia-1.21.1-0.1.0.jar",
+      "size": 238617,
+      "sha512": "08c4892fff6c449fa53d48f80d188a40d5b59bbe9407865bf0d3633ae2a68ddbea82ce45bbd79d7f256c532de09d0fbd5131b8884a798e74b0b4d77409520ed5"
+    },
+    {
+      "file_name": "optimizedfps-sodium-menu-0.1.6-neoforge-1.21.1.jar",
+      "path": "C:\\Users\\godbless\\AppData\\Roaming\\ElyPrismLauncher\\instances\\Optimized fps(1)\\minecraft\\mods\\optimizedfps-sodium-menu-0.1.6-neoforge-1.21.1.jar",
+      "size": 198554,
+      "sha512": "f95184beda47219cec73d1083db9ab0f3d2f4baa20adabd0a8dfe0a836ef96a9dbf62e271305fcdb0615eeca3796a33e0d3f490586cda05202e4cd5634df3cb2"
+    },
+    {
+      "file_name": "scary-creepers-1.21.1-1.0.0-neoforge.jar",
+      "path": "C:\\Users\\godbless\\AppData\\Roaming\\ElyPrismLauncher\\instances\\Optimized fps(1)\\minecraft\\mods\\scary-creepers-1.21.1-1.0.0-neoforge.jar",
+      "size": 48923,
+      "sha512": "a8d22baad5a8bdb85dff0227280ae9ea743e4a35f1bd5554830d460e68062c379cec438cc760c6a9e2f1dfd4977c46b69aa2c472c078cd739e8c59fe89afd57b"
+    },
+    {
+      "file_name": "smoothcameramovement-neoforge-1.21.1-1.0.2-patched-v3.jar",
+      "path": "C:\\Users\\godbless\\AppData\\Roaming\\ElyPrismLauncher\\instances\\Optimized fps(1)\\minecraft\\mods\\smoothcameramovement-neoforge-1.21.1-1.0.2-patched-v3.jar",
+      "size": 42650,
+      "sha512": "3e86ebdc3060c084716a8bee41fb1642cf58218af62ca6db6a2520b6688788ae8a09efb0c939f48e7e450bf038bf50491cd5ff6f7bbec9f3c7e3cae158c9c5c6"
+    },
+    {
+      "file_name": "sodiumcoreshadersupport-1.3.4-no-glprogram-mc1.21.1-sodium0.6.13-neoforge.jar",
+      "path": "C:\\Users\\godbless\\AppData\\Roaming\\ElyPrismLauncher\\instances\\Optimized fps(1)\\minecraft\\mods\\sodiumcoreshadersupport-1.3.4-no-glprogram-mc1.21.1-sodium0.6.13-neoforge.jar",
+      "size": 42961,
+      "sha512": "cd9da41e708ea732a68cdec11f18cc8676e31066f522cdf1a9946bf34c8274c83f4570ae8bb541c008eb22348556011146d5f938f041fe3fc3fe29d7c0a3f4ae"
+    },
+    {
+      "file_name": "stalkercreepers-1.21.1.1NF-patched.jar",
+      "path": "C:\\Users\\godbless\\AppData\\Roaming\\ElyPrismLauncher\\instances\\Optimized fps(1)\\minecraft\\mods\\stalkercreepers-1.21.1.1NF-patched.jar",
+      "size": 22205,
+      "sha512": "872fcac32778fbed809b5cfb64e8da8c1b05ba1fae4d1acabad1dea30d8734c110a938ebfbd4bb17f7f8ceee41f459cf002ea3545e196da27e6526f5c2ee2bb7"
+    },
+    {
+      "file_name": "web-orientation-fix-1.0.0.jar",
+      "path": "C:\\Users\\godbless\\AppData\\Roaming\\ElyPrismLauncher\\instances\\Optimized fps(1)\\minecraft\\mods\\web-orientation-fix-1.0.0.jar",
+      "size": 16391,
+      "sha512": "5e8e480c4ca95a1ed1103f3c588dd8fde9017d062df76ec6a6249333d7f1b0f82042283b8c10bb5d096a8d85056cce841408e5226ed469a8648377a39e05aa3f"
+    }
+  ],
+  "disabled": [
+    "atmospherica-1.0.2-underground-density.jar.disabled",
+    "auto_third_person-neo-1.21.1-2.2.jar.disabled",
+    "modelfix-1.21-1.10.jar.disabled",
+    "optimizedfps-sodium-menu-0.1.0-neoforge-1.21.1.jar.disabled",
+    "optimizedfps-sodium-menu-0.1.1-neoforge-1.21.1.jar.disabled",
+    "optimizedfps-sodium-menu-0.1.2-neoforge-1.21.1.jar.disabled",
+    "optimizedfps-sodium-menu-0.1.3-neoforge-1.21.1.jar.disabled",
+    "optimizedfps-sodium-menu-0.1.4-neoforge-1.21.1.jar.disabled",
+    "optimizedfps-sodium-menu-0.1.5-neoforge-1.21.1.jar.disabled"
+  ],
+  "collections": {
+    "1.21.1": "https://modrinth.com/collection/aXQVySlE",
+    "1.20.1": "https://modrinth.com/collection/TUVhUJF3",
+    "1.21.2_plus": "https://modrinth.com/collection/S8lCCWdj"
+  }
+}

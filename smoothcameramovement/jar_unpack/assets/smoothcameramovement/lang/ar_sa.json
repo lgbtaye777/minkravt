@@ -1,0 +1,12 @@
+{
+  "key.smoothcameramovement.toggle": "تبديل كاميرا ناعمة",
+  "message.smoothcameramovement.toggle": "كاميرا ناعمة",
+  "message.smoothcameramovement.enabled": "تمكين",
+  "message.smoothcameramovement.disabled": "عاجز",
+  "smoothcameramovement.settings.title": "إعدادات كاميرا ناعمة",
+  "smoothcameramovement.settings.smoothingFactor": "عامل التنعيم: %s",
+  "smoothcameramovement.settings.baseSensitivity": "حساسية الأساس: %s",
+  "smoothcameramovement.settings.disableInThirdPerson": "تعطيل في شخص ثالث: %s",
+  "key.smoothcameramovement.settings": "افتح إعدادات الكاميرا",
+  "key.categories.smoothcameramovement": "حركة كاميرا ناعمة"
+}

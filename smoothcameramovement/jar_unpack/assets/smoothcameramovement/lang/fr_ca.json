@@ -1,0 +1,12 @@
+{
+  "key.smoothcameramovement.toggle": "Baser la caméra lisse",
+  "message.smoothcameramovement.toggle": "Caméra lisse",
+  "message.smoothcameramovement.enabled": "Activé",
+  "message.smoothcameramovement.disabled": "Désactivé",
+  "smoothcameramovement.settings.title": "Paramètres lisses de la caméra",
+  "smoothcameramovement.settings.smoothingFactor": "Facteur de lissage: %s",
+  "smoothcameramovement.settings.baseSensitivity": "Sensibilité à la base: %s",
+  "smoothcameramovement.settings.disableInThirdPerson": "Désactiver en troisième personne: %s",
+  "key.smoothcameramovement.settings": "Ouvrir les paramètres de la caméra",
+  "key.categories.smoothcameramovement": "Mouvement lisse de la caméra"
+}

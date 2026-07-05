@@ -1,0 +1,6 @@
+{
+  "texture_path": "snowy_vegetation:snowy_foliage",
+  "x_axis": "lerp((RAIN > 0.05) * (TEMPERATURE < 0.15) * (SKY_LIGHT > 14.5), TEMPERATURE, 0.0)",
+  "y_axis": "DOWNFALL",
+  "default_color": 15790320
+}

@@ -1,0 +1,12 @@
+{
+  "key.smoothcameramovement.toggle": "부드러운 카메라를 전환합니다",
+  "message.smoothcameramovement.toggle": "부드러운 카메라",
+  "message.smoothcameramovement.enabled": "활성화",
+  "message.smoothcameramovement.disabled": "장애가 있는",
+  "smoothcameramovement.settings.title": "부드러운 카메라 설정",
+  "smoothcameramovement.settings.smoothingFactor": "스무딩 팩터: %s",
+  "smoothcameramovement.settings.baseSensitivity": "기본 감도: %s",
+  "smoothcameramovement.settings.disableInThirdPerson": "제 3자를 비활성화합니다: %s",
+  "key.smoothcameramovement.settings": "카메라 설정 열기",
+  "key.categories.smoothcameramovement": "부드러운 카메라 움직임"
+}

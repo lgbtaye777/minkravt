@@ -1,0 +1,86 @@
+{
+	"format_version": "1.21.6",
+	"credit": "Made with Blockbench",
+	"textures": {
+		"0": "item/prismarine_crystals_in_hand",
+		"particle": "item/prismarine_crystals"
+	},
+	"elements": [
+		{
+			"from": [6.5, 0, 4],
+			"to": [9.5, 2, 8],
+			"light_emission": 7,
+			"rotation": {"angle": -40, "axis": "y", "origin": [6.5, 0, 4]},
+			"faces": {
+				"north": {"uv": [0, 6, 3, 8], "texture": "#0"},
+				"east": {"uv": [0, 4, 4, 6], "texture": "#0"},
+				"south": {"uv": [6, 0, 9, 2], "texture": "#0"},
+				"west": {"uv": [4, 4, 8, 6], "texture": "#0"},
+				"up": {"uv": [3, 4, 0, 0], "texture": "#0"},
+				"down": {"uv": [6, 0, 3, 4], "texture": "#0"}
+			}
+		},
+		{
+			"from": [9, 0, 4],
+			"to": [12, 2, 8],
+			"light_emission": 7,
+			"rotation": {"angle": 0, "axis": "y", "origin": [9, 0, 4]},
+			"faces": {
+				"north": {"uv": [0, 6, 3, 8], "texture": "#0"},
+				"east": {"uv": [0, 4, 4, 6], "texture": "#0"},
+				"south": {"uv": [6, 0, 9, 2], "texture": "#0"},
+				"west": {"uv": [4, 4, 8, 6], "texture": "#0"},
+				"up": {"uv": [3, 4, 0, 0], "texture": "#0"},
+				"down": {"uv": [6, 0, 3, 4], "texture": "#0"}
+			}
+		},
+		{
+			"from": [7, 0, 5.75],
+			"to": [10, 2, 10.75],
+			"light_emission": 7,
+			"rotation": {"angle": 37.5, "axis": "x", "origin": [7, 0, 10.75]},
+			"faces": {
+				"north": {"uv": [6, 10, 9, 12], "texture": "#0"},
+				"east": {"uv": [0, 13, 5, 15], "texture": "#0"},
+				"south": {"uv": [6, 8, 9, 10], "texture": "#0"},
+				"west": {"uv": [5, 13, 10, 15], "texture": "#0"},
+				"up": {"uv": [3, 13, 0, 8], "texture": "#0"},
+				"down": {"uv": [6, 8, 3, 13], "texture": "#0"}
+			}
+		}
+	],
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [0, -25, 0],
+			"translation": [0, 7.25, 1],
+			"scale": [0.9, 0.9, 0.9]
+		},
+		"thirdperson_lefthand": {
+			"rotation": [0, -25, 0],
+			"translation": [0, 7.25, 1],
+			"scale": [0.9, 0.9, 0.9]
+		},
+		"firstperson_righthand": {
+			"rotation": [90, 160, -60],
+			"translation": [3.25, 2.5, -2.5]
+		},
+		"firstperson_lefthand": {
+			"rotation": [90, 160, -60],
+			"translation": [3.25, 3.5, -3.5]
+		},
+		"ground": {
+			"translation": [0, 4.5, 0],
+			"scale": [0.65, 0.65, 0.65]
+		},
+		"gui": {
+			"rotation": [30, -135, 0],
+			"translation": [0, 8.25, 0],
+			"scale": [1.4, 1.4, 1.4]
+		},
+		"fixed": {
+			"rotation": [-90, 0, 0],
+			"translation": [0, 0, -16],
+			"scale": [2, 2, 2]
+		}
+	}
+}

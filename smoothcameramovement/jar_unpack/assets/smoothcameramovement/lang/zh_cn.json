@@ -1,0 +1,12 @@
+{
+  "key.smoothcameramovement.toggle": "切换光滑的相机",
+  "message.smoothcameramovement.toggle": "光滑的相机",
+  "message.smoothcameramovement.enabled": "启用",
+  "message.smoothcameramovement.disabled": "禁用",
+  "smoothcameramovement.settings.title": "光滑的相机设置",
+  "smoothcameramovement.settings.smoothingFactor": "平滑因子: %s",
+  "smoothcameramovement.settings.baseSensitivity": "基础灵敏度: %s",
+  "smoothcameramovement.settings.disableInThirdPerson": "禁用第三人称: %s",
+  "key.smoothcameramovement.settings": "打开相机设置",
+  "key.categories.smoothcameramovement": "光滑的相机运动"
+}

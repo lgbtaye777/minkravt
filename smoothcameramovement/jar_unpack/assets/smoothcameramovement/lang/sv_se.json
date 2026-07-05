@@ -1,0 +1,12 @@
+{
+  "key.smoothcameramovement.toggle": "Växla slät kamera",
+  "message.smoothcameramovement.toggle": "Smidskamera",
+  "message.smoothcameramovement.enabled": "Aktiverad",
+  "message.smoothcameramovement.disabled": "Funktionshindrad",
+  "smoothcameramovement.settings.title": "Smidiga kamerainställningar",
+  "smoothcameramovement.settings.smoothingFactor": "Utjämningsfaktor: %s",
+  "smoothcameramovement.settings.baseSensitivity": "Baskänslighet: %s",
+  "smoothcameramovement.settings.disableInThirdPerson": "Inaktivera i tredje person: %s",
+  "key.smoothcameramovement.settings": "Öppna kamerainställningar",
+  "key.categories.smoothcameramovement": "Smidig kamerarörelse"
+}

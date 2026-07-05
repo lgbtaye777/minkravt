@@ -1,0 +1,9 @@
+{
+	"format_version": "1.21.6",
+	"credit": "Made with Blockbench",
+	"parent": "minecraft:item/chestplate_in_hand",
+	"textures": {
+		"1": "item/diamond_chestplate_in_hand",
+		"particle": "item/diamond_chestplate"
+	}
+}

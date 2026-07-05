@@ -1,0 +1,13 @@
+{
+  id: "pikl",
+  version: 13,
+  capabilities: ["FileFilter", "DirFilter"],
+  conf: {
+      armor: true,
+      mace: true,
+      shears: true,
+      flint_and_steel: true,
+      brush: true,
+      compass: true
+    }
+  }

@@ -1,0 +1,14 @@
+{
+  "mappings": {
+    "hub/smoothcameramovement/mixin/CameraMixin": {
+      "turnPlayer": "Lnet/minecraft/class_312;method_1606(D)V"
+    }
+  },
+  "data": {
+    "named:intermediary": {
+      "hub/smoothcameramovement/mixin/CameraMixin": {
+        "turnPlayer": "Lnet/minecraft/class_312;method_1606(D)V"
+      }
+    }
+  }
+}

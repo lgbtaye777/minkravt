@@ -1,0 +1,18 @@
+{
+  "required": true,
+  "package": "dev.godbless.weborientationfix.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "LevelChunkMixin",
+    "LevelMixin",
+    "ProtoChunkMixin",
+    "SpiderWebBlockPlacementMixin",
+    "SpiderWebProjectileEntityMixin"
+  ],
+  "client": [
+    "SpiderWebBlockEntityRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

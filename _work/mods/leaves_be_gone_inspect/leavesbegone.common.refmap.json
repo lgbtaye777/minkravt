@@ -1,0 +1,48 @@
+{
+  "mappings": {
+    "fuzs/leavesbegone/mixin/ChunkSerializerMixin": {
+      "Lnet/minecraft/world/level/chunk/storage/ChunkSerializer;saveTicks(Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/nbt/CompoundTag;Lnet/minecraft/world/level/chunk/ChunkAccess$TicksToSave;)V": "Lnet/minecraft/class_2852;method_39311(Lnet/minecraft/class_3218;Lnet/minecraft/class_2487;Lnet/minecraft/class_2791$class_6745;)V",
+      "read": "Lnet/minecraft/class_2852;method_12395(Lnet/minecraft/class_3218;Lnet/minecraft/class_4153;Lnet/minecraft/class_9240;Lnet/minecraft/class_1923;Lnet/minecraft/class_2487;)Lnet/minecraft/class_2839;",
+      "write": "Lnet/minecraft/class_2852;method_12410(Lnet/minecraft/class_3218;Lnet/minecraft/class_2791;)Lnet/minecraft/class_2487;"
+    },
+    "fuzs/leavesbegone/mixin/LeavesBlockMixin": {
+      "Lnet/minecraft/world/level/block/LeavesBlock;getDistanceAt(Lnet/minecraft/world/level/block/state/BlockState;)I": "Lnet/minecraft/class_2397;method_10302(Lnet/minecraft/class_2680;)I",
+      "updateDistance": "Lnet/minecraft/class_2397;method_10300(Lnet/minecraft/class_2680;Lnet/minecraft/class_1936;Lnet/minecraft/class_2338;)Lnet/minecraft/class_2680;",
+      "updateShape": "Lnet/minecraft/class_2397;method_9559(Lnet/minecraft/class_2680;Lnet/minecraft/class_2350;Lnet/minecraft/class_2680;Lnet/minecraft/class_1936;Lnet/minecraft/class_2338;Lnet/minecraft/class_2338;)Lnet/minecraft/class_2680;"
+    },
+    "fuzs/leavesbegone/mixin/LevelChunkMixin": {
+      "registerTickContainerInLevel": "Lnet/minecraft/class_2818;method_39305(Lnet/minecraft/class_3218;)V",
+      "unpackTicks": "Lnet/minecraft/class_2818;method_20530(J)V",
+      "unregisterTickContainerFromLevel": "Lnet/minecraft/class_2818;method_39306(Lnet/minecraft/class_3218;)V"
+    },
+    "fuzs/leavesbegone/mixin/ServerLevelMixin": {
+      "Lnet/minecraft/world/ticks/LevelTicks;tick(JILjava/util/function/BiConsumer;)V": "Lnet/minecraft/class_6757;method_39377(JILjava/util/function/BiConsumer;)V",
+      "tick": "Lnet/minecraft/class_3218;method_18765(Ljava/util/function/BooleanSupplier;)V",
+      "tickBlock": "Lnet/minecraft/class_3218;method_14189(Lnet/minecraft/class_2338;Lnet/minecraft/class_2248;)V"
+    }
+  },
+  "data": {
+    "named:intermediary": {
+      "fuzs/leavesbegone/mixin/ChunkSerializerMixin": {
+        "Lnet/minecraft/world/level/chunk/storage/ChunkSerializer;saveTicks(Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/nbt/CompoundTag;Lnet/minecraft/world/level/chunk/ChunkAccess$TicksToSave;)V": "Lnet/minecraft/class_2852;method_39311(Lnet/minecraft/class_3218;Lnet/minecraft/class_2487;Lnet/minecraft/class_2791$class_6745;)V",
+        "read": "Lnet/minecraft/class_2852;method_12395(Lnet/minecraft/class_3218;Lnet/minecraft/class_4153;Lnet/minecraft/class_9240;Lnet/minecraft/class_1923;Lnet/minecraft/class_2487;)Lnet/minecraft/class_2839;",
+        "write": "Lnet/minecraft/class_2852;method_12410(Lnet/minecraft/class_3218;Lnet/minecraft/class_2791;)Lnet/minecraft/class_2487;"
+      },
+      "fuzs/leavesbegone/mixin/LeavesBlockMixin": {
+        "Lnet/minecraft/world/level/block/LeavesBlock;getDistanceAt(Lnet/minecraft/world/level/block/state/BlockState;)I": "Lnet/minecraft/class_2397;method_10302(Lnet/minecraft/class_2680;)I",
+        "updateDistance": "Lnet/minecraft/class_2397;method_10300(Lnet/minecraft/class_2680;Lnet/minecraft/class_1936;Lnet/minecraft/class_2338;)Lnet/minecraft/class_2680;",
+        "updateShape": "Lnet/minecraft/class_2397;method_9559(Lnet/minecraft/class_2680;Lnet/minecraft/class_2350;Lnet/minecraft/class_2680;Lnet/minecraft/class_1936;Lnet/minecraft/class_2338;Lnet/minecraft/class_2338;)Lnet/minecraft/class_2680;"
+      },
+      "fuzs/leavesbegone/mixin/LevelChunkMixin": {
+        "registerTickContainerInLevel": "Lnet/minecraft/class_2818;method_39305(Lnet/minecraft/class_3218;)V",
+        "unpackTicks": "Lnet/minecraft/class_2818;method_20530(J)V",
+        "unregisterTickContainerFromLevel": "Lnet/minecraft/class_2818;method_39306(Lnet/minecraft/class_3218;)V"
+      },
+      "fuzs/leavesbegone/mixin/ServerLevelMixin": {
+        "Lnet/minecraft/world/ticks/LevelTicks;tick(JILjava/util/function/BiConsumer;)V": "Lnet/minecraft/class_6757;method_39377(JILjava/util/function/BiConsumer;)V",
+        "tick": "Lnet/minecraft/class_3218;method_18765(Ljava/util/function/BooleanSupplier;)V",
+        "tickBlock": "Lnet/minecraft/class_3218;method_14189(Lnet/minecraft/class_2338;Lnet/minecraft/class_2248;)V"
+      }
+    }
+  }
+}

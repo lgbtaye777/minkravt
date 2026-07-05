@@ -1,0 +1,12 @@
+{
+  "key.smoothcameramovement.toggle": "Εναλλαγή ομαλής κάμερας",
+  "message.smoothcameramovement.toggle": "Ομαλή κάμερα",
+  "message.smoothcameramovement.enabled": "Ενεργοποιημένος",
+  "message.smoothcameramovement.disabled": "Ανάπηρος",
+  "smoothcameramovement.settings.title": "Ομαλές ρυθμίσεις κάμερας",
+  "smoothcameramovement.settings.smoothingFactor": "Παράγοντας εξομάλυνσης: %s",
+  "smoothcameramovement.settings.baseSensitivity": "Ευαισθησία βάσης: %s",
+  "smoothcameramovement.settings.disableInThirdPerson": "Απενεργοποιήστε το τρίτο άτομο: %s",
+  "key.smoothcameramovement.settings": "Ανοίξτε τις ρυθμίσεις της κάμερας",
+  "key.categories.smoothcameramovement": "Ομαλή κίνηση κάμερας"
+}

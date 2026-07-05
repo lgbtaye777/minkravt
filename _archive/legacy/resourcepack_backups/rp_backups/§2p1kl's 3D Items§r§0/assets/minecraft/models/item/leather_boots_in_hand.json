@@ -1,0 +1,9 @@
+{
+	"format_version": "1.21.6",
+	"credit": "Made with Blockbench",
+	"parent": "minecraft:item/boots_in_hand",
+	"textures": {
+		"1": "item/leather_boots_in_hand",
+		"particle": "item/leather_boots"
+	}
+}

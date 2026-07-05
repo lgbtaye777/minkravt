@@ -1,0 +1,12 @@
+{
+  "key.smoothcameramovement.toggle": "Veksle glatt kamera",
+  "message.smoothcameramovement.toggle": "Glatt kamera",
+  "message.smoothcameramovement.enabled": "Aktivert",
+  "message.smoothcameramovement.disabled": "Funksjonshemmet",
+  "smoothcameramovement.settings.title": "Glatte kamerainnstillinger",
+  "smoothcameramovement.settings.smoothingFactor": "Utjevningsfaktor: %s",
+  "smoothcameramovement.settings.baseSensitivity": "Basisfølsomhet: %s",
+  "smoothcameramovement.settings.disableInThirdPerson": "Deaktiver i tredje person: %s",
+  "key.smoothcameramovement.settings": "Åpne kamerainnstillinger",
+  "key.categories.smoothcameramovement": "Glatt kamerabevegelse"
+}

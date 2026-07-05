@@ -1,0 +1,816 @@
+This file is a merged representation of the entire codebase, combined into a single document by Repomix.
+
+<file_summary>
+This section contains a summary of this file.
+
+<purpose>
+This file contains a packed representation of the entire repository's contents.
+It is designed to be easily consumable by AI systems for analysis, code review,
+or other automated processes.
+</purpose>
+
+<file_format>
+The content is organized as follows:
+1. This summary section
+2. Repository information
+3. Directory structure
+4. Repository files (if enabled)
+5. Multiple file entries, each consisting of:
+  - File path as an attribute
+  - Full contents of the file
+</file_format>
+
+<usage_guidelines>
+- This file should be treated as read-only. Any changes should be made to the
+  original repository files, not this packed version.
+- When processing this file, use the file path to distinguish
+  between different files in the repository.
+- Be aware that this file may contain sensitive information. Handle it with
+  the same level of security as you would the original repository.
+</usage_guidelines>
+
+<notes>
+- Some files may have been excluded based on .gitignore rules and Repomix's configuration
+- Binary files are not included in this packed representation. Please refer to the Repository Structure section for a complete list of file paths, including binary files
+- Files matching patterns in .gitignore are excluded
+- Files matching default ignore patterns are excluded
+- Files are sorted by Git change count (files with more changes are at the bottom)
+</notes>
+
+</file_summary>
+
+<directory_structure>
+assets/minecraft/fusion/model_modifiers/blocks/andesite.json
+assets/minecraft/fusion/model_modifiers/blocks/blue_ice.json
+assets/minecraft/fusion/model_modifiers/blocks/calcite.json
+assets/minecraft/fusion/model_modifiers/blocks/clay.json
+assets/minecraft/fusion/model_modifiers/blocks/coarse_dirt.json
+assets/minecraft/fusion/model_modifiers/blocks/deepslate_ore.json
+assets/minecraft/fusion/model_modifiers/blocks/diorite.json
+assets/minecraft/fusion/model_modifiers/blocks/dirt_blocks_bottom.json
+assets/minecraft/fusion/model_modifiers/blocks/dirt.json
+assets/minecraft/fusion/model_modifiers/blocks/dripstone_block.json
+assets/minecraft/fusion/model_modifiers/blocks/granite.json
+assets/minecraft/fusion/model_modifiers/blocks/grass_block/side_dirt.json
+assets/minecraft/fusion/model_modifiers/blocks/grass_block/side_tinted.json
+assets/minecraft/fusion/model_modifiers/blocks/grass_block/top.json
+assets/minecraft/fusion/model_modifiers/blocks/gravel.json
+assets/minecraft/fusion/model_modifiers/blocks/moss_block.json
+assets/minecraft/fusion/model_modifiers/blocks/moss_carpet.json
+assets/minecraft/fusion/model_modifiers/blocks/mud.json
+assets/minecraft/fusion/model_modifiers/blocks/mycelium/side_dirt.json
+assets/minecraft/fusion/model_modifiers/blocks/mycelium/side.json
+assets/minecraft/fusion/model_modifiers/blocks/mycelium/top.json
+assets/minecraft/fusion/model_modifiers/blocks/packed_ice.json
+assets/minecraft/fusion/model_modifiers/blocks/podzol/side_dirt.json
+assets/minecraft/fusion/model_modifiers/blocks/podzol/side.json
+assets/minecraft/fusion/model_modifiers/blocks/podzol/top.json
+assets/minecraft/fusion/model_modifiers/blocks/powder_snow.json
+assets/minecraft/fusion/model_modifiers/blocks/red_sand.json
+assets/minecraft/fusion/model_modifiers/blocks/red_sandstone.json
+assets/minecraft/fusion/model_modifiers/blocks/rooted_dirt.json
+assets/minecraft/fusion/model_modifiers/blocks/sand.json
+assets/minecraft/fusion/model_modifiers/blocks/sandstone.json
+assets/minecraft/fusion/model_modifiers/blocks/snow_block.json
+assets/minecraft/fusion/model_modifiers/blocks/snow.json
+assets/minecraft/fusion/model_modifiers/blocks/stone.json
+assets/minecraft/fusion/model_modifiers/blocks/tuff.json
+assets/minecraft/models/block/connect/moss_carpet.json
+assets/minecraft/models/block/connect/snow.json
+assets/minecraft/models/block/overlay/andesite.json
+assets/minecraft/models/block/overlay/blue_ice.json
+assets/minecraft/models/block/overlay/calcite.json
+assets/minecraft/models/block/overlay/clay.json
+assets/minecraft/models/block/overlay/coarse_dirt.json
+assets/minecraft/models/block/overlay/deepslate_axis_x.json
+assets/minecraft/models/block/overlay/deepslate_axis_y.json
+assets/minecraft/models/block/overlay/deepslate_axis_z.json
+assets/minecraft/models/block/overlay/deepslate_ore.json
+assets/minecraft/models/block/overlay/diorite.json
+assets/minecraft/models/block/overlay/dirt_blocks_bottom.json
+assets/minecraft/models/block/overlay/dirt.json
+assets/minecraft/models/block/overlay/dripstone_block.json
+assets/minecraft/models/block/overlay/granite.json
+assets/minecraft/models/block/overlay/grass_block_side_dirt.json
+assets/minecraft/models/block/overlay/grass_block_side_tinted.json
+assets/minecraft/models/block/overlay/grass_block_top.json
+assets/minecraft/models/block/overlay/gravel.json
+assets/minecraft/models/block/overlay/moss_block.json
+assets/minecraft/models/block/overlay/mud.json
+assets/minecraft/models/block/overlay/mycelium_side_dirt.json
+assets/minecraft/models/block/overlay/mycelium_side.json
+assets/minecraft/models/block/overlay/mycelium_top.json
+assets/minecraft/models/block/overlay/packed_ice.json
+assets/minecraft/models/block/overlay/podzol_side_dirt.json
+assets/minecraft/models/block/overlay/podzol_side.json
+assets/minecraft/models/block/overlay/podzol_top.json
+assets/minecraft/models/block/overlay/powder_snow.json
+assets/minecraft/models/block/overlay/red_sand.json
+assets/minecraft/models/block/overlay/red_sandstone.json
+assets/minecraft/models/block/overlay/rooted_dirt.json
+assets/minecraft/models/block/overlay/sand.json
+assets/minecraft/models/block/overlay/sandstone.json
+assets/minecraft/models/block/overlay/snow_block.json
+assets/minecraft/models/block/overlay/stone.json
+assets/minecraft/models/block/overlay/tuff.json
+assets/minecraft/models/block/red_sandstone.json
+assets/minecraft/models/block/sandstone.json
+assets/minecraft/textures/block/connect/moss_carpet.png
+assets/minecraft/textures/block/connect/moss_carpet.png.mcmeta
+assets/minecraft/textures/block/connect/red_sandstone.png
+assets/minecraft/textures/block/connect/red_sandstone.png.mcmeta
+assets/minecraft/textures/block/connect/sandstone.png
+assets/minecraft/textures/block/connect/sandstone.png.mcmeta
+assets/minecraft/textures/block/connect/snow.png
+assets/minecraft/textures/block/connect/snow.png.mcmeta
+assets/minecraft/textures/block/overlay/andesite.png
+assets/minecraft/textures/block/overlay/andesite.png.mcmeta
+assets/minecraft/textures/block/overlay/blue_ice.png
+assets/minecraft/textures/block/overlay/blue_ice.png.mcmeta
+assets/minecraft/textures/block/overlay/calcite.png
+assets/minecraft/textures/block/overlay/calcite.png.mcmeta
+assets/minecraft/textures/block/overlay/clay.png
+assets/minecraft/textures/block/overlay/clay.png.mcmeta
+assets/minecraft/textures/block/overlay/coarse_dirt.png
+assets/minecraft/textures/block/overlay/coarse_dirt.png.mcmeta
+assets/minecraft/textures/block/overlay/deepslate_side_left.png
+assets/minecraft/textures/block/overlay/deepslate_side_left.png.mcmeta
+assets/minecraft/textures/block/overlay/deepslate_side_right.png
+assets/minecraft/textures/block/overlay/deepslate_side_right.png.mcmeta
+assets/minecraft/textures/block/overlay/deepslate_side_up.png
+assets/minecraft/textures/block/overlay/deepslate_side_up.png.mcmeta
+assets/minecraft/textures/block/overlay/deepslate_top.png
+assets/minecraft/textures/block/overlay/deepslate_top.png.mcmeta
+assets/minecraft/textures/block/overlay/diorite.png
+assets/minecraft/textures/block/overlay/diorite.png.mcmeta
+assets/minecraft/textures/block/overlay/dirt.png
+assets/minecraft/textures/block/overlay/dirt.png.mcmeta
+assets/minecraft/textures/block/overlay/dripstone_block.png
+assets/minecraft/textures/block/overlay/dripstone_block.png.mcmeta
+assets/minecraft/textures/block/overlay/granite.png
+assets/minecraft/textures/block/overlay/granite.png.mcmeta
+assets/minecraft/textures/block/overlay/grass_block_side_dirt.png
+assets/minecraft/textures/block/overlay/grass_block_side_dirt.png.mcmeta
+assets/minecraft/textures/block/overlay/grass_block_side_tinted.png
+assets/minecraft/textures/block/overlay/grass_block_side_tinted.png.mcmeta
+assets/minecraft/textures/block/overlay/grass_block_top.png
+assets/minecraft/textures/block/overlay/grass_block_top.png.mcmeta
+assets/minecraft/textures/block/overlay/gravel.png
+assets/minecraft/textures/block/overlay/gravel.png.mcmeta
+assets/minecraft/textures/block/overlay/moss_block.png
+assets/minecraft/textures/block/overlay/moss_block.png.mcmeta
+assets/minecraft/textures/block/overlay/mud.png
+assets/minecraft/textures/block/overlay/mud.png.mcmeta
+assets/minecraft/textures/block/overlay/mycelium_side_dirt.png
+assets/minecraft/textures/block/overlay/mycelium_side_dirt.png.mcmeta
+assets/minecraft/textures/block/overlay/mycelium_side.png
+assets/minecraft/textures/block/overlay/mycelium_side.png.mcmeta
+assets/minecraft/textures/block/overlay/mycelium_top.png
+assets/minecraft/textures/block/overlay/mycelium_top.png.mcmeta
+assets/minecraft/textures/block/overlay/packed_ice.png
+assets/minecraft/textures/block/overlay/packed_ice.png.mcmeta
+assets/minecraft/textures/block/overlay/podzol_side.png
+assets/minecraft/textures/block/overlay/podzol_side.png.mcmeta
+assets/minecraft/textures/block/overlay/podzol_top.png
+assets/minecraft/textures/block/overlay/podzol_top.png.mcmeta
+assets/minecraft/textures/block/overlay/powder_snow.png
+assets/minecraft/textures/block/overlay/powder_snow.png.mcmeta
+assets/minecraft/textures/block/overlay/red_sand.png
+assets/minecraft/textures/block/overlay/red_sand.png.mcmeta
+assets/minecraft/textures/block/overlay/red_sandstone_top.png
+assets/minecraft/textures/block/overlay/red_sandstone_top.png.mcmeta
+assets/minecraft/textures/block/overlay/red_sandstone.png
+assets/minecraft/textures/block/overlay/red_sandstone.png.mcmeta
+assets/minecraft/textures/block/overlay/rooted_dirt.png
+assets/minecraft/textures/block/overlay/rooted_dirt.png.mcmeta
+assets/minecraft/textures/block/overlay/sand.png
+assets/minecraft/textures/block/overlay/sand.png.mcmeta
+assets/minecraft/textures/block/overlay/sandstone_top.png
+assets/minecraft/textures/block/overlay/sandstone_top.png.mcmeta
+assets/minecraft/textures/block/overlay/sandstone.png
+assets/minecraft/textures/block/overlay/sandstone.png.mcmeta
+assets/minecraft/textures/block/overlay/snow_block.png
+assets/minecraft/textures/block/overlay/snow_block.png.mcmeta
+assets/minecraft/textures/block/overlay/stone.png
+assets/minecraft/textures/block/overlay/stone.png.mcmeta
+assets/minecraft/textures/block/overlay/tuff.png
+assets/minecraft/textures/block/overlay/tuff.png.mcmeta
+LICENSE
+pack.mcmeta
+pack.png
+README.md
+</directory_structure>
+
+<files>
+This section contains the contents of the repository's files.
+
+<file path="assets/minecraft/fusion/model_modifiers/blocks/andesite.json">
+{"targets":["amethyst_block","bedrock","blue_ice","budding_amethyst","coal_ore","copper_ore","deepslate","deepslate_coal_ore","deepslate_copper_ore","deepslate_diamond_ore","deepslate_emerald_ore","deepslate_gold_ore","deepslate_iron_ore","deepslate_lapis_ore","deepslate_redstone_ore","diamond_ore","diorite","emerald_ore","gold_ore","granite","ice","infested_deepslate","infested_stone","iron_ore","lapis_ore","packed_ice","raw_copper_block","raw_gold_block","raw_iron_block","redstone_ore","stone"],"append":["minecraft:block/overlay/andesite"]}
+</file>
+
+<file path="assets/minecraft/fusion/model_modifiers/blocks/blue_ice.json">
+{"targets":["ice","packed_ice"],"append":["minecraft:block/overlay/blue_ice"]}
+</file>
+
+<file path="assets/minecraft/fusion/model_modifiers/blocks/calcite.json">
+{"targets":["amethyst_block","bedrock","blue_ice","budding_amethyst","andesite","coal_ore","copper_ore","deepslate","deepslate_coal_ore","deepslate_copper_ore","deepslate_diamond_ore","deepslate_emerald_ore","deepslate_gold_ore","deepslate_iron_ore","deepslate_lapis_ore","deepslate_redstone_ore","diamond_ore","diorite","emerald_ore","gold_ore","granite","ice","infested_deepslate","infested_stone","iron_ore","lapis_ore","packed_ice","raw_copper_block","raw_gold_block","raw_iron_block","redstone_ore","stone","tuff"],"append":["minecraft:block/overlay/calcite"]}
+</file>
+
+<file path="assets/minecraft/fusion/model_modifiers/blocks/clay.json">
+{"targets":["amethyst_block","andesite","bedrock","blue_ice","budding_amethyst","calcite","coal_ore","coarse_dirt","copper_ore","deepslate","deepslate_coal_ore","deepslate_copper_ore","deepslate_diamond_ore","deepslate_emerald_ore","deepslate_gold_ore","deepslate_iron_ore","deepslate_lapis_ore","deepslate_redstone_ore","diamond_ore","diorite","dirt","dripstone_block","emerald_ore","gold_ore","granite","grass_block","ice","infested_deepslate","infested_stone","iron_ore","lapis_ore","moss_block","mycelium","packed_ice","pale_moss_block","podzol","raw_copper_block","raw_gold_block","raw_iron_block","red_sandstone","redstone_ore","rooted_dirt","sandstone","stone","tuff"],"append":["minecraft:block/overlay/clay"]}
+</file>
+
+<file path="assets/minecraft/fusion/model_modifiers/blocks/coarse_dirt.json">
+{"targets":["amethyst_block","andesite","bedrock","blue_ice","budding_amethyst","calcite","coal_ore","copper_ore","deepslate","deepslate_coal_ore","deepslate_copper_ore","deepslate_diamond_ore","deepslate_emerald_ore","deepslate_gold_ore","deepslate_iron_ore","deepslate_lapis_ore","deepslate_redstone_ore","diamond_ore","diorite","dripstone_block","emerald_ore","gold_ore","granite","ice","infested_deepslate","infested_stone","iron_ore","lapis_ore","packed_ice","raw_copper_block","raw_gold_block","raw_iron_block","red_sandstone","redstone_ore","sandstone","stone","tuff"],"append":["minecraft:block/overlay/coarse_dirt"]}
+</file>
+
+<file path="assets/minecraft/fusion/model_modifiers/blocks/deepslate_ore.json">
+{"targets":["amethyst_block","bedrock","blue_ice","budding_amethyst","coal_ore","copper_ore","deepslate","diamond_ore","emerald_ore","gold_ore","ice","infested_stone","iron_ore","lapis_ore","packed_ice","raw_copper_block","raw_gold_block","raw_iron_block","redstone_ore","stone"],"append":["minecraft:block/overlay/deepslate_ore"]}
+</file>
+
+<file path="assets/minecraft/fusion/model_modifiers/blocks/diorite.json">
+{"targets":["amethyst_block","bedrock","blue_ice","budding_amethyst","coal_ore","copper_ore","deepslate","deepslate_coal_ore","deepslate_copper_ore","deepslate_diamond_ore","deepslate_emerald_ore","deepslate_gold_ore","deepslate_iron_ore","deepslate_lapis_ore","deepslate_redstone_ore","diamond_ore","emerald_ore","gold_ore","granite","ice","infested_deepslate","infested_stone","iron_ore","lapis_ore","packed_ice","raw_copper_block","raw_gold_block","raw_iron_block","red_sandstone","redstone_ore","sandstone","stone"],"append":["minecraft:block/overlay/diorite"]}
+</file>
+
+<file path="assets/minecraft/fusion/model_modifiers/blocks/dirt_blocks_bottom.json">
+{"targets":["amethyst_block","andesite","bedrock","blue_ice","budding_amethyst","calcite","coal_ore","coarse_dirt","copper_ore","deepslate","deepslate_coal_ore","deepslate_copper_ore","deepslate_diamond_ore","deepslate_emerald_ore","deepslate_gold_ore","deepslate_iron_ore","deepslate_lapis_ore","deepslate_redstone_ore","diamond_ore","diorite","dripstone_block","emerald_ore","gold_ore","granite","ice","infested_deepslate","infested_stone","iron_ore","lapis_ore","packed_ice","raw_copper_block","raw_gold_block","raw_iron_block","red_sandstone","redstone_ore","rooted_dirt","sandstone","stone","tuff"],"append":["minecraft:block/overlay/dirt_blocks_bottom"]}
+</file>
+
+<file path="assets/minecraft/fusion/model_modifiers/blocks/dirt.json">
+{"targets":["amethyst_block","andesite","bedrock","blue_ice","budding_amethyst","calcite","coal_ore","coarse_dirt","copper_ore","deepslate","deepslate_coal_ore","deepslate_copper_ore","deepslate_diamond_ore","deepslate_emerald_ore","deepslate_gold_ore","deepslate_iron_ore","deepslate_lapis_ore","deepslate_redstone_ore","diamond_ore","diorite","dripstone_block","emerald_ore","gold_ore","granite","ice","infested_deepslate","infested_stone","iron_ore","lapis_ore","packed_ice","raw_copper_block","raw_gold_block","raw_iron_block","red_sandstone","redstone_ore","rooted_dirt","sandstone","stone","tuff"],"append":["minecraft:block/overlay/dirt"]}
+</file>
+
+<file path="assets/minecraft/fusion/model_modifiers/blocks/dripstone_block.json">
+{"targets":["amethyst_block","andesite","bedrock","blue_ice","budding_amethyst","calcite","coal_ore","copper_ore","deepslate","deepslate_coal_ore","deepslate_copper_ore","deepslate_diamond_ore","deepslate_emerald_ore","deepslate_gold_ore","deepslate_iron_ore","deepslate_lapis_ore","deepslate_redstone_ore","diamond_ore","diorite","emerald_ore","gold_ore","granite","ice","infested_deepslate","infested_stone","iron_ore","lapis_ore","packed_ice","raw_copper_block","raw_gold_block","raw_iron_block","redstone_ore","stone","tuff"],"append":["minecraft:block/overlay/dripstone_block"]}
+</file>
+
+<file path="assets/minecraft/fusion/model_modifiers/blocks/granite.json">
+{"targets":["amethyst_block","bedrock","blue_ice","budding_amethyst","coal_ore","copper_ore","deepslate","deepslate_coal_ore","deepslate_copper_ore","deepslate_diamond_ore","deepslate_emerald_ore","deepslate_gold_ore","deepslate_iron_ore","deepslate_lapis_ore","deepslate_redstone_ore","diamond_ore","emerald_ore","gold_ore","ice","infested_deepslate","infested_stone","iron_ore","lapis_ore","packed_ice","raw_copper_block","raw_gold_block","raw_iron_block","redstone_ore","stone"],"append":["minecraft:block/overlay/granite"]}
+</file>
+
+<file path="assets/minecraft/fusion/model_modifiers/blocks/grass_block/side_dirt.json">
+{"targets":["amethyst_block","andesite","bedrock","blue_ice","budding_amethyst","calcite","coal_ore","copper_ore","deepslate","deepslate_coal_ore","deepslate_copper_ore","deepslate_diamond_ore","deepslate_emerald_ore","deepslate_gold_ore","deepslate_iron_ore","deepslate_lapis_ore","deepslate_redstone_ore","diamond_ore","diorite","dripstone_block","emerald_ore","gold_ore","granite","ice","infested_deepslate","infested_stone","iron_ore","lapis_ore","packed_ice","raw_copper_block","raw_gold_block","raw_iron_block","red_sandstone","redstone_ore","sandstone","stone","tuff"],"append":["minecraft:block/overlay/grass_block_side_dirt"]}
+</file>
+
+<file path="assets/minecraft/fusion/model_modifiers/blocks/grass_block/side_tinted.json">
+{"targets":["amethyst_block","andesite","bedrock","blue_ice","budding_amethyst","calcite","coal_ore","coarse_dirt","copper_ore","deepslate","deepslate_coal_ore","deepslate_copper_ore","deepslate_diamond_ore","deepslate_emerald_ore","deepslate_gold_ore","deepslate_iron_ore","deepslate_lapis_ore","deepslate_redstone_ore","diamond_ore","diorite","dirt","dripstone_block","emerald_ore","gold_ore","granite","grass_block","ice","infested_deepslate","infested_stone","iron_ore","lapis_ore","packed_ice","raw_copper_block","raw_gold_block","raw_iron_block","red_sandstone","redstone_ore","rooted_dirt","sandstone","stone","tuff"],"append":["minecraft:block/overlay/grass_block_side_tinted"]}
+</file>
+
+<file path="assets/minecraft/fusion/model_modifiers/blocks/grass_block/top.json">
+{"targets":["amethyst_block","andesite","bedrock","blue_ice","budding_amethyst","calcite","coal_ore","coarse_dirt","copper_ore","deepslate","deepslate_coal_ore","deepslate_copper_ore","deepslate_diamond_ore","deepslate_emerald_ore","deepslate_gold_ore","deepslate_iron_ore","deepslate_lapis_ore","deepslate_redstone_ore","diamond_ore","diorite","dirt","dirt_path","dripstone_block","emerald_ore","farmland","gold_ore","granite","ice","infested_deepslate","infested_stone","iron_ore","lapis_ore","packed_ice","raw_copper_block","raw_gold_block","raw_iron_block","red_sandstone","redstone_ore","rooted_dirt","sandstone","stone","tuff"],"append":["minecraft:block/overlay/grass_block_top"]}
+</file>
+
+<file path="assets/minecraft/fusion/model_modifiers/blocks/gravel.json">
+{"targets":["amethyst_block","andesite","bedrock","blue_ice","budding_amethyst","calcite","clay","coal_ore","coarse_dirt","copper_ore","deepslate","deepslate_coal_ore","deepslate_copper_ore","deepslate_diamond_ore","deepslate_emerald_ore","deepslate_gold_ore","deepslate_iron_ore","deepslate_lapis_ore","deepslate_redstone_ore","diamond_ore","diorite","dirt","dripstone_block","emerald_ore","gold_ore","granite","grass_block","ice","infested_deepslate","infested_stone","iron_ore","lapis_ore","mud","mycelium","packed_ice","podzol","raw_copper_block","raw_gold_block","raw_iron_block","red_sandstone","redstone_ore","rooted_dirt","sandstone","stone","tuff"],"append":["minecraft:block/overlay/gravel"]}
+</file>
+
+<file path="assets/minecraft/fusion/model_modifiers/blocks/moss_block.json">
+{"targets":["amethyst_block","andesite","bedrock","blue_ice","budding_amethyst","calcite","coal_ore","coarse_dirt","copper_ore","deepslate","deepslate_coal_ore","deepslate_copper_ore","deepslate_diamond_ore","deepslate_emerald_ore","deepslate_gold_ore","deepslate_iron_ore","deepslate_lapis_ore","deepslate_redstone_ore","diamond_ore","diorite","dirt","dripstone_block","emerald_ore","gold_ore","granite","grass_block","gravel","ice","infested_deepslate","infested_stone","iron_ore","lapis_ore","mud","mycelium","packed_ice","podzol","raw_copper_block","raw_gold_block","raw_iron_block","red_sandstone","red_sand","redstone_ore","rooted_dirt","sand","sandstone","suspicious_gravel","stone","tuff"],"append":["minecraft:block/overlay/moss_block"]}
+</file>
+
+<file path="assets/minecraft/fusion/model_modifiers/blocks/moss_carpet.json">
+{"targets":["acacia_leaves","amethyst_block","andesite","azalea_leaves","bedrock","birch_leaves","blue_ice","budding_amethyst","calcite","cherry_leaves","coal_ore","coarse_dirt","copper_ore","dark_oak_leaves","deepslate","deepslate_coal_ore","deepslate_copper_ore","deepslate_diamond_ore","deepslate_emerald_ore","deepslate_gold_ore","deepslate_iron_ore","deepslate_lapis_ore","deepslate_redstone_ore","diamond_ore","diorite","dirt","dripstone_block","emerald_ore","flowering_azalea_leaves","gold_ore","granite","grass_block","gravel","ice","infested_deepslate","infested_stone","iron_ore","jungle_leaves","lapis_ore","mangrove_leaves","mud","mycelium","oak_leaves","packed_ice","pale_oak_leaves","podzol","raw_copper_block","raw_gold_block","raw_iron_block","red_sandstone","red_sand","redstone_ore","rooted_dirt","sand","sandstone","spruce_leaves","suspicious_gravel","stone","tuff"],"append":["minecraft:block/connect/moss_carpet"]}
+</file>
+
+<file path="assets/minecraft/fusion/model_modifiers/blocks/mud.json">
+{"targets":["amethyst_block","andesite","bedrock","blue_ice","budding_amethyst","calcite","clay","coal_ore","coarse_dirt","copper_ore","deepslate","deepslate_coal_ore","deepslate_copper_ore","deepslate_diamond_ore","deepslate_emerald_ore","deepslate_gold_ore","deepslate_iron_ore","deepslate_lapis_ore","deepslate_redstone_ore","diamond_ore","diorite","dirt","dripstone_block","emerald_ore","gold_ore","granite","grass_block","ice","infested_deepslate","infested_stone","iron_ore","lapis_ore","mycelium","packed_ice","podzol","raw_copper_block","raw_gold_block","raw_iron_block","red_sandstone","redstone_ore","rooted_dirt","sandstone","stone","tuff"],"append":["minecraft:block/overlay/mud"]}
+</file>
+
+<file path="assets/minecraft/fusion/model_modifiers/blocks/mycelium/side_dirt.json">
+{"targets":["amethyst_block","andesite","bedrock","blue_ice","budding_amethyst","calcite","coal_ore","copper_ore","deepslate","deepslate_coal_ore","deepslate_copper_ore","deepslate_diamond_ore","deepslate_emerald_ore","deepslate_gold_ore","deepslate_iron_ore","deepslate_lapis_ore","deepslate_redstone_ore","diamond_ore","diorite","dripstone_block","emerald_ore","gold_ore","granite","ice","infested_deepslate","infested_stone","iron_ore","lapis_ore","packed_ice","raw_copper_block","raw_gold_block","raw_iron_block","red_sandstone","redstone_ore","sandstone","stone","tuff"],"append":["minecraft:block/overlay/mycelium_side_dirt"]}
+</file>
+
+<file path="assets/minecraft/fusion/model_modifiers/blocks/mycelium/side.json">
+{"targets":["amethyst_block","andesite","bedrock","blue_ice","budding_amethyst","calcite","coal_ore","coarse_dirt","copper_ore","deepslate","deepslate_coal_ore","deepslate_copper_ore","deepslate_diamond_ore","deepslate_emerald_ore","deepslate_gold_ore","deepslate_iron_ore","deepslate_lapis_ore","deepslate_redstone_ore","diamond_ore","diorite","dirt","dripstone_block","emerald_ore","gold_ore","granite","grass_block","ice","infested_deepslate","infested_stone","iron_ore","lapis_ore","mycelium","packed_ice","podzol","raw_copper_block","raw_gold_block","raw_iron_block","red_sandstone","redstone_ore","rooted_dirt","sandstone","stone","tuff"],"append":["minecraft:block/overlay/mycelium_side"]}
+</file>
+
+<file path="assets/minecraft/fusion/model_modifiers/blocks/mycelium/top.json">
+{"targets":["amethyst_block","andesite","bedrock","blue_ice","budding_amethyst","calcite","coal_ore","coarse_dirt","copper_ore","deepslate","deepslate_coal_ore","deepslate_copper_ore","deepslate_diamond_ore","deepslate_emerald_ore","deepslate_gold_ore","deepslate_iron_ore","deepslate_lapis_ore","deepslate_redstone_ore","diamond_ore","diorite","dirt","dirt_path","dripstone_block","emerald_ore","farmland","gold_ore","granite","grass_block","ice","infested_deepslate","infested_stone","iron_ore","lapis_ore","packed_ice","podzol","raw_copper_block","raw_gold_block","raw_iron_block","red_sandstone","redstone_ore","rooted_dirt","sandstone","stone","tuff"],"append":["minecraft:block/overlay/mycelium_top"]}
+</file>
+
+<file path="assets/minecraft/fusion/model_modifiers/blocks/packed_ice.json">
+{"targets":["ice"],"append":["minecraft:block/overlay/packed_ice"]}
+</file>
+
+<file path="assets/minecraft/fusion/model_modifiers/blocks/podzol/side_dirt.json">
+{"targets":["amethyst_block","andesite","bedrock","blue_ice","budding_amethyst","calcite","coal_ore","copper_ore","deepslate","deepslate_coal_ore","deepslate_copper_ore","deepslate_diamond_ore","deepslate_emerald_ore","deepslate_gold_ore","deepslate_iron_ore","deepslate_lapis_ore","deepslate_redstone_ore","diamond_ore","diorite","dripstone_block","emerald_ore","gold_ore","granite","ice","infested_deepslate","infested_stone","iron_ore","lapis_ore","packed_ice","raw_copper_block","raw_gold_block","raw_iron_block","red_sandstone","redstone_ore","sandstone","stone","tuff"],"append":["minecraft:block/overlay/podzol_side_dirt"]}
+</file>
+
+<file path="assets/minecraft/fusion/model_modifiers/blocks/podzol/side.json">
+{"targets":["amethyst_block","andesite","bedrock","blue_ice","budding_amethyst","calcite","coal_ore","coarse_dirt","copper_ore","deepslate","deepslate_coal_ore","deepslate_copper_ore","deepslate_diamond_ore","deepslate_emerald_ore","deepslate_gold_ore","deepslate_iron_ore","deepslate_lapis_ore","deepslate_redstone_ore","diamond_ore","diorite","dirt","dripstone_block","emerald_ore","gold_ore","granite","grass_block","ice","infested_deepslate","infested_stone","iron_ore","lapis_ore","packed_ice","podzol","raw_copper_block","raw_gold_block","raw_iron_block","red_sandstone","redstone_ore","rooted_dirt","sandstone","stone","tuff"],"append":["minecraft:block/overlay/podzol_side"]}
+</file>
+
+<file path="assets/minecraft/fusion/model_modifiers/blocks/podzol/top.json">
+{"targets":["amethyst_block","andesite","bedrock","blue_ice","budding_amethyst","calcite","coal_ore","coarse_dirt","copper_ore","deepslate","deepslate_coal_ore","deepslate_copper_ore","deepslate_diamond_ore","deepslate_emerald_ore","deepslate_gold_ore","deepslate_iron_ore","deepslate_lapis_ore","deepslate_redstone_ore","diamond_ore","diorite","dirt","dirt_path","dripstone_block","emerald_ore","farmland","gold_ore","granite","grass_block","ice","infested_deepslate","infested_stone","iron_ore","lapis_ore","packed_ice","raw_copper_block","raw_gold_block","raw_iron_block","red_sandstone","redstone_ore","rooted_dirt","sandstone","stone","tuff"],"append":["minecraft:block/overlay/podzol_top"]}
+</file>
+
+<file path="assets/minecraft/fusion/model_modifiers/blocks/powder_snow.json">
+{"targets":["amethyst_block","andesite","bedrock","blue_ice","budding_amethyst","calcite","coal_ore","coarse_dirt","copper_ore","deepslate","deepslate_coal_ore","deepslate_copper_ore","deepslate_diamond_ore","deepslate_emerald_ore","deepslate_gold_ore","deepslate_iron_ore","deepslate_lapis_ore","deepslate_redstone_ore","diamond_ore","diorite","dirt","dripstone_block","emerald_ore","gold_ore","granite","grass_block","gravel","ice","infested_deepslate","infested_stone","iron_ore","lapis_ore","moss_block","mud","mycelium","packed_ice","pale_moss_block","podzol","raw_copper_block","raw_gold_block","raw_iron_block","red_sandstone","red_sand","redstone_ore","rooted_dirt","sand","sandstone","suspicious_gravel","stone","tuff"],"append":["minecraft:block/overlay/powder_snow"]}
+</file>
+
+<file path="assets/minecraft/fusion/model_modifiers/blocks/red_sand.json">
+{"targets":["amethyst_block","andesite","bedrock","blue_ice","budding_amethyst","calcite","clay","coal_ore","coarse_dirt","copper_ore","deepslate","deepslate_coal_ore","deepslate_copper_ore","deepslate_diamond_ore","deepslate_emerald_ore","deepslate_gold_ore","deepslate_iron_ore","deepslate_lapis_ore","deepslate_redstone_ore","diamond_ore","diorite","dirt","dripstone_block","emerald_ore","gold_ore","granite","grass_block","gravel","ice","infested_deepslate","infested_stone","iron_ore","lapis_ore","mud","mycelium","packed_ice","podzol","raw_copper_block","raw_gold_block","raw_iron_block","red_sandstone","redstone_ore","rooted_dirt","sandstone","suspicious_gravel","stone","tuff"],"append":["minecraft:block/overlay/red_sand"]}
+</file>
+
+<file path="assets/minecraft/fusion/model_modifiers/blocks/red_sandstone.json">
+{"targets":["amethyst_block","andesite","bedrock","budding_amethyst","calcite","coal_ore","copper_ore","deepslate","deepslate_coal_ore","deepslate_copper_ore","deepslate_diamond_ore","deepslate_emerald_ore","deepslate_gold_ore","deepslate_iron_ore","deepslate_lapis_ore","deepslate_redstone_ore","diamond_ore","diorite","emerald_ore","gold_ore","granite","infested_deepslate","infested_stone","iron_ore","lapis_ore","raw_copper_block","raw_gold_block","raw_iron_block","redstone_ore","stone","tuff"],"append":["minecraft:block/overlay/red_sandstone"]}
+</file>
+
+<file path="assets/minecraft/fusion/model_modifiers/blocks/rooted_dirt.json">
+{"targets":["amethyst_block","andesite","bedrock","blue_ice","budding_amethyst","calcite","coal_ore","copper_ore","deepslate","deepslate_coal_ore","deepslate_copper_ore","deepslate_diamond_ore","deepslate_emerald_ore","deepslate_gold_ore","deepslate_iron_ore","deepslate_lapis_ore","deepslate_redstone_ore","diamond_ore","diorite","dripstone_block","emerald_ore","gold_ore","granite","ice","infested_deepslate","infested_stone","iron_ore","lapis_ore","packed_ice","raw_copper_block","raw_gold_block","raw_iron_block","red_sandstone","redstone_ore","sandstone","stone","tuff"],"append":["minecraft:block/overlay/rooted_dirt"]}
+</file>
+
+<file path="assets/minecraft/fusion/model_modifiers/blocks/sand.json">
+{"targets":["amethyst_block","andesite","bedrock","blue_ice","budding_amethyst","calcite","clay","coal_ore","coarse_dirt","copper_ore","deepslate","deepslate_coal_ore","deepslate_copper_ore","deepslate_diamond_ore","deepslate_emerald_ore","deepslate_gold_ore","deepslate_iron_ore","deepslate_lapis_ore","deepslate_redstone_ore","diamond_ore","diorite","dirt","dripstone_block","emerald_ore","gold_ore","granite","grass_block","gravel","ice","infested_deepslate","infested_stone","iron_ore","lapis_ore","mud","mycelium","packed_ice","podzol","raw_copper_block","raw_gold_block","raw_iron_block","red_sandstone","red_sand","redstone_ore","rooted_dirt","sandstone","suspicious_gravel","stone","tuff"],"append":["minecraft:block/overlay/sand"]}
+</file>
+
+<file path="assets/minecraft/fusion/model_modifiers/blocks/sandstone.json">
+{"targets":["amethyst_block","andesite","bedrock","budding_amethyst","calcite","coal_ore","copper_ore","deepslate","deepslate_coal_ore","deepslate_copper_ore","deepslate_diamond_ore","deepslate_emerald_ore","deepslate_gold_ore","deepslate_iron_ore","deepslate_lapis_ore","deepslate_redstone_ore","diamond_ore","diorite","emerald_ore","gold_ore","granite","infested_deepslate","infested_stone","iron_ore","lapis_ore","raw_copper_block","raw_gold_block","raw_iron_block","red_sandstone","redstone_ore","stone","tuff"],"append":["minecraft:block/overlay/sandstone"]}
+</file>
+
+<file path="assets/minecraft/fusion/model_modifiers/blocks/snow_block.json">
+{"targets":["amethyst_block","andesite","bedrock","blue_ice","budding_amethyst","calcite","coal_ore","coarse_dirt","copper_ore","deepslate","deepslate_coal_ore","deepslate_copper_ore","deepslate_diamond_ore","deepslate_emerald_ore","deepslate_gold_ore","deepslate_iron_ore","deepslate_lapis_ore","deepslate_redstone_ore","diamond_ore","diorite","dirt","dripstone_block","emerald_ore","gold_ore","granite","grass_block","gravel","ice","infested_deepslate","infested_stone","iron_ore","lapis_ore","moss_block","mud","mycelium","packed_ice","pale_moss_block","podzol","raw_copper_block","raw_gold_block","raw_iron_block","red_sandstone","red_sand","redstone_ore","rooted_dirt","sand","sandstone","suspicious_gravel","stone","tuff"],"append":["minecraft:block/overlay/snow_block"]}
+</file>
+
+<file path="assets/minecraft/fusion/model_modifiers/blocks/snow.json">
+{"targets":["acacia_leaves","amethyst_block","andesite","azalea_leaves","bedrock","birch_leaves","blue_ice","budding_amethyst","calcite","cherry_leaves","coal_ore","coarse_dirt","copper_ore","dark_oak_leaves","deepslate","deepslate_coal_ore","deepslate_copper_ore","deepslate_diamond_ore","deepslate_emerald_ore","deepslate_gold_ore","deepslate_iron_ore","deepslate_lapis_ore","deepslate_redstone_ore","diamond_ore","diorite","dirt","dripstone_block","emerald_ore","flowering_azalea_leaves","gold_ore","granite","grass_block","gravel","ice","infested_deepslate","infested_stone","iron_ore","jungle_leaves","lapis_ore","mangrove_leaves","moss_block","mud","mycelium","oak_leaves","packed_ice","pale_moss_block","pale_oak_leaves","podzol","raw_copper_block","raw_gold_block","raw_iron_block","red_sandstone","red_sand","redstone_ore","rooted_dirt","sand","sandstone","spruce_leaves","suspicious_gravel","stone","tuff"],"append":["minecraft:block/connect/snow"]}
+</file>
+
+<file path="assets/minecraft/fusion/model_modifiers/blocks/stone.json">
+{"targets":["amethyst_block","bedrock","blue_ice","budding_amethyst","ice","packed_ice","raw_copper_block","raw_gold_block","raw_iron_block"],"append":["minecraft:block/overlay/stone"]}
+</file>
+
+<file path="assets/minecraft/fusion/model_modifiers/blocks/tuff.json">
+{"targets":["amethyst_block","andesite","bedrock","blue_ice","budding_amethyst","coal_ore","copper_ore","deepslate","deepslate_coal_ore","deepslate_copper_ore","deepslate_diamond_ore","deepslate_emerald_ore","deepslate_gold_ore","deepslate_iron_ore","deepslate_lapis_ore","deepslate_redstone_ore","diamond_ore","diorite","emerald_ore","gold_ore","granite","ice","infested_deepslate","infested_stone","iron_ore","lapis_ore","packed_ice","raw_copper_block","raw_gold_block","raw_iron_block","redstone_ore","stone"],"append":["minecraft:block/overlay/tuff"]}
+</file>
+
+<file path="assets/minecraft/models/block/connect/moss_carpet.json">
+{"loader":"fusion:model","type":"connecting","textures":{"all":"block/connect/moss_carpet"},"connections":[{"type":"and","predicates":[{"type":"match_block","block":"moss_carpet"},{"type":"is_face_visible","block":"true"}]}],"elements":[{"from":[0,0,0],"to":[16,16,16],"faces":{"north":{"uv":[0,0,16,16],"texture":"#all","cullface":"north"},"east":{"uv":[0,0,16,16],"texture":"#all","cullface":"east"},"south":{"uv":[0,0,16,16],"texture":"#all","cullface":"south"},"west":{"uv":[0,0,16,16],"texture":"#all","cullface":"west"}}}]}
+</file>
+
+<file path="assets/minecraft/models/block/connect/snow.json">
+{"loader":"fusion:model","type":"connecting","textures":{"all":"block/connect/snow"},"connections":[{"type":"and","predicates":[{"type":"match_block","block":"snow"},{"type":"is_face_visible","block":"true"}]}],"elements":[{"from":[0,0,0],"to":[16,16,16],"faces":{"north":{"uv":[0,0,16,16],"texture":"#all","cullface":"north"},"east":{"uv":[0,0,16,16],"texture":"#all","cullface":"east"},"south":{"uv":[0,0,16,16],"texture":"#all","cullface":"south"},"west":{"uv":[0,0,16,16],"texture":"#all","cullface":"west"}}}]}
+</file>
+
+<file path="assets/minecraft/models/block/overlay/andesite.json">
+{"loader":"fusion:model","type":"connecting","textures":{"all":"minecraft:block/overlay/andesite"},"connections":[{"type":"and","predicates":[{"type":"match_block","block":"andesite"},{"type":"is_face_visible"}]}],"elements":[{"from":[0,0,0],"to":[16,16,16],"faces":{"up":{"texture":"#all","cullface":"up"},"down":{"texture":"#all","cullface":"down"},"north":{"texture":"#all","cullface":"north"},"south":{"texture":"#all","cullface":"south"},"east":{"texture":"#all","cullface":"east"},"west":{"texture":"#all","cullface":"west"}}}]}
+</file>
+
+<file path="assets/minecraft/models/block/overlay/blue_ice.json">
+{"loader":"fusion:model","type":"connecting","textures":{"all":"minecraft:block/overlay/blue_ice"},"connections":[{"type":"and","predicates":[{"type":"match_block","block":"blue_ice"},{"type":"is_face_visible"}]}],"elements":[{"from":[0,0,0],"to":[16,16,16],"faces":{"up":{"texture":"#all","cullface":"up"},"down":{"texture":"#all","cullface":"down"},"north":{"texture":"#all","cullface":"north"},"south":{"texture":"#all","cullface":"south"},"east":{"texture":"#all","cullface":"east"},"west":{"texture":"#all","cullface":"west"}}}]}
+</file>
+
+<file path="assets/minecraft/models/block/overlay/calcite.json">
+{"loader":"fusion:model","type":"connecting","textures":{"all":"minecraft:block/overlay/calcite"},"connections":[{"type":"and","predicates":[{"type":"match_block","block":"calcite"},{"type":"is_face_visible"}]}],"elements":[{"from":[0,0,0],"to":[16,16,16],"faces":{"up":{"texture":"#all","cullface":"up"},"down":{"texture":"#all","cullface":"down"},"north":{"texture":"#all","cullface":"north"},"south":{"texture":"#all","cullface":"south"},"east":{"texture":"#all","cullface":"east"},"west":{"texture":"#all","cullface":"west"}}}]}
+</file>
+
+<file path="assets/minecraft/models/block/overlay/clay.json">
+{"loader":"fusion:model","type":"connecting","textures":{"all":"minecraft:block/overlay/clay"},"connections":[{"type":"and","predicates":[{"type":"match_block","block":"clay"},{"type":"is_face_visible"}]}],"elements":[{"from":[0,0,0],"to":[16,16,16],"faces":{"up":{"texture":"#all","cullface":"up"},"down":{"texture":"#all","cullface":"down"},"north":{"texture":"#all","cullface":"north"},"south":{"texture":"#all","cullface":"south"},"east":{"texture":"#all","cullface":"east"},"west":{"texture":"#all","cullface":"west"}}}]}
+</file>
+
+<file path="assets/minecraft/models/block/overlay/coarse_dirt.json">
+{"loader":"fusion:model","type":"connecting","textures":{"all":"minecraft:block/overlay/coarse_dirt"},"connections":[{"type":"and","predicates":[{"type":"match_block","block":"coarse_dirt"},{"type":"is_face_visible"}]}],"elements":[{"from":[0,0,0],"to":[16,16,16],"faces":{"up":{"texture":"#all","cullface":"up"},"down":{"texture":"#all","cullface":"down"},"north":{"texture":"#all","cullface":"north"},"south":{"texture":"#all","cullface":"south"},"east":{"texture":"#all","cullface":"east"},"west":{"texture":"#all","cullface":"west"}}}]}
+</file>
+
+<file path="assets/minecraft/models/block/overlay/deepslate_axis_x.json">
+{"loader":"fusion:model","type":"connecting","textures":{"top":"minecraft:block/overlay/deepslate_top","side_right":"minecraft:block/overlay/deepslate_side_right","side_left":"minecraft:block/overlay/deepslate_side_left"},"connections":[{"type":"and","predicates":[{"type":"or","predicates":[{"type":"match_state","block":"deepslate","properties":{"axis":"x"}},{"type":"match_state","block":"infested_deepslate","properties":{"axis":"x"}}]},{"type":"is_face_visible"}]}],"elements":[{"from":[0,0,0],"to":[16,16,16],"faces":{"up":{"texture":"#side_right","cullface":"up"},"down":{"texture":"#side_right","cullface":"down"},"north":{"texture":"#side_right","cullface":"north"},"south":{"texture":"#side_left","cullface":"south"},"east":{"texture":"#top","cullface":"east"},"west":{"texture":"#top","cullface":"west"}}}]}
+</file>
+
+<file path="assets/minecraft/models/block/overlay/deepslate_axis_y.json">
+{"loader":"fusion:model","type":"connecting","textures":{"top":"minecraft:block/overlay/deepslate_top","side":"minecraft:block/overlay/deepslate_side_up"},"connections":[{"type":"and","predicates":[{"type":"or","predicates":[{"type":"match_state","block":"deepslate","properties":{"axis":"y"}},{"type":"match_state","block":"infested_deepslate","properties":{"axis":"y"}}]},{"type":"is_face_visible"}]}],"elements":[{"from":[0,0,0],"to":[16,16,16],"faces":{"up":{"texture":"#top","cullface":"up"},"down":{"texture":"#top","cullface":"down"},"north":{"texture":"#side","cullface":"north"},"south":{"texture":"#side","cullface":"south"},"east":{"texture":"#side","cullface":"east"},"west":{"texture":"#side","cullface":"west"}}}]}
+</file>
+
+<file path="assets/minecraft/models/block/overlay/deepslate_axis_z.json">
+{"loader":"fusion:model","type":"connecting","textures":{"top":"minecraft:block/overlay/deepslate_top","side_up":"minecraft:block/overlay/deepslate_side_up","side_left":"minecraft:block/overlay/deepslate_side_left","side_right":"minecraft:block/overlay/deepslate_side_right"},"connections":[{"type":"and","predicates":[{"type":"or","predicates":[{"type":"match_state","block":"deepslate","properties":{"axis":"z"}},{"type":"match_state","block":"infested_deepslate","properties":{"axis":"z"}}]},{"type":"is_face_visible"}]}],"elements":[{"from":[0,0,0],"to":[16,16,16],"faces":{"up":{"texture":"#side_up","cullface":"up"},"down":{"texture":"#side_up","cullface":"down"},"north":{"texture":"#top","cullface":"north"},"south":{"texture":"#top","cullface":"south"},"east":{"texture":"#side_left","cullface":"east"},"west":{"texture":"#side_right","cullface":"west"}}}]}
+</file>
+
+<file path="assets/minecraft/models/block/overlay/deepslate_ore.json">
+{"loader":"fusion:model","type":"connecting","textures":{"all":"minecraft:block/overlay/deepslate_side_up"},"connections":[{"type":"and","predicates":[{"type":"or","predicates":[{"type":"match_block","block":"deepslate_coal_ore"},{"type":"match_block","block":"deepslate_copper_ore"},{"type":"match_block","block":"deepslate_diamond_ore"},{"type":"match_block","block":"deepslate_emerald_ore"},{"type":"match_block","block":"deepslate_gold_ore"},{"type":"match_block","block":"deepslate_iron_ore"},{"type":"match_block","block":"deepslate_lapis_ore"},{"type":"match_block","block":"deepslate_redstone_ore"}]},{"type":"is_face_visible"}]}],"elements":[{"from":[0,0,0],"to":[16,16,16],"faces":{"up":{"texture":"#all","cullface":"up"},"down":{"texture":"#all","cullface":"down"},"north":{"texture":"#all","cullface":"north"},"south":{"texture":"#all","cullface":"south"},"east":{"texture":"#all","cullface":"east"},"west":{"texture":"#all","cullface":"west"}}}]}
+</file>
+
+<file path="assets/minecraft/models/block/overlay/diorite.json">
+{"loader":"fusion:model","type":"connecting","textures":{"all":"minecraft:block/overlay/diorite"},"connections":[{"type":"and","predicates":[{"type":"match_block","block":"diorite"},{"type":"is_face_visible"}]}],"elements":[{"from":[0,0,0],"to":[16,16,16],"faces":{"up":{"texture":"#all","cullface":"up"},"down":{"texture":"#all","cullface":"down"},"north":{"texture":"#all","cullface":"north"},"south":{"texture":"#all","cullface":"south"},"east":{"texture":"#all","cullface":"east"},"west":{"texture":"#all","cullface":"west"}}}]}
+</file>
+
+<file path="assets/minecraft/models/block/overlay/dirt_blocks_bottom.json">
+{"loader":"fusion:model","type":"connecting","textures":{"bottom":"minecraft:block/overlay/dirt"},"connections":[{"type":"and","predicates":[{"type":"or","predicates":[{"type":"match_block","block":"dirt_path"},{"type":"match_block","block":"farmland"},{"type":"match_block","block":"grass_block"},{"type":"match_block","block":"mycelium"},{"type":"match_block","block":"podzol"}]},{"type":"is_face_visible"}]}],"elements":[{"from":[0,0,0],"to":[16,16,16],"faces":{"down":{"texture":"#bottom","cullface":"down"}}}]}
+</file>
+
+<file path="assets/minecraft/models/block/overlay/dirt.json">
+{"loader":"fusion:model","type":"connecting","textures":{"all":"minecraft:block/overlay/dirt"},"connections":[{"type":"and","predicates":[{"type":"match_block","block":"dirt"},{"type":"is_face_visible"}]}],"elements":[{"from":[0,0,0],"to":[16,16,16],"faces":{"up":{"texture":"#all","cullface":"up"},"down":{"texture":"#all","cullface":"down"},"north":{"texture":"#all","cullface":"north"},"south":{"texture":"#all","cullface":"south"},"east":{"texture":"#all","cullface":"east"},"west":{"texture":"#all","cullface":"west"}}}]}
+</file>
+
+<file path="assets/minecraft/models/block/overlay/dripstone_block.json">
+{"loader":"fusion:model","type":"connecting","textures":{"all":"minecraft:block/overlay/dripstone_block"},"connections":[{"type":"and","predicates":[{"type":"match_block","block":"dripstone_block"},{"type":"is_face_visible"}]}],"elements":[{"from":[0,0,0],"to":[16,16,16],"faces":{"up":{"texture":"#all","cullface":"up"},"down":{"texture":"#all","cullface":"down"},"north":{"texture":"#all","cullface":"north"},"south":{"texture":"#all","cullface":"south"},"east":{"texture":"#all","cullface":"east"},"west":{"texture":"#all","cullface":"west"}}}]}
+</file>
+
+<file path="assets/minecraft/models/block/overlay/granite.json">
+{"loader":"fusion:model","type":"connecting","textures":{"all":"minecraft:block/overlay/granite"},"connections":[{"type":"and","predicates":[{"type":"match_block","block":"granite"},{"type":"is_face_visible"}]}],"elements":[{"from":[0,0,0],"to":[16,16,16],"faces":{"up":{"texture":"#all","cullface":"up"},"down":{"texture":"#all","cullface":"down"},"north":{"texture":"#all","cullface":"north"},"south":{"texture":"#all","cullface":"south"},"east":{"texture":"#all","cullface":"east"},"west":{"texture":"#all","cullface":"west"}}}]}
+</file>
+
+<file path="assets/minecraft/models/block/overlay/grass_block_side_dirt.json">
+{"loader":"fusion:model","type":"connecting","textures":{"side":"minecraft:block/overlay/grass_block_side_dirt"},"connections":[{"type":"and","predicates":[{"type":"match_block","block":"grass_block"},{"type":"is_face_visible"}]}],"elements":[{"from":[0,0,0],"to":[16,16,16],"faces":{"north":{"texture":"#side","cullface":"north"},"south":{"texture":"#side","cullface":"south"},"east":{"texture":"#side","cullface":"east"},"west":{"texture":"#side","cullface":"west"}}}]}
+</file>
+
+<file path="assets/minecraft/models/block/overlay/grass_block_side_tinted.json">
+{"loader":"fusion:model","type":"connecting","textures":{"side":"minecraft:block/overlay/grass_block_side_tinted"},"connections":[{"type":"and","predicates":[{"type":"match_block","block":"grass_block"},{"type":"is_face_visible"}]}],"elements":[{"from":[0,0,0],"to":[16,16,16],"faces":{"north":{"texture":"#side","cullface":"north"},"south":{"texture":"#side","cullface":"south"},"east":{"texture":"#side","cullface":"east"},"west":{"texture":"#side","cullface":"west"}}}]}
+</file>
+
+<file path="assets/minecraft/models/block/overlay/grass_block_top.json">
+{"loader":"fusion:model","type":"connecting","textures":{"top":"minecraft:block/overlay/grass_block_top"},"connections":[{"type":"and","predicates":[{"type":"match_block","block":"grass_block"},{"type":"is_face_visible"}]}],"elements":[{"from":[0,0,0],"to":[16,16,16],"faces":{"up":{"texture":"#top","cullface":"up"}}}]}
+</file>
+
+<file path="assets/minecraft/models/block/overlay/gravel.json">
+{"loader":"fusion:model","type":"connecting","textures":{"all":"minecraft:block/overlay/gravel"},"connections":[{"type":"and","predicates":[{"type":"or","predicates":[{"type":"match_block","block":"gravel"},{"type":"match_block","block":"suspicious_gravel"}]},{"type":"is_face_visible"}]}],"elements":[{"from":[0,0,0],"to":[16,16,16],"faces":{"up":{"texture":"#all","cullface":"up"},"down":{"texture":"#all","cullface":"down"},"north":{"texture":"#all","cullface":"north"},"south":{"texture":"#all","cullface":"south"},"east":{"texture":"#all","cullface":"east"},"west":{"texture":"#all","cullface":"west"}}}]}
+</file>
+
+<file path="assets/minecraft/models/block/overlay/moss_block.json">
+{"loader":"fusion:model","type":"connecting","textures":{"all":"minecraft:block/overlay/moss_block"},"connections":[{"type":"and","predicates":[{"type":"match_block","block":"moss_block"},{"type":"is_face_visible"}]}],"elements":[{"from":[0,0,0],"to":[16,16,16],"faces":{"up":{"texture":"#all","cullface":"up"},"down":{"texture":"#all","cullface":"down"},"north":{"texture":"#all","cullface":"north"},"south":{"texture":"#all","cullface":"south"},"east":{"texture":"#all","cullface":"east"},"west":{"texture":"#all","cullface":"west"}}}]}
+</file>
+
+<file path="assets/minecraft/models/block/overlay/mud.json">
+{"loader":"fusion:model","type":"connecting","textures":{"all":"minecraft:block/overlay/mud"},"connections":[{"type":"and","predicates":[{"type":"match_block","block":"mud"},{"type":"is_face_visible"}]}],"elements":[{"from":[0,0,0],"to":[16,16,16],"faces":{"up":{"texture":"#all","cullface":"up"},"down":{"texture":"#all","cullface":"down"},"north":{"texture":"#all","cullface":"north"},"south":{"texture":"#all","cullface":"south"},"east":{"texture":"#all","cullface":"east"},"west":{"texture":"#all","cullface":"west"}}}]}
+</file>
+
+<file path="assets/minecraft/models/block/overlay/mycelium_side_dirt.json">
+{"loader":"fusion:model","type":"connecting","textures":{"side":"minecraft:block/overlay/mycelium_side_dirt"},"connections":[{"type":"and","predicates":[{"type":"match_block","block":"mycelium"},{"type":"is_face_visible"}]}],"elements":[{"from":[0,0,0],"to":[16,16,16],"faces":{"north":{"texture":"#side","cullface":"north"},"south":{"texture":"#side","cullface":"south"},"east":{"texture":"#side","cullface":"east"},"west":{"texture":"#side","cullface":"west"}}}]}
+</file>
+
+<file path="assets/minecraft/models/block/overlay/mycelium_side.json">
+{"loader":"fusion:model","type":"connecting","textures":{"side":"minecraft:block/overlay/mycelium_side"},"connections":[{"type":"and","predicates":[{"type":"match_block","block":"mycelium"},{"type":"is_face_visible"}]}],"elements":[{"from":[0,0,0],"to":[16,16,16],"faces":{"north":{"texture":"#side","cullface":"north"},"south":{"texture":"#side","cullface":"south"},"east":{"texture":"#side","cullface":"east"},"west":{"texture":"#side","cullface":"west"}}}]}
+</file>
+
+<file path="assets/minecraft/models/block/overlay/mycelium_top.json">
+{"loader":"fusion:model","type":"connecting","textures":{"top":"minecraft:block/overlay/mycelium_top"},"connections":[{"type":"and","predicates":[{"type":"match_block","block":"mycelium"},{"type":"is_face_visible"}]}],"elements":[{"from":[0,0,0],"to":[16,16,16],"faces":{"up":{"texture":"#top","cullface":"up"}}}]}
+</file>
+
+<file path="assets/minecraft/models/block/overlay/packed_ice.json">
+{"loader":"fusion:model","type":"connecting","textures":{"all":"minecraft:block/overlay/packed_ice"},"connections":[{"type":"and","predicates":[{"type":"match_block","block":"packed_ice"},{"type":"is_face_visible"}]}],"elements":[{"from":[0,0,0],"to":[16,16,16],"faces":{"up":{"texture":"#all","cullface":"up"},"down":{"texture":"#all","cullface":"down"},"north":{"texture":"#all","cullface":"north"},"south":{"texture":"#all","cullface":"south"},"east":{"texture":"#all","cullface":"east"},"west":{"texture":"#all","cullface":"west"}}}]}
+</file>
+
+<file path="assets/minecraft/models/block/overlay/podzol_side_dirt.json">
+{"loader":"fusion:model","type":"connecting","textures":{"side":"minecraft:block/overlay/grass_block_side_dirt"},"connections":[{"type":"and","predicates":[{"type":"match_block","block":"podzol"},{"type":"is_face_visible"}]}],"elements":[{"from":[0,0,0],"to":[16,16,16],"faces":{"north":{"texture":"#side","cullface":"north"},"south":{"texture":"#side","cullface":"south"},"east":{"texture":"#side","cullface":"east"},"west":{"texture":"#side","cullface":"west"}}}]}
+</file>
+
+<file path="assets/minecraft/models/block/overlay/podzol_side.json">
+{"loader":"fusion:model","type":"connecting","textures":{"side":"minecraft:block/overlay/podzol_side"},"connections":[{"type":"and","predicates":[{"type":"match_block","block":"podzol"},{"type":"is_face_visible"}]}],"elements":[{"from":[0,0,0],"to":[16,16,16],"faces":{"north":{"texture":"#side","cullface":"north"},"south":{"texture":"#side","cullface":"south"},"east":{"texture":"#side","cullface":"east"},"west":{"texture":"#side","cullface":"west"}}}]}
+</file>
+
+<file path="assets/minecraft/models/block/overlay/podzol_top.json">
+{"loader":"fusion:model","type":"connecting","textures":{"top":"minecraft:block/overlay/podzol_top"},"connections":[{"type":"and","predicates":[{"type":"match_block","block":"podzol"},{"type":"is_face_visible"}]}],"elements":[{"from":[0,0,0],"to":[16,16,16],"faces":{"up":{"texture":"#top","cullface":"up"}}}]}
+</file>
+
+<file path="assets/minecraft/models/block/overlay/powder_snow.json">
+{"loader":"fusion:model","type":"connecting","textures":{"all":"minecraft:block/overlay/powder_snow"},"connections":[{"type":"and","predicates":[{"type":"match_block","block":"powder_snow"},{"type":"is_face_visible"}]}],"elements":[{"from":[0,0,0],"to":[16,16,16],"faces":{"up":{"texture":"#all","cullface":"up"},"down":{"texture":"#all","cullface":"down"},"north":{"texture":"#all","cullface":"north"},"south":{"texture":"#all","cullface":"south"},"east":{"texture":"#all","cullface":"east"},"west":{"texture":"#all","cullface":"west"}}}]}
+</file>
+
+<file path="assets/minecraft/models/block/overlay/red_sand.json">
+{"loader":"fusion:model","type":"connecting","textures":{"all":"minecraft:block/overlay/red_sand"},"connections":[{"type":"and","predicates":[{"type":"match_block","block":"red_sand"},{"type":"is_face_visible"}]}],"elements":[{"from":[0,0,0],"to":[16,16,16],"faces":{"up":{"texture":"#all","cullface":"up"},"down":{"texture":"#all","cullface":"down"},"north":{"texture":"#all","cullface":"north"},"south":{"texture":"#all","cullface":"south"},"east":{"texture":"#all","cullface":"east"},"west":{"texture":"#all","cullface":"west"}}}]}
+</file>
+
+<file path="assets/minecraft/models/block/overlay/red_sandstone.json">
+{"loader":"fusion:model","type":"connecting","textures":{"top":"minecraft:block/overlay/red_sandstone_top","side":"minecraft:block/overlay/red_sandstone"},"connections":[{"type":"and","predicates":[{"type":"match_block","block":"red_sandstone"},{"type":"is_face_visible"}]}],"elements":[{"from":[0,0,0],"to":[16,16,16],"faces":{"up":{"texture":"#top","cullface":"up"},"down":{"texture":"#side","cullface":"down"},"north":{"texture":"#side","cullface":"north"},"south":{"texture":"#side","cullface":"south"},"east":{"texture":"#side","cullface":"east"},"west":{"texture":"#side","cullface":"west"}}}]}
+</file>
+
+<file path="assets/minecraft/models/block/overlay/rooted_dirt.json">
+{"loader":"fusion:model","type":"connecting","textures":{"all":"minecraft:block/overlay/rooted_dirt"},"connections":[{"type":"and","predicates":[{"type":"match_block","block":"rooted_dirt"},{"type":"is_face_visible"}]}],"elements":[{"from":[0,0,0],"to":[16,16,16],"faces":{"up":{"texture":"#all","cullface":"up"},"down":{"texture":"#all","cullface":"down"},"north":{"texture":"#all","cullface":"north"},"south":{"texture":"#all","cullface":"south"},"east":{"texture":"#all","cullface":"east"},"west":{"texture":"#all","cullface":"west"}}}]}
+</file>
+
+<file path="assets/minecraft/models/block/overlay/sand.json">
+{"loader":"fusion:model","type":"connecting","textures":{"all":"minecraft:block/overlay/sand"},"connections":[{"type":"and","predicates":[{"type":"or","predicates":[{"type":"match_block","block":"sand"},{"type":"match_block","block":"suspicious_sand"}]},{"type":"is_face_visible"}]}],"elements":[{"from":[0,0,0],"to":[16,16,16],"faces":{"up":{"texture":"#all","cullface":"up"},"down":{"texture":"#all","cullface":"down"},"north":{"texture":"#all","cullface":"north"},"south":{"texture":"#all","cullface":"south"},"east":{"texture":"#all","cullface":"east"},"west":{"texture":"#all","cullface":"west"}}}]}
+</file>
+
+<file path="assets/minecraft/models/block/overlay/sandstone.json">
+{"loader":"fusion:model","type":"connecting","textures":{"top":"minecraft:block/overlay/sandstone_top","side":"minecraft:block/overlay/sandstone"},"connections":[{"type":"and","predicates":[{"type":"match_block","block":"sandstone"},{"type":"is_face_visible"}]}],"elements":[{"from":[0,0,0],"to":[16,16,16],"faces":{"up":{"texture":"#top","cullface":"up"},"down":{"texture":"#side","cullface":"down"},"north":{"texture":"#side","cullface":"north"},"south":{"texture":"#side","cullface":"south"},"east":{"texture":"#side","cullface":"east"},"west":{"texture":"#side","cullface":"west"}}}]}
+</file>
+
+<file path="assets/minecraft/models/block/overlay/snow_block.json">
+{"loader":"fusion:model","type":"connecting","textures":{"all":"minecraft:block/overlay/snow_block"},"connections":[{"type":"and","predicates":[{"type":"match_block","block":"snow_block"},{"type":"is_face_visible"}]}],"elements":[{"from":[0,0,0],"to":[16,16,16],"faces":{"up":{"texture":"#all","cullface":"up"},"down":{"texture":"#all","cullface":"down"},"north":{"texture":"#all","cullface":"north"},"south":{"texture":"#all","cullface":"south"},"east":{"texture":"#all","cullface":"east"},"west":{"texture":"#all","cullface":"west"}}}]}
+</file>
+
+<file path="assets/minecraft/models/block/overlay/stone.json">
+{"loader":"fusion:model","type":"connecting","textures":{"all":"minecraft:block/overlay/stone"},"connections":[{"type":"and","predicates":[{"type":"or","predicates":[{"type":"match_block","block":"coal_ore"},{"type":"match_block","block":"copper_ore"},{"type":"match_block","block":"diamond_ore"},{"type":"match_block","block":"emerald_ore"},{"type":"match_block","block":"gold_ore"},{"type":"match_block","block":"iron_ore"},{"type":"match_block","block":"lapis_ore"},{"type":"match_block","block":"redstone_ore"},{"type":"match_block","block":"stone"},{"type":"match_block","block":"infested_stone"}]},{"type":"is_face_visible"}]}],"elements":[{"from":[0,0,0],"to":[16,16,16],"faces":{"up":{"texture":"#all","cullface":"up"},"down":{"texture":"#all","cullface":"down"},"north":{"texture":"#all","cullface":"north"},"south":{"texture":"#all","cullface":"south"},"east":{"texture":"#all","cullface":"east"},"west":{"texture":"#all","cullface":"west"}}}]}
+</file>
+
+<file path="assets/minecraft/models/block/overlay/tuff.json">
+{"loader":"fusion:model","type":"connecting","textures":{"all":"minecraft:block/overlay/tuff"},"connections":[{"type":"and","predicates":[{"type":"match_block","block":"tuff"},{"type":"is_face_visible"}]}],"elements":[{"from":[0,0,0],"to":[16,16,16],"faces":{"up":{"texture":"#all","cullface":"up"},"down":{"texture":"#all","cullface":"down"},"north":{"texture":"#all","cullface":"north"},"south":{"texture":"#all","cullface":"south"},"east":{"texture":"#all","cullface":"east"},"west":{"texture":"#all","cullface":"west"}}}]}
+</file>
+
+<file path="assets/minecraft/models/block/red_sandstone.json">
+{"loader":"fusion:model","type":"connecting","parent":"minecraft:block/cube_bottom_top","textures":{"bottom":"minecraft:block/red_sandstone_bottom","side":"minecraft:block/connect/red_sandstone","top":"minecraft:block/red_sandstone_top"},"connections":{"type":"or","predicates":[{"type":"match_block","block":"minecraft:red_sandstone"},{"type":"match_block","block":"minecraft:amethyst_block"},{"type":"match_block","block":"minecraft:andesite"},{"type":"match_block","block":"minecraft:bedrock"},{"type":"match_block","block":"minecraft:budding_amethyst"},{"type":"match_block","block":"minecraft:calcite"},{"type":"match_block","block":"minecraft:coal_ore"},{"type":"match_block","block":"minecraft:copper_ore"},{"type":"match_block","block":"minecraft:deepslate"},{"type":"match_block","block":"minecraft:deepslate_coal_ore"},{"type":"match_block","block":"minecraft:deepslate_copper_ore"},{"type":"match_block","block":"minecraft:deepslate_diamond_ore"},{"type":"match_block","block":"minecraft:deepslate_emerald_ore"},{"type":"match_block","block":"minecraft:deepslate_gold_ore"},{"type":"match_block","block":"minecraft:deepslate_iron_ore"},{"type":"match_block","block":"minecraft:deepslate_lapis_ore"},{"type":"match_block","block":"deepslate_redstone_ore"},{"type":"match_block","block":"minecraft:diamond_ore"},{"type":"match_block","block":"minecraft:diorite"},{"type":"match_block","block":"minecraft:emerald_ore"},{"type":"match_block","block":"minecraft:gold_ore"},{"type":"match_block","block":"minecraft:granite"},{"type":"match_block","block":"minecraft:infested_deepslate"},{"type":"match_block","block":"minecraft:infested_stone"},{"type":"match_block","block":"minecraft:iron_ore"},{"type":"match_block","block":"minecraft:lapis_ore"},{"type":"match_block","block":"minecraft:raw_copper_block"},{"type":"match_block","block":"minecraft:raw_gold_block"},{"type":"match_block","block":"minecraft:raw_iron_block"},{"type":"match_block","block":"minecraft:redstone_ore"},{"type":"match_block","block":"minecraft:stone"},{"type":"match_block","block":"minecraft:tuff"},{"type":"match_state","block":"minecraft:red_sandstone_slab","properties":{"type":"double"}},{"type":"and","predicates":[{"type":"is_direction","directions":["top_left","top","top_right"]},{"type":"or","predicates":[{"type":"match_state","block":"minecraft:red_sandstone_slab","properties":{"type":"bottom"}},{"type":"match_state","block":"minecraft:red_sandstone_stairs","properties":{"half":"bottom"}}]}]},{"type":"and","predicates":[{"type":"is_direction","directions":["bottom_left","bottom","bottom_right"]},{"type":"or","predicates":[{"type":"match_state","block":"minecraft:red_sandstone_slab","properties":{"type":"top"}},{"type":"match_state","block":"minecraft:red_sandstone_stairs","properties":{"half":"top"}}]}]}]}}
+</file>
+
+<file path="assets/minecraft/models/block/sandstone.json">
+{"loader":"fusion:model","type":"connecting","parent":"minecraft:block/cube_bottom_top","textures":{"bottom":"minecraft:block/sandstone_bottom","side":"minecraft:block/connect/sandstone","top":"minecraft:block/sandstone_top"},"connections":{"type":"or","predicates":[{"type":"match_block","block":"minecraft:sandstone"},{"type":"match_block","block":"minecraft:amethyst_block"},{"type":"match_block","block":"minecraft:andesite"},{"type":"match_block","block":"minecraft:bedrock"},{"type":"match_block","block":"minecraft:budding_amethyst"},{"type":"match_block","block":"minecraft:calcite"},{"type":"match_block","block":"minecraft:coal_ore"},{"type":"match_block","block":"minecraft:copper_ore"},{"type":"match_block","block":"minecraft:deepslate"},{"type":"match_block","block":"minecraft:deepslate_coal_ore"},{"type":"match_block","block":"minecraft:deepslate_copper_ore"},{"type":"match_block","block":"minecraft:deepslate_diamond_ore"},{"type":"match_block","block":"minecraft:deepslate_emerald_ore"},{"type":"match_block","block":"minecraft:deepslate_gold_ore"},{"type":"match_block","block":"minecraft:deepslate_iron_ore"},{"type":"match_block","block":"minecraft:deepslate_lapis_ore"},{"type":"match_block","block":"deepslate_redstone_ore"},{"type":"match_block","block":"minecraft:diamond_ore"},{"type":"match_block","block":"minecraft:diorite"},{"type":"match_block","block":"minecraft:emerald_ore"},{"type":"match_block","block":"minecraft:gold_ore"},{"type":"match_block","block":"minecraft:granite"},{"type":"match_block","block":"minecraft:infested_deepslate"},{"type":"match_block","block":"minecraft:infested_stone"},{"type":"match_block","block":"minecraft:iron_ore"},{"type":"match_block","block":"minecraft:lapis_ore"},{"type":"match_block","block":"minecraft:raw_copper_block"},{"type":"match_block","block":"minecraft:raw_gold_block"},{"type":"match_block","block":"minecraft:raw_iron_block"},{"type":"match_block","block":"minecraft:red_sandstone"},{"type":"match_block","block":"minecraft:redstone_ore"},{"type":"match_block","block":"minecraft:stone"},{"type":"match_block","block":"minecraft:tuff"},{"type":"match_state","block":"minecraft:sandstone_slab","properties":{"type":"double"}},{"type":"and","predicates":[{"type":"is_direction","directions":["top_left","top","top_right"]},{"type":"or","predicates":[{"type":"match_state","block":"minecraft:sandstone_slab","properties":{"type":"bottom"}},{"type":"match_state","block":"minecraft:sandstone_stairs","properties":{"half":"bottom"}}]}]},{"type":"and","predicates":[{"type":"is_direction","directions":["bottom_left","bottom","bottom_right"]},{"type":"or","predicates":[{"type":"match_state","block":"minecraft:sandstone_slab","properties":{"type":"top"}},{"type":"match_state","block":"minecraft:sandstone_stairs","properties":{"half":"top"}}]}]}]}}
+</file>
+
+<file path="assets/minecraft/textures/block/connect/moss_carpet.png.mcmeta">
+{"fusion":{"type":"connecting","render_type":"translucent","layout":"vertical"}}
+</file>
+
+<file path="assets/minecraft/textures/block/connect/red_sandstone.png.mcmeta">
+{"fusion":{"type":"connecting","render_type":"translucent","layout":"vertical"}}
+</file>
+
+<file path="assets/minecraft/textures/block/connect/sandstone.png.mcmeta">
+{"fusion":{"type":"connecting","render_type":"translucent","layout":"vertical"}}
+</file>
+
+<file path="assets/minecraft/textures/block/connect/snow.png.mcmeta">
+{"fusion":{"type":"connecting","render_type":"translucent","layout":"vertical"}}
+</file>
+
+<file path="assets/minecraft/textures/block/overlay/andesite.png.mcmeta">
+{"fusion":{"type":"connecting","layout":"overlay","render_type":"translucent"}}
+</file>
+
+<file path="assets/minecraft/textures/block/overlay/blue_ice.png.mcmeta">
+{"fusion":{"type":"connecting","layout":"overlay","render_type":"translucent"}}
+</file>
+
+<file path="assets/minecraft/textures/block/overlay/calcite.png.mcmeta">
+{"fusion":{"type":"connecting","layout":"overlay","render_type":"translucent"}}
+</file>
+
+<file path="assets/minecraft/textures/block/overlay/clay.png.mcmeta">
+{"fusion":{"type":"connecting","layout":"overlay","render_type":"translucent"}}
+</file>
+
+<file path="assets/minecraft/textures/block/overlay/coarse_dirt.png.mcmeta">
+{"fusion":{"type":"connecting","layout":"overlay","render_type":"translucent"}}
+</file>
+
+<file path="assets/minecraft/textures/block/overlay/deepslate_side_left.png.mcmeta">
+{"fusion":{"type":"connecting","layout":"overlay","render_type":"translucent"}}
+</file>
+
+<file path="assets/minecraft/textures/block/overlay/deepslate_side_right.png.mcmeta">
+{"fusion":{"type":"connecting","layout":"overlay","render_type":"translucent"}}
+</file>
+
+<file path="assets/minecraft/textures/block/overlay/deepslate_side_up.png.mcmeta">
+{"fusion":{"type":"connecting","layout":"overlay","render_type":"translucent"}}
+</file>
+
+<file path="assets/minecraft/textures/block/overlay/deepslate_top.png.mcmeta">
+{"fusion":{"type":"connecting","layout":"overlay","render_type":"translucent"}}
+</file>
+
+<file path="assets/minecraft/textures/block/overlay/diorite.png.mcmeta">
+{"fusion":{"type":"connecting","layout":"overlay","render_type":"translucent"}}
+</file>
+
+<file path="assets/minecraft/textures/block/overlay/dirt.png.mcmeta">
+{"fusion":{"type":"connecting","layout":"overlay","render_type":"translucent"}}
+</file>
+
+<file path="assets/minecraft/textures/block/overlay/dripstone_block.png.mcmeta">
+{"fusion":{"type":"connecting","layout":"overlay","render_type":"translucent"}}
+</file>
+
+<file path="assets/minecraft/textures/block/overlay/granite.png.mcmeta">
+{"fusion":{"type":"connecting","layout":"overlay","render_type":"translucent"}}
+</file>
+
+<file path="assets/minecraft/textures/block/overlay/grass_block_side_dirt.png.mcmeta">
+{"fusion":{"type":"connecting","layout":"overlay","render_type":"translucent"}}
+</file>
+
+<file path="assets/minecraft/textures/block/overlay/grass_block_side_tinted.png.mcmeta">
+{"fusion":{"type":"connecting","layout":"overlay","render_type":"translucent","tinting":"biome_grass"}}
+</file>
+
+<file path="assets/minecraft/textures/block/overlay/grass_block_top.png.mcmeta">
+{"fusion":{"type":"connecting","layout":"overlay","render_type":"translucent","tinting":"biome_grass"}}
+</file>
+
+<file path="assets/minecraft/textures/block/overlay/gravel.png.mcmeta">
+{"fusion":{"type":"connecting","layout":"overlay","render_type":"translucent"}}
+</file>
+
+<file path="assets/minecraft/textures/block/overlay/moss_block.png.mcmeta">
+{"fusion":{"type":"connecting","layout":"overlay","render_type":"translucent"}}
+</file>
+
+<file path="assets/minecraft/textures/block/overlay/mud.png.mcmeta">
+{"fusion":{"type":"connecting","layout":"overlay","render_type":"translucent"}}
+</file>
+
+<file path="assets/minecraft/textures/block/overlay/mycelium_side_dirt.png.mcmeta">
+{"fusion":{"type":"connecting","layout":"overlay","render_type":"translucent"}}
+</file>
+
+<file path="assets/minecraft/textures/block/overlay/mycelium_side.png.mcmeta">
+{"fusion":{"type":"connecting","layout":"overlay","render_type":"translucent"}}
+</file>
+
+<file path="assets/minecraft/textures/block/overlay/mycelium_top.png.mcmeta">
+{"fusion":{"type":"connecting","layout":"overlay","render_type":"translucent"}}
+</file>
+
+<file path="assets/minecraft/textures/block/overlay/packed_ice.png.mcmeta">
+{"fusion":{"type":"connecting","layout":"overlay","render_type":"translucent"}}
+</file>
+
+<file path="assets/minecraft/textures/block/overlay/podzol_side.png.mcmeta">
+{"fusion":{"type":"connecting","layout":"overlay","render_type":"translucent"}}
+</file>
+
+<file path="assets/minecraft/textures/block/overlay/podzol_top.png.mcmeta">
+{"fusion":{"type":"connecting","layout":"overlay","render_type":"translucent"}}
+</file>
+
+<file path="assets/minecraft/textures/block/overlay/powder_snow.png.mcmeta">
+{"fusion":{"type":"connecting","layout":"overlay","render_type":"translucent"}}
+</file>
+
+<file path="assets/minecraft/textures/block/overlay/red_sand.png.mcmeta">
+{"fusion":{"type":"connecting","layout":"overlay","render_type":"translucent"}}
+</file>
+
+<file path="assets/minecraft/textures/block/overlay/red_sandstone_top.png.mcmeta">
+{"fusion":{"type":"connecting","layout":"overlay","render_type":"translucent"}}
+</file>
+
+<file path="assets/minecraft/textures/block/overlay/red_sandstone.png.mcmeta">
+{"fusion":{"type":"connecting","layout":"overlay","render_type":"translucent"}}
+</file>
+
+<file path="assets/minecraft/textures/block/overlay/rooted_dirt.png.mcmeta">
+{"fusion":{"type":"connecting","layout":"overlay","render_type":"translucent"}}
+</file>
+
+<file path="assets/minecraft/textures/block/overlay/sand.png.mcmeta">
+{"fusion":{"type":"connecting","layout":"overlay","render_type":"translucent"}}
+</file>
+
+<file path="assets/minecraft/textures/block/overlay/sandstone_top.png.mcmeta">
+{"fusion":{"type":"connecting","layout":"overlay","render_type":"translucent"}}
+</file>
+
+<file path="assets/minecraft/textures/block/overlay/sandstone.png.mcmeta">
+{"fusion":{"type":"connecting","layout":"overlay","render_type":"translucent"}}
+</file>
+
+<file path="assets/minecraft/textures/block/overlay/snow_block.png.mcmeta">
+{"fusion":{"type":"connecting","layout":"overlay","render_type":"translucent"}}
+</file>
+
+<file path="assets/minecraft/textures/block/overlay/stone.png.mcmeta">
+{"fusion":{"type":"connecting","layout":"overlay","render_type":"translucent"}}
+</file>
+
+<file path="assets/minecraft/textures/block/overlay/tuff.png.mcmeta">
+{"fusion":{"type":"connecting","layout":"overlay","render_type":"translucent"}}
+</file>
+
+<file path="LICENSE">
+MIT License
+
+Copyright (c) 2025 Devoneox
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+</file>
+
+<file path="pack.mcmeta">
+{"pack":{"description":"§6Reworked §4[BETA] §8| §9Requires Fusion §b1.2.11+ §8| §oBy Devoneox","pack_format":42,"supported_formats":[9,42],"min_format":9,"max_format":42},"fusion":{"min_version":"1.2.11"}}
+</file>
+
+<file path="README.md">
+![Deep Origins Overlays](https://cdn.modrinth.com/data/cached_images/7003875f328d0ec6222ab39b7d9094d1cdf25b23.png)
+
+<a href="https://modrinth.com/resourcepack/deep-origins-overlays"><img src="https://cdn.modrinth.com/data/cached_images/32100924cbfb36ab8e3f042f135e1c0fa22b0793.png" alt="Download on Curseforge" width="200"></a>
+<a href="https://modrinth.com/resourcepack/deep-origins-overlays"><img src="https://cdn.modrinth.com/data/cached_images/ca55308b7083519ac359a98c3a3fc2b690d25ba9.png" alt="Download on Modrinth" width="200"></a>
+<a href="https://github.com/devoneox/deep-origins-overlays-revamped"><img src="https://cdn.modrinth.com/data/cached_images/adf17d13447fa6be09de12bc4ea5aa41148a3415.png" alt="Source code on Github" width="200"></a>
+<a href="https://discord.gg/Rma6zdg9zS"><img src="https://cdn.modrinth.com/data/cached_images/ac3af34b48e5d57a2d4a55ee544b6314df08b4a8.png" alt="Join my Discord server" width="200"></a>
+</center>
+<br>
+
+## Deep Origins Overlays | v2.0 - Beta 1.1
+- Added snow, moss carpet and pale moss carpet overhangs.
+- Removed overlays between powder snow and snow blocks because the blocks already blend seamlessly in vanilla, therefore making it unnecessary.
+- Minified .json and .mcmeta files, resulting in a 30% overall size reduction.
+- Small technical changes.
+
+# Overview
+
+**Deep Origins Overlays** adds overlays between blocks to enhance your Minecraft experience while keeping Vanilla aesthetics.
+There are **two versions of the resourcepack** :
+
+- **Deep Origins Overlays Reworked** : The newer version of Deep Origins Overlays, still in Beta.\
+📝 Supported Minecraft versions : 1.17 - 1.21.11\
+**This version requires Fusion 1.2.11 or higher to work.** Download Fusion [here](https://modrinth.com/mod/fusion-connected-textures/versions).
+
+- **Deep Origins Overlays Legacy** : The older version of Deep Origins Overlays.\
+⚠️ **This version of the pack is discontinued. We recommend you to download Deep Origins Overlays Reworked instead**.\
+📝 Supported Minecraft versions : 1.17 - 1.21.9\
+**This version requires OptiFine or Continuity to work.** Download Continuity [here](https://modrinth.com/mod/continuity/versions). 
+
+# How to install
+
+1. **Download the required mod** : [Fusion](https://modrinth.com/mod/fusion-connected-textures/versions) or Optifine / [Continuity](https://modrinth.com/mod/continuity/versions) depending on the pack version and your mod loader.
+2. **Download Deep Origins Overlays**. The download file should be a `.zip` compressed file with the following naming scheme : `Deep.origins.overlays§8_v2.0-b1_1.17-1.21.11`.
+3. **Launch Minecraft**. Go to _Options... > Resource Packs... > Open Pack Folder_
+4. A folder should open in the explorer. **Move the downloaded file to the newly opened folder**.
+5. The pack should appear in the _Available_ section. **Click on the pack's icon** to move it into the _Selected_ section. Make sure it is at the top to prevent any conflicts with other resourcepacks.
+6. **Click on _Done**. Your pack is successfully installed !
+
+# Supported features
+
+<center>
+  <table>
+    <tr>
+      <th>Build</th>
+      <th>
+        Reworked (v2)
+        [Beta]
+      </th>
+      <th>Legacy (v1)</th>
+    </tr>
+    <tr>
+      <th>Required mod</th>
+      <th>Fusion 1.2.11+</th>
+      <th>
+        OptiFine HD U H1 +<br>
+        or<br>
+        Continuity 1.0.0+
+      </th>
+    </tr>
+    <tr>
+      <th>Full block overlays</th>
+      <th>✅</th>
+      <th>✅</th>
+    </tr>
+    <tr>
+      <th>Partial block overlays</th>
+      <th>✅</th>
+      <th>❌</th>
+    </tr>
+    <tr>
+      <th>Non-solid block overlays</th>
+      <th>✅</th>
+      <th>❌</th>
+    </tr>
+    <tr>
+      <th>
+        Connected blocks <br>
+        (Sandstone)
+      </th>
+      <th>✅</th>
+      <th>❌</th>
+    </tr>
+    <tr>
+      <th>
+        Snow layers and <br>
+        moss carpet overhangs
+      </th>
+      <th>✅</th>
+      <th>
+        ✅<br>
+        <a href="https://modrinth.com/resourcepack/deep-origins-snow-moss">(Add-on)</a>
+      </th>
+    </tr>
+  </table>
+</center>
+
+# FAQ
+
+### Why reworking the entire pack ?
+I have to make new textures, switch to Fusion, fix existing bugs and add new overlay features. Making a new pack, even though it takes more time, is kind of easier to do than updating an existing one, as it consists of many different files, and I can lose myself very easily.
+
+### Will it be compatible with Fusion ?
+**Yes**, of course.
+
+### Why will the textures change ?
+**Well, there are two main reasons :**
+1. I think retexturing some of the overlays will make the pack much more consistent and faithful to the game's original textures, as some textures look a lot more simple than other ones.
+2. Most of the overlays were actually borrowed from @kiddkany 's  **Overlay's** resourcepack, and due to changes in copyright, I have to retexture them.
+
+### Is the current pack discontinued ?
+**Yes.** The old pack won't recieve any further updates and will be marked as 'Legacy'.
+
+# More by Devoneox
+<center>Click <a href="https://modrinth.com/user/Devoneox">here</a> to check my other packs !</center>
+
+<hr>
+
+**© 2026 Devoneox** | _MIT License_
+</file>
+
+</files>

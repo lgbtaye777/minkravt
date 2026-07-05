@@ -1,0 +1,50 @@
+﻿{
+    "targets":  [
+                    "minecraft:air"
+                ],
+    "particle_emitters":  [
+                              {
+                                  "particle":  "davidparticles:pollen",
+                                  "chance":  "0.00025 - RAIN*2 - (PLAYER_Y \u003c= 47)",
+                                  "x":  "0.5",
+                                  "z":  "0.5",
+                                  "y":  "0",
+                                  "biomes":  [
+                                                 "minecraft:birch_forest",
+                                                 "minecraft:sunflower_plains",
+                                                 "minecraft:flower_forest",
+                                                 "minecraft:old_growth_birch_forest",
+                                                 "minecraft:meadow",
+                                                 "minecraft:plains",
+                                                 "minecraft:forest",
+                                                 "minecraft:cherry_grove",
+                                                 "minecraft:windswept_forest",
+                                                 "dreamwoods:alpine_fields",
+                                                 "dreamwoods:autumnal_hills",
+                                                 "dreamwoods:autumnal_wood",
+                                                 "dreamwoods:blooming_grove",
+                                                 "dreamwoods:boskage",
+                                                 "dreamwoods:elder_woods",
+                                                 "dreamwoods:fall_fruitfull_grove",
+                                                 "dreamwoods:fir_forest",
+                                                 "dreamwoods:flowering_fields",
+                                                 "dreamwoods:golden_aspen_spinney",
+                                                 "dreamwoods:lush_grassland",
+                                                 "dreamwoods:lush_meadow",
+                                                 "dreamwoods:poplar_fields",
+                                                 "dreamwoods:poplar_grove",
+                                                 "dreamwoods:prairie",
+                                                 "dreamwoods:redwood_forest",
+                                                 "dreamwoods:ruby_maple_forest",
+                                                 "dreamwoods:sacred_giants_wood",
+                                                 "dreamwoods:seasonal_grove",
+                                                 "dreamwoods:spinney",
+                                                 "dreamwoods:temperate_hemlock_rainforest",
+                                                 "dreamwoods:thaumic_grove",
+                                                 "dreamwoods:weeping_grove",
+                                                 "dreamwoods:wet_larch_forest",
+                                                 "dreamwoods:wooded_slopes"
+                                             ]
+                              }
+                          ]
+}

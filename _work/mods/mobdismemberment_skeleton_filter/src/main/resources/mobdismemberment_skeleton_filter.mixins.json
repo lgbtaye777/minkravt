@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.optimizedfps.mobdismembermentfilter.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "EventHandlerClientMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

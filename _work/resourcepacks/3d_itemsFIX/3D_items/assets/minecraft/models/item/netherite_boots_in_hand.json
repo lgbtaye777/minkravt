@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/boots_in_hand",
+  "textures": {
+    "1": "minecraft:item/netherite_boots_in_hand",
+    "particle": "minecraft:item/netherite_boots"
+  }
+}

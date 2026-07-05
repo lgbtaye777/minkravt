@@ -1,0 +1,14 @@
+*/bin/*
+.metadata/
+.recommenders/*
+*.gradle*
+*/build/tmp/*
+*/build/sources/*
+*/build/*
+*/out/
+*/run/
+*/.idea/
+*/classes/
+*/*.iml
+.idea/
+FinderCompass/project/target/

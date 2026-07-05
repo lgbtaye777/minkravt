@@ -1,0 +1,12 @@
+{
+  "key.smoothcameramovement.toggle": "Schalten Sie die glatte Kamera um",
+  "message.smoothcameramovement.toggle": "Glatte Kamera",
+  "message.smoothcameramovement.enabled": "Ermöglicht",
+  "message.smoothcameramovement.disabled": "Deaktiviert",
+  "smoothcameramovement.settings.title": "Glatte Kameraeinstellungen",
+  "smoothcameramovement.settings.smoothingFactor": "Glättungsfaktor: %s",
+  "smoothcameramovement.settings.baseSensitivity": "Basisempfindlichkeit: %s",
+  "smoothcameramovement.settings.disableInThirdPerson": "Deaktivieren Sie in der dritten Person: %s",
+  "key.smoothcameramovement.settings": "Öffnen Sie die Kameraeinstellungen",
+  "key.categories.smoothcameramovement": "Glatte Kamerabewegung"
+}

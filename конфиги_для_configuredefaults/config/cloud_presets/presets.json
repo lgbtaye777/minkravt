@@ -1,0 +1,20 @@
+﻿{
+    "presets":  [
+                    {
+                        "id":  "default",
+                        "displayName":  "Default",
+                        "description":  "Hardcoded default configuration - Will NOT delete presets",
+                        "lastModified":  1782956489597,
+                        "configFile":  "default.json",
+                        "fromResourcePack":  false
+                    },
+                    {
+                        "id":  "atmospheric_veil",
+                        "displayName":  "Atmospheric Veil Duo",
+                        "description":  "Two-layer Atmospherica-friendly cloud preset with softer alpha and cohesive cloud mask support.",
+                        "lastModified":  1782961231897,
+                        "configFile":  "atmospheric_veil.json",
+                        "fromResourcePack":  false
+                    }
+                ]
+}

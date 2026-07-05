@@ -1,0 +1,108 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "architectury-plugin",
+    "module": "architectury-plugin.gradle.plugin",
+    "version": "3.5.169",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "7.6.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "files": [
+        {
+          "name": "architectury-plugin.gradle.plugin-3.5.169.jar",
+          "url": "architectury-plugin.gradle.plugin-3.5.169.jar",
+          "size": 111101,
+          "sha512": "9ec946224552ea55297c31591e081229f2bb661e96b9256d7929cd6f6b84ef224bc3e1972c0ec67d73aa1e03ff87373a734de1f7e3e79dbcf387f4fe21eba3fb",
+          "sha256": "3e1910684ab95fbc4ab0389af5b1ba02b92680695d3d4009fabb03a894b39fc1",
+          "sha1": "d7a478e3a899809cf0984c8f6d36b876e137cf7d",
+          "md5": "99700ab4bc5004301542486c669eec7c"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib-jdk8",
+          "version": {
+            "requires": "1.3.72"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-reflect",
+          "version": {
+            "requires": "1.3.72"
+          }
+        },
+        {
+          "group": "gradle.plugin.org.jetbrains.gradle.plugin.idea-ext",
+          "module": "gradle-idea-ext",
+          "version": {
+            "requires": "0.10"
+          }
+        },
+        {
+          "group": "dev.architectury",
+          "module": "architectury-transformer",
+          "version": {
+            "requires": "5.2.91"
+          }
+        },
+        {
+          "group": "dev.architectury",
+          "module": "tiny-remapper",
+          "version": {
+            "requires": "1.1.0"
+          }
+        },
+        {
+          "group": "com.google.code.gson",
+          "module": "gson",
+          "version": {
+            "requires": "2.8.5"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "architectury-plugin.gradle.plugin-3.5.169.jar",
+          "url": "architectury-plugin.gradle.plugin-3.5.169.jar",
+          "size": 111101,
+          "sha512": "9ec946224552ea55297c31591e081229f2bb661e96b9256d7929cd6f6b84ef224bc3e1972c0ec67d73aa1e03ff87373a734de1f7e3e79dbcf387f4fe21eba3fb",
+          "sha256": "3e1910684ab95fbc4ab0389af5b1ba02b92680695d3d4009fabb03a894b39fc1",
+          "sha1": "d7a478e3a899809cf0984c8f6d36b876e137cf7d",
+          "md5": "99700ab4bc5004301542486c669eec7c"
+        }
+      ]
+    }
+  ]
+}

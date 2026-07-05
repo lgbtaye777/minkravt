@@ -1,0 +1,6 @@
+{
+  "pack": {
+    "pack_format": 34,
+    "description": "Cloud Tweaks cohesive cloud mask: removes cloud islands smaller than 4 pixels."
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "key.smoothcameramovement.toggle": "Alternar cámara suave",
+  "message.smoothcameramovement.toggle": "Cámara suave",
+  "message.smoothcameramovement.enabled": "Activado",
+  "message.smoothcameramovement.disabled": "Desactivado",
+  "smoothcameramovement.settings.title": "Configuración de cámara suave",
+  "smoothcameramovement.settings.smoothingFactor": "Factor de suavizado: %s",
+  "smoothcameramovement.settings.baseSensitivity": "Sensibilidad base: %s",
+  "smoothcameramovement.settings.disableInThirdPerson": "Deshabilitar en tercera persona: %s",
+  "key.smoothcameramovement.settings": "Abra la configuración de la cámara",
+  "key.categories.smoothcameramovement": "Movimiento suave de la cámara"
+}

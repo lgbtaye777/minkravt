@@ -1,0 +1,7 @@
+{
+  "targets": [
+    "minecraft:short_grass",
+    "minecraft:tall_grass"
+  ],
+  "colormap": "snowy_vegetation:snowy_grass"
+}

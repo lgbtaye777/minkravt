@@ -1,0 +1,12 @@
+{
+  "key.smoothcameramovement.toggle": "Togol kamera lancar",
+  "message.smoothcameramovement.toggle": "Kamera lancar",
+  "message.smoothcameramovement.enabled": "Didayakan",
+  "message.smoothcameramovement.disabled": "Kurang upaya",
+  "smoothcameramovement.settings.title": "Tetapan kamera lancar",
+  "smoothcameramovement.settings.smoothingFactor": "Faktor pelicinan: %s",
+  "smoothcameramovement.settings.baseSensitivity": "Kepekaan asas: %s",
+  "smoothcameramovement.settings.disableInThirdPerson": "Lumpuhkan pada orang ketiga: %s",
+  "key.smoothcameramovement.settings": "Buka tetapan kamera",
+  "key.categories.smoothcameramovement": "Pergerakan kamera lancar"
+}

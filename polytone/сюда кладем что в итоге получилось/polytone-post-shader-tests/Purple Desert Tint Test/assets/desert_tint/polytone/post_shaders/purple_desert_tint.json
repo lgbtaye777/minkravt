@@ -1,0 +1,8 @@
+{
+  "post_chain": "desert_tint:purple_desert_tint",
+  "activation_condition": "g.dimensionType() == 'minecraft:overworld'",
+  "expression_uniforms": {
+    "TintStrength": "min(max((c.temperature() - 0.85) * 0.75, 0), 0.8) * min(max((0.75 - c.downfall()) * 2.0, 0), 1)"
+  },
+  "priority": 100.0
+}

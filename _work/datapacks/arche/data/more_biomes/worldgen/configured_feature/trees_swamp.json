@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:random_selector",
+  "config": {
+    "default": "minecraft:oak_checked",
+    "features": [
+      {
+        "chance": 0.3,
+        "feature": {
+          "feature": "minecraft:swamp_oak",
+          "placement": []
+        }
+      },
+      {
+        "chance": 0.2,
+        "feature": {
+          "feature": "more_biomes:very_fancy_oak",
+          "placement": []
+        }
+      }
+    ]
+  }
+}

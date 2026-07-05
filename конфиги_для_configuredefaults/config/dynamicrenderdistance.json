@@ -1,0 +1,13 @@
+{
+  "enabled": true,
+  "showMessages": false,
+  "showHud": false,
+  "minFps": 145,
+  "maxFps": 155,
+  "minRenderDistance": 1,
+  "maxRenderDistance": 20,
+  "decreaseStep": 1,
+  "increaseStep": 1,
+  "checkIntervalSeconds": 10.0,
+  "cooldownSeconds": 20.0
+}

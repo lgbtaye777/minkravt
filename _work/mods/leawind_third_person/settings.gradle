@@ -1,0 +1,17 @@
+pluginManagement {
+	repositories {
+		maven { url uri("${rootDir}/_local_gradle/maven") }
+		maven { url "https://maven.fabricmc.net/" }
+		maven { url "https://maven.architectury.dev/" }
+		maven { url "https://files.minecraftforge.net/maven/" }
+		gradlePluginPortal()
+	}
+}
+
+rootProject.name = mod_name
+
+def platforms = enabled_platforms.split(/\s*,\s*/) as Set
+
+include("common")
+if (platforms.contains("fabric")) include("fabric")
+if (platforms.contains("neoforge")) include("neoforge")

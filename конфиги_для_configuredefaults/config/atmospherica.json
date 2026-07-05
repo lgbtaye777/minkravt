@@ -1,0 +1,4674 @@
+{
+  "byBiome": {
+    "dreamwoods:alpine_fields": {
+      "start": 0.0,
+      "end": 600.0,
+      "density": 2.25,
+      "transitionSpeed": 1.0,
+      "color": 14477542,
+      "skyColor": 14477542,
+      "nightStart": 0.0,
+      "nightEnd": 267.9,
+      "nightDensity": 2.81,
+      "nightColor": 526344,
+      "nightSkyDarken": 1.0
+    },
+    "dreamwoods:arid_plains": {
+      "start": 0.0,
+      "end": 700.0,
+      "density": 1.95,
+      "transitionSpeed": 1.15,
+      "color": 13409647,
+      "skyColor": 13409647,
+      "nightStart": 0.0,
+      "nightEnd": 329.0,
+      "nightDensity": 2.44,
+      "nightColor": 460036,
+      "nightSkyDarken": 1.0
+    },
+    "dreamwoods:autumnal_hills": {
+      "start": 0.0,
+      "end": 280.0,
+      "density": 1.5,
+      "transitionSpeed": 0.85,
+      "color": 10518378,
+      "skyColor": 10518378,
+      "nightStart": 0.0,
+      "nightEnd": 131.6,
+      "nightDensity": 1.88,
+      "nightColor": 394244,
+      "nightSkyDarken": 1.0
+    },
+    "dreamwoods:autumnal_wood": {
+      "start": 0.0,
+      "end": 280.0,
+      "density": 1.5,
+      "transitionSpeed": 0.85,
+      "color": 10518378,
+      "skyColor": 10518378,
+      "nightStart": 0.0,
+      "nightEnd": 131.6,
+      "nightDensity": 1.88,
+      "nightColor": 394244,
+      "nightSkyDarken": 1.0
+    },
+    "dreamwoods:azure_cove": {
+      "start": 0.0,
+      "end": 650.0,
+      "density": 1.3,
+      "transitionSpeed": 1.0,
+      "color": 7710608,
+      "skyColor": 7710608,
+      "nightStart": 0.0,
+      "nightEnd": 305.5,
+      "nightDensity": 1.62,
+      "nightColor": 263685,
+      "nightSkyDarken": 1.0
+    },
+    "dreamwoods:bayou": {
+      "start": 0.0,
+      "end": 160.0,
+      "density": 1.75,
+      "transitionSpeed": 0.7,
+      "color": 7761762,
+      "skyColor": 7761762,
+      "nightStart": 0.0,
+      "nightEnd": 75.2,
+      "nightDensity": 2.19,
+      "nightColor": 263171,
+      "nightSkyDarken": 1.0
+    },
+    "dreamwoods:blooming_grove": {
+      "start": 0.0,
+      "end": 300.0,
+      "density": 1.35,
+      "transitionSpeed": 0.95,
+      "color": 12164863,
+      "skyColor": 12164863,
+      "nightStart": 0.0,
+      "nightEnd": 141.0,
+      "nightDensity": 1.69,
+      "nightColor": 394761,
+      "nightSkyDarken": 1.0
+    },
+    "dreamwoods:boskage": {
+      "start": 0.0,
+      "end": 260.0,
+      "density": 1.55,
+      "transitionSpeed": 0.85,
+      "color": 8833451,
+      "skyColor": 8833451,
+      "nightStart": 0.0,
+      "nightEnd": 122.2,
+      "nightDensity": 1.94,
+      "nightColor": 329478,
+      "nightSkyDarken": 1.0
+    },
+    "dreamwoods:calcite_plateau": {
+      "start": 0.0,
+      "end": 700.0,
+      "density": 1.55,
+      "transitionSpeed": 1.25,
+      "color": 1603327,
+      "skyColor": 1603327,
+      "nightStart": 0.0,
+      "nightEnd": 329.0,
+      "nightDensity": 1.94,
+      "nightColor": 66569,
+      "nightSkyDarken": 1.0
+    },
+    "dreamwoods:elder_woods": {
+      "start": 0.0,
+      "end": 190.0,
+      "density": 1.7,
+      "transitionSpeed": 0.75,
+      "color": 7627870,
+      "skyColor": 7627870,
+      "nightStart": 0.0,
+      "nightEnd": 89.3,
+      "nightDensity": 2.12,
+      "nightColor": 263171,
+      "nightSkyDarken": 1.0
+    },
+    "dreamwoods:fall_fruitfull_grove": {
+      "start": 0.0,
+      "end": 280.0,
+      "density": 1.5,
+      "transitionSpeed": 0.85,
+      "color": 10518378,
+      "skyColor": 10518378,
+      "nightStart": 0.0,
+      "nightEnd": 131.6,
+      "nightDensity": 1.88,
+      "nightColor": 394244,
+      "nightSkyDarken": 1.0
+    },
+    "dreamwoods:fall_snowy_grove": {
+      "start": 0.0,
+      "end": 320.0,
+      "density": 2.05,
+      "transitionSpeed": 0.8,
+      "color": 14477542,
+      "skyColor": 14477542,
+      "nightStart": 0.0,
+      "nightEnd": 150.4,
+      "nightDensity": 2.56,
+      "nightColor": 526344,
+      "nightSkyDarken": 1.0
+    },
+    "dreamwoods:fir_forest": {
+      "start": 0.0,
+      "end": 300.0,
+      "density": 1.45,
+      "transitionSpeed": 0.85,
+      "color": 8363693,
+      "skyColor": 8363693,
+      "nightStart": 0.0,
+      "nightEnd": 141.0,
+      "nightDensity": 1.81,
+      "nightColor": 263686,
+      "nightSkyDarken": 1.0
+    },
+    "dreamwoods:flooded_rainforest": {
+      "start": 0.0,
+      "end": 170.0,
+      "density": 1.75,
+      "transitionSpeed": 0.7,
+      "color": 12040310,
+      "skyColor": 12040310,
+      "nightStart": 0.0,
+      "nightEnd": 79.9,
+      "nightDensity": 2.19,
+      "nightColor": 394756,
+      "nightSkyDarken": 1.0
+    },
+    "dreamwoods:flowering_fields": {
+      "start": 0.0,
+      "end": 680.0,
+      "density": 1.65,
+      "transitionSpeed": 0.95,
+      "color": 12164863,
+      "skyColor": 12164863,
+      "nightStart": 0.0,
+      "nightEnd": 319.6,
+      "nightDensity": 2.06,
+      "nightColor": 394761,
+      "nightSkyDarken": 1.0
+    },
+    "dreamwoods:frozen_shore": {
+      "start": 0.0,
+      "end": 590.0,
+      "density": 1.75,
+      "transitionSpeed": 1.0,
+      "color": 14477542,
+      "skyColor": 14477542,
+      "nightStart": 0.0,
+      "nightEnd": 277.3,
+      "nightDensity": 2.19,
+      "nightColor": 526344,
+      "nightSkyDarken": 1.0
+    },
+    "dreamwoods:golden_aspen_spinney": {
+      "start": 0.0,
+      "end": 280.0,
+      "density": 1.5,
+      "transitionSpeed": 0.85,
+      "color": 10518378,
+      "skyColor": 10518378,
+      "nightStart": 0.0,
+      "nightEnd": 131.6,
+      "nightDensity": 1.88,
+      "nightColor": 394244,
+      "nightSkyDarken": 1.0
+    },
+    "dreamwoods:grassy_badlands": {
+      "start": 0.0,
+      "end": 700.0,
+      "density": 1.9,
+      "transitionSpeed": 1.15,
+      "color": 12684654,
+      "skyColor": 12684654,
+      "nightStart": 0.0,
+      "nightEnd": 329.0,
+      "nightDensity": 2.38,
+      "nightColor": 460036,
+      "nightSkyDarken": 1.0
+    },
+    "dreamwoods:grassy_shore": {
+      "start": 0.0,
+      "end": 650.0,
+      "density": 1.3,
+      "transitionSpeed": 1.0,
+      "color": 7710608,
+      "skyColor": 7710608,
+      "nightStart": 0.0,
+      "nightEnd": 305.5,
+      "nightDensity": 1.62,
+      "nightColor": 263685,
+      "nightSkyDarken": 1.0
+    },
+    "dreamwoods:gravel_beach": {
+      "start": 0.0,
+      "end": 650.0,
+      "density": 1.3,
+      "transitionSpeed": 1.0,
+      "color": 7710608,
+      "skyColor": 7710608,
+      "nightStart": 0.0,
+      "nightEnd": 305.5,
+      "nightDensity": 1.62,
+      "nightColor": 263685,
+      "nightSkyDarken": 1.0
+    },
+    "dreamwoods:grim_woods": {
+      "start": 0.0,
+      "end": 155.0,
+      "density": 2.2,
+      "transitionSpeed": 0.7,
+      "color": 5461855,
+      "skyColor": 5461855,
+      "nightStart": 0.0,
+      "nightEnd": 111.6,
+      "nightDensity": 2.46,
+      "nightColor": 593692,
+      "nightSkyDarken": 1.0
+    },
+    "dreamwoods:highlands": {
+      "start": 0.0,
+      "end": 680.0,
+      "density": 1.65,
+      "transitionSpeed": 1.25,
+      "color": 13232383,
+      "skyColor": 13232383,
+      "nightStart": 0.0,
+      "nightEnd": 319.6,
+      "nightDensity": 2.06,
+      "nightColor": 460809,
+      "nightSkyDarken": 1.0
+    },
+    "dreamwoods:ice_abyss": {
+      "start": 0.0,
+      "end": 105.0,
+      "density": 1.85,
+      "transitionSpeed": 0.8,
+      "color": 14477542,
+      "skyColor": 14477542,
+      "nightStart": 0.0,
+      "nightEnd": 94.5,
+      "nightDensity": 2.04,
+      "nightColor": 1184530,
+      "nightSkyDarken": 1.0
+    },
+    "dreamwoods:ice_grove": {
+      "start": 0.0,
+      "end": 320.0,
+      "density": 2.05,
+      "transitionSpeed": 0.8,
+      "color": 14477542,
+      "skyColor": 14477542,
+      "nightStart": 0.0,
+      "nightEnd": 150.4,
+      "nightDensity": 2.56,
+      "nightColor": 526344,
+      "nightSkyDarken": 1.0
+    },
+    "dreamwoods:jungle_bushland": {
+      "start": 0.0,
+      "end": 615.52,
+      "density": 1.55,
+      "transitionSpeed": 0.75,
+      "color": 12040310,
+      "skyColor": 12040310,
+      "nightStart": 0.0,
+      "nightEnd": 112.8,
+      "nightDensity": 1.94,
+      "nightColor": 394756,
+      "nightSkyDarken": 1.0
+    },
+    "dreamwoods:jungle_shore": {
+      "start": 0.0,
+      "end": 240.0,
+      "density": 1.55,
+      "transitionSpeed": 1.0,
+      "color": 12040310,
+      "skyColor": 12040310,
+      "nightStart": 0.0,
+      "nightEnd": 112.8,
+      "nightDensity": 1.94,
+      "nightColor": 394756,
+      "nightSkyDarken": 1.0
+    },
+    "dreamwoods:lush_grassland": {
+      "start": 0.0,
+      "end": 450.0,
+      "density": 1.65,
+      "transitionSpeed": 1.0,
+      "color": 7710608,
+      "skyColor": 7710608,
+      "nightStart": 0.0,
+      "nightEnd": 89.3,
+      "nightDensity": 2.06,
+      "nightColor": 263685,
+      "nightSkyDarken": 1.0
+    },
+    "dreamwoods:lush_meadow": {
+      "start": 0.0,
+      "end": 700.0,
+      "density": 1.65,
+      "transitionSpeed": 1.0,
+      "color": 7710608,
+      "skyColor": 7710608,
+      "nightStart": 0.0,
+      "nightEnd": 89.3,
+      "nightDensity": 2.06,
+      "nightColor": 263685,
+      "nightSkyDarken": 1.0
+    },
+    "dreamwoods:moor": {
+      "start": 0.0,
+      "end": 700.0,
+      "density": 1.7,
+      "transitionSpeed": 0.7,
+      "color": 1603327,
+      "skyColor": 1603327,
+      "nightStart": 0.0,
+      "nightEnd": 329.0,
+      "nightDensity": 2.12,
+      "nightColor": 66569,
+      "nightSkyDarken": 1.0
+    },
+    "dreamwoods:morass": {
+      "start": 0.0,
+      "end": 160.0,
+      "density": 1.75,
+      "transitionSpeed": 0.7,
+      "color": 7761762,
+      "skyColor": 7761762,
+      "nightStart": 0.0,
+      "nightEnd": 75.2,
+      "nightDensity": 2.19,
+      "nightColor": 263171,
+      "nightSkyDarken": 1.0
+    },
+    "dreamwoods:northern_swamp": {
+      "start": 0.0,
+      "end": 160.0,
+      "density": 1.75,
+      "transitionSpeed": 0.7,
+      "color": 7761762,
+      "skyColor": 7761762,
+      "nightStart": 0.0,
+      "nightEnd": 75.2,
+      "nightDensity": 2.19,
+      "nightColor": 263171,
+      "nightSkyDarken": 1.0
+    },
+    "dreamwoods:old_growth_swampland": {
+      "start": 0.0,
+      "end": 160.0,
+      "density": 1.75,
+      "transitionSpeed": 0.7,
+      "color": 7761762,
+      "skyColor": 7761762,
+      "nightStart": 0.0,
+      "nightEnd": 75.2,
+      "nightDensity": 2.19,
+      "nightColor": 263171,
+      "nightSkyDarken": 1.0
+    },
+    "dreamwoods:poplar_fields": {
+      "start": 0.0,
+      "end": 700.0,
+      "density": 1.6,
+      "transitionSpeed": 0.95,
+      "color": 1603327,
+      "skyColor": 1603327,
+      "nightStart": 0.0,
+      "nightEnd": 329.0,
+      "nightDensity": 2.0,
+      "nightColor": 66569,
+      "nightSkyDarken": 1.0
+    },
+    "dreamwoods:poplar_grove": {
+      "start": 0.0,
+      "end": 260.0,
+      "density": 1.55,
+      "transitionSpeed": 0.85,
+      "color": 8833451,
+      "skyColor": 8833451,
+      "nightStart": 0.0,
+      "nightEnd": 122.2,
+      "nightDensity": 1.94,
+      "nightColor": 329478,
+      "nightSkyDarken": 1.0
+    },
+    "dreamwoods:poplar_slopes": {
+      "start": 0.0,
+      "end": 650.0,
+      "density": 1.5,
+      "transitionSpeed": 1.25,
+      "color": 13232383,
+      "skyColor": 13232383,
+      "nightStart": 0.0,
+      "nightEnd": 305.5,
+      "nightDensity": 1.88,
+      "nightColor": 460809,
+      "nightSkyDarken": 1.0
+    },
+    "dreamwoods:prairie": {
+      "start": 0.0,
+      "end": 700.0,
+      "density": 1.6,
+      "transitionSpeed": 1.0,
+      "color": 1603327,
+      "skyColor": 1603327,
+      "nightStart": 0.0,
+      "nightEnd": 329.0,
+      "nightDensity": 2.0,
+      "nightColor": 66569,
+      "nightSkyDarken": 1.0
+    },
+    "dreamwoods:redwood_forest": {
+      "start": 0.0,
+      "end": 220.0,
+      "density": 1.6,
+      "transitionSpeed": 0.85,
+      "color": 8363693,
+      "skyColor": 8363693,
+      "nightStart": 0.0,
+      "nightEnd": 103.4,
+      "nightDensity": 2.0,
+      "nightColor": 263686,
+      "nightSkyDarken": 1.0
+    },
+    "dreamwoods:roofed_tropical_forest": {
+      "start": 0.0,
+      "end": 170.0,
+      "density": 1.75,
+      "transitionSpeed": 0.7,
+      "color": 12040310,
+      "skyColor": 12040310,
+      "nightStart": 0.0,
+      "nightEnd": 79.9,
+      "nightDensity": 2.19,
+      "nightColor": 394756,
+      "nightSkyDarken": 1.0
+    },
+    "dreamwoods:ruby_maple_forest": {
+      "start": 0.0,
+      "end": 280.0,
+      "density": 1.5,
+      "transitionSpeed": 0.85,
+      "color": 10518378,
+      "skyColor": 10518378,
+      "nightStart": 0.0,
+      "nightEnd": 131.6,
+      "nightDensity": 1.88,
+      "nightColor": 394244,
+      "nightSkyDarken": 1.0
+    },
+    "dreamwoods:sacred_giants_wood": {
+      "start": 0.0,
+      "end": 180.0,
+      "density": 1.65,
+      "transitionSpeed": 0.75,
+      "color": 12040310,
+      "skyColor": 12040310,
+      "nightStart": 0.0,
+      "nightEnd": 84.6,
+      "nightDensity": 2.06,
+      "nightColor": 394756,
+      "nightSkyDarken": 1.0
+    },
+    "dreamwoods:savanna_grove": {
+      "start": 0.0,
+      "end": 700.0,
+      "density": 1.7,
+      "transitionSpeed": 1.15,
+      "color": 12626576,
+      "skyColor": 12626576,
+      "nightStart": 0.0,
+      "nightEnd": 329.0,
+      "nightDensity": 2.12,
+      "nightColor": 460293,
+      "nightSkyDarken": 1.0
+    },
+    "dreamwoods:seasonal_grove": {
+      "start": 0.0,
+      "end": 260.0,
+      "density": 1.55,
+      "transitionSpeed": 0.85,
+      "color": 8833451,
+      "skyColor": 8833451,
+      "nightStart": 0.0,
+      "nightEnd": 122.2,
+      "nightDensity": 1.94,
+      "nightColor": 329478,
+      "nightSkyDarken": 1.0
+    },
+    "dreamwoods:seasonal_taiga": {
+      "start": 0.0,
+      "end": 300.0,
+      "density": 1.45,
+      "transitionSpeed": 0.85,
+      "color": 8363693,
+      "skyColor": 8363693,
+      "nightStart": 0.0,
+      "nightEnd": 141.0,
+      "nightDensity": 1.81,
+      "nightColor": 263686,
+      "nightSkyDarken": 1.0
+    },
+    "dreamwoods:snowy_forest": {
+      "start": 0.0,
+      "end": 320.0,
+      "density": 2.05,
+      "transitionSpeed": 0.85,
+      "color": 14477542,
+      "skyColor": 14477542,
+      "nightStart": 0.0,
+      "nightEnd": 150.4,
+      "nightDensity": 2.56,
+      "nightColor": 526344,
+      "nightSkyDarken": 1.0
+    },
+    "dreamwoods:snowy_pinelands": {
+      "start": 0.0,
+      "end": 320.0,
+      "density": 2.05,
+      "transitionSpeed": 0.85,
+      "color": 14477542,
+      "skyColor": 14477542,
+      "nightStart": 0.0,
+      "nightEnd": 150.4,
+      "nightDensity": 2.56,
+      "nightColor": 526344,
+      "nightSkyDarken": 1.0
+    },
+    "dreamwoods:spinney": {
+      "start": 0.0,
+      "end": 260.0,
+      "density": 1.55,
+      "transitionSpeed": 0.85,
+      "color": 8833451,
+      "skyColor": 8833451,
+      "nightStart": 0.0,
+      "nightEnd": 122.2,
+      "nightDensity": 1.94,
+      "nightColor": 329478,
+      "nightSkyDarken": 1.0
+    },
+    "dreamwoods:spruce_lowlands": {
+      "start": 0.0,
+      "end": 700.0,
+      "density": 1.7,
+      "transitionSpeed": 0.85,
+      "color": 1603327,
+      "skyColor": 1603327,
+      "nightStart": 0.0,
+      "nightEnd": 329.0,
+      "nightDensity": 2.12,
+      "nightColor": 66569,
+      "nightSkyDarken": 1.0
+    },
+    "dreamwoods:spruce_slopes": {
+      "start": 0.0,
+      "end": 300.0,
+      "density": 1.45,
+      "transitionSpeed": 1.25,
+      "color": 8363693,
+      "skyColor": 8363693,
+      "nightStart": 0.0,
+      "nightEnd": 141.0,
+      "nightDensity": 1.81,
+      "nightColor": 263686,
+      "nightSkyDarken": 1.0
+    },
+    "dreamwoods:taiga_shield": {
+      "start": 0.0,
+      "end": 300.0,
+      "density": 1.45,
+      "transitionSpeed": 0.85,
+      "color": 8363693,
+      "skyColor": 8363693,
+      "nightStart": 0.0,
+      "nightEnd": 141.0,
+      "nightDensity": 1.81,
+      "nightColor": 263686,
+      "nightSkyDarken": 1.0
+    },
+    "dreamwoods:temperate_hemlock_rainforest": {
+      "start": 0.0,
+      "end": 170.0,
+      "density": 1.75,
+      "transitionSpeed": 0.7,
+      "color": 12040310,
+      "skyColor": 12040310,
+      "nightStart": 0.0,
+      "nightEnd": 79.9,
+      "nightDensity": 2.19,
+      "nightColor": 394756,
+      "nightSkyDarken": 1.0
+    },
+    "dreamwoods:thaumic_grove": {
+      "start": 0.0,
+      "end": 180.0,
+      "density": 1.65,
+      "transitionSpeed": 0.65,
+      "color": 12040310,
+      "skyColor": 12040310,
+      "nightStart": 0.0,
+      "nightEnd": 84.6,
+      "nightDensity": 2.06,
+      "nightColor": 394756,
+      "nightSkyDarken": 1.0
+    },
+    "dreamwoods:thermal_springs": {
+      "start": 0.0,
+      "end": 190.0,
+      "density": 1.65,
+      "transitionSpeed": 0.75,
+      "color": 7710608,
+      "skyColor": 7710608,
+      "nightStart": 0.0,
+      "nightEnd": 89.3,
+      "nightDensity": 2.06,
+      "nightColor": 263685,
+      "nightSkyDarken": 1.0
+    },
+    "dreamwoods:tropical_river": {
+      "start": 0.0,
+      "end": 490.81,
+      "density": 1.65,
+      "transitionSpeed": 1.0,
+      "color": 12040310,
+      "skyColor": 12040310,
+      "nightStart": 0.0,
+      "nightEnd": 84.6,
+      "nightDensity": 2.06,
+      "nightColor": 394756,
+      "nightSkyDarken": 1.0
+    },
+    "dreamwoods:tundra": {
+      "start": 0.0,
+      "end": 570.0,
+      "density": 2.25,
+      "transitionSpeed": 1.1,
+      "color": 14477542,
+      "skyColor": 14477542,
+      "nightStart": 0.0,
+      "nightEnd": 267.9,
+      "nightDensity": 2.81,
+      "nightColor": 526344,
+      "nightSkyDarken": 1.0
+    },
+    "dreamwoods:twilight_wetlands": {
+      "start": 0.0,
+      "end": 160.0,
+      "density": 2.3,
+      "transitionSpeed": 0.65,
+      "color": 8023166,
+      "skyColor": 8023928,
+      "nightStart": 0.0,
+      "nightEnd": 75.2,
+      "nightDensity": 2.19,
+      "nightColor": 263171,
+      "nightSkyDarken": 1.0
+    },
+    "dreamwoods:volcano_fields": {
+      "start": 0.0,
+      "end": 700.0,
+      "density": 2.1,
+      "transitionSpeed": 0.9,
+      "color": 13409647,
+      "skyColor": 13409647,
+      "nightStart": 0.0,
+      "nightEnd": 329.0,
+      "nightDensity": 2.62,
+      "nightColor": 460036,
+      "nightSkyDarken": 1.0
+    },
+    "dreamwoods:volcano_slopes": {
+      "start": 0.0,
+      "end": 700.0,
+      "density": 2.1,
+      "transitionSpeed": 0.9,
+      "color": 13409647,
+      "skyColor": 13409647,
+      "nightStart": 0.0,
+      "nightEnd": 329.0,
+      "nightDensity": 2.62,
+      "nightColor": 460036,
+      "nightSkyDarken": 1.0
+    },
+    "dreamwoods:weeping_grove": {
+      "start": 0.0,
+      "end": 180.0,
+      "density": 1.65,
+      "transitionSpeed": 0.85,
+      "color": 12040310,
+      "skyColor": 12040310,
+      "nightStart": 0.0,
+      "nightEnd": 84.6,
+      "nightDensity": 2.06,
+      "nightColor": 394756,
+      "nightSkyDarken": 1.0
+    },
+    "dreamwoods:wet_larch_forest": {
+      "start": 0.0,
+      "end": 180.0,
+      "density": 1.65,
+      "transitionSpeed": 0.85,
+      "color": 12040310,
+      "skyColor": 12040310,
+      "nightStart": 0.0,
+      "nightEnd": 84.6,
+      "nightDensity": 2.06,
+      "nightColor": 394756,
+      "nightSkyDarken": 1.0
+    },
+    "dreamwoods:white_shore": {
+      "start": 0.0,
+      "end": 650.0,
+      "density": 1.3,
+      "transitionSpeed": 1.0,
+      "color": 7710608,
+      "skyColor": 7710608,
+      "nightStart": 0.0,
+      "nightEnd": 305.5,
+      "nightDensity": 1.62,
+      "nightColor": 263685,
+      "nightSkyDarken": 1.0
+    },
+    "dreamwoods:wooded_slopes": {
+      "start": 0.0,
+      "end": 260.0,
+      "density": 1.55,
+      "transitionSpeed": 1.25,
+      "color": 8833451,
+      "skyColor": 8833451,
+      "nightStart": 0.0,
+      "nightEnd": 122.2,
+      "nightDensity": 1.94,
+      "nightColor": 329478,
+      "nightSkyDarken": 1.0
+    },
+    "gardens_of_the_dead:soulblight_forest": {
+      "start": 0.0,
+      "end": 340.0,
+      "density": 1.6,
+      "transitionSpeed": 0.7,
+      "color": 5798019,
+      "skyColor": 5798019,
+      "nightStart": 0.0,
+      "nightEnd": 238.0,
+      "nightDensity": 1.84,
+      "nightColor": 1054232,
+      "nightSkyDarken": 1.0
+    },
+    "gardens_of_the_dead:whistling_woods": {
+      "start": 0.0,
+      "end": 340.0,
+      "density": 1.6,
+      "transitionSpeed": 0.7,
+      "color": 5798019,
+      "skyColor": 5798019,
+      "nightStart": 0.0,
+      "nightEnd": 238.0,
+      "nightDensity": 1.84,
+      "nightColor": 1054232,
+      "nightSkyDarken": 1.0
+    },
+    "incendium:ash_barrens": {
+      "start": 0.0,
+      "end": 360.0,
+      "density": 1.7,
+      "transitionSpeed": 0.95,
+      "color": 7434609,
+      "skyColor": 7434609,
+      "nightStart": 0.0,
+      "nightEnd": 252.0,
+      "nightDensity": 1.95,
+      "nightColor": 1315860,
+      "nightSkyDarken": 1.0
+    },
+    "incendium:infernal_dunes": {
+      "start": 0.0,
+      "end": 620.0,
+      "density": 1.95,
+      "transitionSpeed": 1.15,
+      "color": 13409647,
+      "skyColor": 13409647,
+      "nightStart": 0.0,
+      "nightEnd": 291.4,
+      "nightDensity": 2.44,
+      "nightColor": 460036,
+      "nightSkyDarken": 1.0
+    },
+    "incendium:inverted_forest": {
+      "start": 0.0,
+      "end": 390.0,
+      "density": 1.45,
+      "transitionSpeed": 0.75,
+      "color": 9611668,
+      "skyColor": 9611668,
+      "nightStart": 0.0,
+      "nightEnd": 273.0,
+      "nightDensity": 1.67,
+      "nightColor": 1711643,
+      "nightSkyDarken": 1.0
+    },
+    "incendium:quartz_flats": {
+      "start": 0.0,
+      "end": 520.0,
+      "density": 1.2,
+      "transitionSpeed": 1.0,
+      "color": 14474438,
+      "skyColor": 14474438,
+      "nightStart": 0.0,
+      "nightEnd": 364.0,
+      "nightDensity": 1.38,
+      "nightColor": 2631716,
+      "nightSkyDarken": 1.0
+    },
+    "incendium:toxic_heap": {
+      "start": 0.0,
+      "end": 320.0,
+      "density": 1.9,
+      "transitionSpeed": 0.7,
+      "color": 9611668,
+      "skyColor": 9611668,
+      "nightStart": 0.0,
+      "nightEnd": 224.0,
+      "nightDensity": 2.18,
+      "nightColor": 1711643,
+      "nightSkyDarken": 1.0
+    },
+    "incendium:volcanic_deltas": {
+      "start": 0.0,
+      "end": 320.0,
+      "density": 1.55,
+      "transitionSpeed": 0.9,
+      "color": 5723999,
+      "skyColor": 5723999,
+      "nightStart": 0.0,
+      "nightEnd": 224.0,
+      "nightDensity": 1.78,
+      "nightColor": 1052689,
+      "nightSkyDarken": 1.0
+    },
+    "incendium:weeping_valley": {
+      "start": 0.0,
+      "end": 380.0,
+      "density": 1.55,
+      "transitionSpeed": 0.75,
+      "color": 10645355,
+      "skyColor": 10645355,
+      "nightStart": 0.0,
+      "nightEnd": 266.0,
+      "nightDensity": 1.78,
+      "nightColor": 1905683,
+      "nightSkyDarken": 1.0
+    },
+    "incendium:withered_forest": {
+      "start": 0.0,
+      "end": 360.0,
+      "density": 1.7,
+      "transitionSpeed": 0.7,
+      "color": 7434609,
+      "skyColor": 7434609,
+      "nightStart": 0.0,
+      "nightEnd": 252.0,
+      "nightDensity": 1.95,
+      "nightColor": 1315860,
+      "nightSkyDarken": 1.0
+    },
+    "minecraft:badlands": {
+      "start": 0.0,
+      "end": 700.0,
+      "density": 1.9,
+      "transitionSpeed": 1.15,
+      "color": 12684654,
+      "skyColor": 12684654,
+      "nightStart": 0.0,
+      "nightEnd": 329.0,
+      "nightDensity": 2.38,
+      "nightColor": 460036,
+      "nightSkyDarken": 1.0
+    },
+    "minecraft:bamboo_jungle": {
+      "start": 0.0,
+      "end": 180.0,
+      "density": 1.65,
+      "transitionSpeed": 0.75,
+      "color": 12040310,
+      "skyColor": 12040310,
+      "nightStart": 0.0,
+      "nightEnd": 84.6,
+      "nightDensity": 2.06,
+      "nightColor": 394756,
+      "nightSkyDarken": 1.0
+    },
+    "minecraft:basalt_deltas": {
+      "start": 0.0,
+      "end": 320.0,
+      "density": 1.55,
+      "transitionSpeed": 0.95,
+      "color": 5723999,
+      "skyColor": 5723999,
+      "nightStart": 0.0,
+      "nightEnd": 224.0,
+      "nightDensity": 1.78,
+      "nightColor": 1052689,
+      "nightSkyDarken": 1.0
+    },
+    "minecraft:beach": {
+      "start": 0.0,
+      "end": 650.0,
+      "density": 1.3,
+      "transitionSpeed": 1.0,
+      "color": 7710608,
+      "skyColor": 6857608,
+      "nightStart": 0.0,
+      "nightEnd": 305.5,
+      "nightDensity": 1.62,
+      "nightColor": 263685,
+      "nightSkyDarken": 1.0
+    },
+    "minecraft:birch_forest": {
+      "start": 0.0,
+      "end": 260.0,
+      "density": 1.55,
+      "transitionSpeed": 0.9,
+      "color": 8833451,
+      "skyColor": 8833451,
+      "nightStart": 0.0,
+      "nightEnd": 122.2,
+      "nightDensity": 1.94,
+      "nightColor": 329478,
+      "nightSkyDarken": 1.0
+    },
+    "minecraft:cherry_grove": {
+      "start": 0.0,
+      "end": 330.0,
+      "density": 1.25,
+      "transitionSpeed": 0.85,
+      "color": 16628731,
+      "skyColor": 16697343,
+      "nightStart": 0.0,
+      "nightEnd": 155.1,
+      "nightDensity": 1.56,
+      "nightColor": 394761,
+      "nightSkyDarken": 1.0
+    },
+    "minecraft:cold_ocean": {
+      "start": 0.0,
+      "end": 590.0,
+      "density": 1.6,
+      "transitionSpeed": 1.1,
+      "color": 14477542,
+      "skyColor": 14477542,
+      "nightStart": 0.0,
+      "nightEnd": 277.3,
+      "nightDensity": 2.0,
+      "nightColor": 526344,
+      "nightSkyDarken": 1.0
+    },
+    "minecraft:crimson_forest": {
+      "start": 0.0,
+      "end": 380.0,
+      "density": 1.55,
+      "transitionSpeed": 0.75,
+      "color": 10645355,
+      "skyColor": 10645355,
+      "nightStart": 0.0,
+      "nightEnd": 266.0,
+      "nightDensity": 1.78,
+      "nightColor": 1905683,
+      "nightSkyDarken": 1.0
+    },
+    "minecraft:dark_forest": {
+      "start": 0.0,
+      "end": 140.0,
+      "density": 1.7,
+      "transitionSpeed": 0.75,
+      "color": 7627870,
+      "skyColor": 7627870,
+      "nightStart": 0.0,
+      "nightEnd": 89.3,
+      "nightDensity": 2.12,
+      "nightColor": 263171,
+      "nightSkyDarken": 1.0
+    },
+    "minecraft:deep_cold_ocean": {
+      "start": 0.0,
+      "end": 590.0,
+      "density": 1.6,
+      "transitionSpeed": 1.05,
+      "color": 14477542,
+      "skyColor": 14477542,
+      "nightStart": 0.0,
+      "nightEnd": 277.3,
+      "nightDensity": 2.0,
+      "nightColor": 526344,
+      "nightSkyDarken": 1.0
+    },
+    "minecraft:deep_dark": {
+      "start": 0.0,
+      "end": 42.0,
+      "density": 1.45,
+      "transitionSpeed": 0.65,
+      "color": 1066069,
+      "skyColor": 1066069,
+      "nightStart": 0.0,
+      "nightEnd": 33.6,
+      "nightDensity": 1.67,
+      "nightColor": 593692,
+      "nightSkyDarken": 1.0
+    },
+    "minecraft:deep_frozen_ocean": {
+      "start": 0.0,
+      "end": 590.0,
+      "density": 1.75,
+      "transitionSpeed": 1.05,
+      "color": 14477542,
+      "skyColor": 14477542,
+      "nightStart": 0.0,
+      "nightEnd": 277.3,
+      "nightDensity": 2.19,
+      "nightColor": 526344,
+      "nightSkyDarken": 1.0
+    },
+    "minecraft:deep_lukewarm_ocean": {
+      "start": 0.0,
+      "end": 680.0,
+      "density": 1.25,
+      "transitionSpeed": 1.05,
+      "color": 6206120,
+      "skyColor": 6206120,
+      "nightStart": 0.0,
+      "nightEnd": 319.6,
+      "nightDensity": 1.56,
+      "nightColor": 198150,
+      "nightSkyDarken": 1.0
+    },
+    "minecraft:deep_ocean": {
+      "start": 0.0,
+      "end": 650.0,
+      "density": 1.3,
+      "transitionSpeed": 1.05,
+      "color": 7710608,
+      "skyColor": 7710608,
+      "nightStart": 0.0,
+      "nightEnd": 305.5,
+      "nightDensity": 1.62,
+      "nightColor": 263685,
+      "nightSkyDarken": 1.0
+    },
+    "minecraft:desert": {
+      "start": 0.0,
+      "end": 700.0,
+      "density": 1.95,
+      "transitionSpeed": 1.15,
+      "color": 14266746,
+      "skyColor": 14266735,
+      "nightStart": 0.0,
+      "nightEnd": 329.0,
+      "nightDensity": 2.44,
+      "nightColor": 460036,
+      "nightSkyDarken": 1.0
+    },
+    "minecraft:dripstone_caves": {
+      "start": 0.0,
+      "end": 125.0,
+      "density": 1.35,
+      "transitionSpeed": 0.75,
+      "color": 10131605,
+      "skyColor": 10131605,
+      "nightStart": 0.0,
+      "nightEnd": 112.5,
+      "nightDensity": 1.49,
+      "nightColor": 789516,
+      "nightSkyDarken": 1.0
+    },
+    "minecraft:end_barrens": {
+      "start": 0.0,
+      "end": 520.0,
+      "density": 1.25,
+      "transitionSpeed": 0.85,
+      "color": 6183014,
+      "skyColor": 6183014,
+      "nightStart": 0.0,
+      "nightEnd": 374.4,
+      "nightDensity": 1.44,
+      "nightColor": 1118226,
+      "nightSkyDarken": 1.0
+    },
+    "minecraft:end_highlands": {
+      "start": 0.0,
+      "end": 700.0,
+      "density": 1.05,
+      "transitionSpeed": 1.1,
+      "color": 8284045,
+      "skyColor": 8284045,
+      "nightStart": 0.0,
+      "nightEnd": 504.0,
+      "nightDensity": 1.21,
+      "nightColor": 1512217,
+      "nightSkyDarken": 1.0
+    },
+    "minecraft:end_midlands": {
+      "start": 0.0,
+      "end": 700.0,
+      "density": 1.0,
+      "transitionSpeed": 1.05,
+      "color": 7101824,
+      "skyColor": 7101824,
+      "nightStart": 0.0,
+      "nightEnd": 504.0,
+      "nightDensity": 1.15,
+      "nightColor": 1249559,
+      "nightSkyDarken": 1.0
+    },
+    "minecraft:eroded_badlands": {
+      "start": 0.0,
+      "end": 700.0,
+      "density": 2.05,
+      "transitionSpeed": 1.15,
+      "color": 12684654,
+      "skyColor": 12684654,
+      "nightStart": 0.0,
+      "nightEnd": 329.0,
+      "nightDensity": 2.56,
+      "nightColor": 460036,
+      "nightSkyDarken": 1.0
+    },
+    "minecraft:flower_forest": {
+      "start": 0.0,
+      "end": 260.0,
+      "density": 1.55,
+      "transitionSpeed": 0.95,
+      "color": 8833451,
+      "skyColor": 8833451,
+      "nightStart": 0.0,
+      "nightEnd": 122.2,
+      "nightDensity": 1.94,
+      "nightColor": 329478,
+      "nightSkyDarken": 1.0
+    },
+    "minecraft:forest": {
+      "start": 0.0,
+      "end": 260.0,
+      "density": 1.55,
+      "transitionSpeed": 0.85,
+      "color": 8833451,
+      "skyColor": 8833451,
+      "nightStart": 0.0,
+      "nightEnd": 122.2,
+      "nightDensity": 1.94,
+      "nightColor": 329478,
+      "nightSkyDarken": 1.0
+    },
+    "minecraft:frozen_ocean": {
+      "start": 0.0,
+      "end": 590.0,
+      "density": 1.75,
+      "transitionSpeed": 1.05,
+      "color": 14477542,
+      "skyColor": 14477542,
+      "nightStart": 0.0,
+      "nightEnd": 277.3,
+      "nightDensity": 2.19,
+      "nightColor": 526344,
+      "nightSkyDarken": 1.0
+    },
+    "minecraft:frozen_peaks": {
+      "start": 0.0,
+      "end": 570.0,
+      "density": 2.4,
+      "transitionSpeed": 1.25,
+      "color": 14477542,
+      "skyColor": 14477542,
+      "nightStart": 0.0,
+      "nightEnd": 267.9,
+      "nightDensity": 3.0,
+      "nightColor": 526344,
+      "nightSkyDarken": 1.0
+    },
+    "minecraft:frozen_river": {
+      "start": 0.0,
+      "end": 590.0,
+      "density": 1.75,
+      "transitionSpeed": 1.0,
+      "color": 14477542,
+      "skyColor": 14477542,
+      "nightStart": 0.0,
+      "nightEnd": 277.3,
+      "nightDensity": 2.19,
+      "nightColor": 526344,
+      "nightSkyDarken": 1.0
+    },
+    "minecraft:grove": {
+      "start": 0.0,
+      "end": 320.0,
+      "density": 2.05,
+      "transitionSpeed": 0.85,
+      "color": 14477542,
+      "skyColor": 14477542,
+      "nightStart": 0.0,
+      "nightEnd": 150.4,
+      "nightDensity": 2.56,
+      "nightColor": 526344,
+      "nightSkyDarken": 1.0
+    },
+    "minecraft:ice_spikes": {
+      "start": 0.0,
+      "end": 570.0,
+      "density": 2.4,
+      "transitionSpeed": 0.8,
+      "color": 14477542,
+      "skyColor": 14477542,
+      "nightStart": 0.0,
+      "nightEnd": 267.9,
+      "nightDensity": 3.0,
+      "nightColor": 526344,
+      "nightSkyDarken": 1.0
+    },
+    "minecraft:jagged_peaks": {
+      "start": 0.0,
+      "end": 570.0,
+      "density": 2.25,
+      "transitionSpeed": 1.25,
+      "color": 14477542,
+      "skyColor": 14477542,
+      "nightStart": 0.0,
+      "nightEnd": 267.9,
+      "nightDensity": 2.81,
+      "nightColor": 526344,
+      "nightSkyDarken": 1.0
+    },
+    "minecraft:jungle": {
+      "start": 0.0,
+      "end": 180.0,
+      "density": 1.65,
+      "transitionSpeed": 0.75,
+      "color": 12040310,
+      "skyColor": 12040310,
+      "nightStart": 0.0,
+      "nightEnd": 84.6,
+      "nightDensity": 2.06,
+      "nightColor": 394756,
+      "nightSkyDarken": 1.0
+    },
+    "minecraft:lukewarm_ocean": {
+      "start": 0.0,
+      "end": 680.0,
+      "density": 1.25,
+      "transitionSpeed": 1.1,
+      "color": 6206120,
+      "skyColor": 6206120,
+      "nightStart": 0.0,
+      "nightEnd": 319.6,
+      "nightDensity": 1.56,
+      "nightColor": 198150,
+      "nightSkyDarken": 1.0
+    },
+    "minecraft:lush_caves": {
+      "start": 0.0,
+      "end": 115.0,
+      "density": 1.55,
+      "transitionSpeed": 0.75,
+      "color": 7710608,
+      "skyColor": 7710608,
+      "nightStart": 0.0,
+      "nightEnd": 103.5,
+      "nightDensity": 1.71,
+      "nightColor": 593164,
+      "nightSkyDarken": 1.0
+    },
+    "minecraft:mangrove_swamp": {
+      "start": 0.0,
+      "end": 160.0,
+      "density": 1.75,
+      "transitionSpeed": 0.7,
+      "color": 7761762,
+      "skyColor": 7761762,
+      "nightStart": 0.0,
+      "nightEnd": 75.2,
+      "nightDensity": 2.19,
+      "nightColor": 263171,
+      "nightSkyDarken": 1.0
+    },
+    "minecraft:meadow": {
+      "start": 0.0,
+      "end": 680.0,
+      "density": 1.55,
+      "transitionSpeed": 1.0,
+      "color": 8240639,
+      "skyColor": 8240639,
+      "nightStart": 0.0,
+      "nightEnd": 319.6,
+      "nightDensity": 1.94,
+      "nightColor": 263945,
+      "nightSkyDarken": 1.0
+    },
+    "minecraft:mushroom_fields": {
+      "start": 0.0,
+      "end": 700.0,
+      "density": 1.95,
+      "transitionSpeed": 0.9,
+      "color": 13409647,
+      "skyColor": 13409647,
+      "nightStart": 0.0,
+      "nightEnd": 329.0,
+      "nightDensity": 2.44,
+      "nightColor": 460036,
+      "nightSkyDarken": 1.0
+    },
+    "minecraft:nether_wastes": {
+      "start": 0.0,
+      "end": 470.0,
+      "density": 1.35,
+      "transitionSpeed": 1.0,
+      "color": 8746100,
+      "skyColor": 8746100,
+      "nightStart": 0.0,
+      "nightEnd": 329.0,
+      "nightDensity": 1.55,
+      "nightColor": 1578261,
+      "nightSkyDarken": 1.0
+    },
+    "minecraft:ocean": {
+      "start": 0.0,
+      "end": 650.0,
+      "density": 1.3,
+      "transitionSpeed": 1.1,
+      "color": 7708327,
+      "skyColor": 7709095,
+      "nightStart": 0.0,
+      "nightEnd": 305.5,
+      "nightDensity": 1.62,
+      "nightColor": 263685,
+      "nightSkyDarken": 1.0
+    },
+    "minecraft:old_growth_birch_forest": {
+      "start": 0.0,
+      "end": 190.0,
+      "density": 1.7,
+      "transitionSpeed": 0.9,
+      "color": 7627870,
+      "skyColor": 7627870,
+      "nightStart": 0.0,
+      "nightEnd": 89.3,
+      "nightDensity": 2.12,
+      "nightColor": 263171,
+      "nightSkyDarken": 1.0
+    },
+    "minecraft:old_growth_pine_taiga": {
+      "start": 0.0,
+      "end": 320.0,
+      "density": 2.05,
+      "transitionSpeed": 0.85,
+      "color": 14477542,
+      "skyColor": 14477542,
+      "nightStart": 0.0,
+      "nightEnd": 150.4,
+      "nightDensity": 2.56,
+      "nightColor": 526344,
+      "nightSkyDarken": 1.0
+    },
+    "minecraft:old_growth_spruce_taiga": {
+      "start": 0.0,
+      "end": 320.0,
+      "density": 2.05,
+      "transitionSpeed": 0.85,
+      "color": 14477542,
+      "skyColor": 14477542,
+      "nightStart": 0.0,
+      "nightEnd": 150.4,
+      "nightDensity": 2.56,
+      "nightColor": 526344,
+      "nightSkyDarken": 1.0
+    },
+    "minecraft:plains": {
+      "start": 0.0,
+      "end": 700.0,
+      "density": 1.6,
+      "transitionSpeed": 1.0,
+      "color": 1603327,
+      "skyColor": 1603327,
+      "nightStart": 0.0,
+      "nightEnd": 329.0,
+      "nightDensity": 2.0,
+      "nightColor": 66569,
+      "nightSkyDarken": 1.0
+    },
+    "minecraft:river": {
+      "start": 0.0,
+      "end": 650.0,
+      "density": 1.3,
+      "transitionSpeed": 1.0,
+      "color": 7710608,
+      "skyColor": 7710608,
+      "nightStart": 0.0,
+      "nightEnd": 305.5,
+      "nightDensity": 1.62,
+      "nightColor": 263685,
+      "nightSkyDarken": 1.0
+    },
+    "minecraft:savanna": {
+      "start": 0.0,
+      "end": 700.0,
+      "density": 1.7,
+      "transitionSpeed": 1.15,
+      "color": 12626576,
+      "skyColor": 12626576,
+      "nightStart": 0.0,
+      "nightEnd": 329.0,
+      "nightDensity": 2.12,
+      "nightColor": 460293,
+      "nightSkyDarken": 1.0
+    },
+    "minecraft:savanna_plateau": {
+      "start": 0.0,
+      "end": 700.0,
+      "density": 1.7,
+      "transitionSpeed": 1.15,
+      "color": 12626576,
+      "skyColor": 12626576,
+      "nightStart": 0.0,
+      "nightEnd": 329.0,
+      "nightDensity": 2.12,
+      "nightColor": 460293,
+      "nightSkyDarken": 1.0
+    },
+    "minecraft:small_end_islands": {
+      "start": 0.0,
+      "end": 700.0,
+      "density": 1.0,
+      "transitionSpeed": 1.05,
+      "color": 7101824,
+      "skyColor": 7101824,
+      "nightStart": 0.0,
+      "nightEnd": 504.0,
+      "nightDensity": 1.15,
+      "nightColor": 1249559,
+      "nightSkyDarken": 1.0
+    },
+    "minecraft:snowy_beach": {
+      "start": 0.0,
+      "end": 590.0,
+      "density": 1.6,
+      "transitionSpeed": 1.0,
+      "color": 14477542,
+      "skyColor": 14477542,
+      "nightStart": 0.0,
+      "nightEnd": 277.3,
+      "nightDensity": 2.0,
+      "nightColor": 526344,
+      "nightSkyDarken": 1.0
+    },
+    "minecraft:snowy_plains": {
+      "start": 0.0,
+      "end": 570.0,
+      "density": 2.25,
+      "transitionSpeed": 1.1,
+      "color": 14477542,
+      "skyColor": 14477542,
+      "nightStart": 0.0,
+      "nightEnd": 267.9,
+      "nightDensity": 2.81,
+      "nightColor": 526344,
+      "nightSkyDarken": 1.0
+    },
+    "minecraft:snowy_slopes": {
+      "start": 0.0,
+      "end": 570.0,
+      "density": 2.25,
+      "transitionSpeed": 1.25,
+      "color": 14477542,
+      "skyColor": 14477542,
+      "nightStart": 0.0,
+      "nightEnd": 267.9,
+      "nightDensity": 2.81,
+      "nightColor": 526344,
+      "nightSkyDarken": 1.0
+    },
+    "minecraft:snowy_taiga": {
+      "start": 0.0,
+      "end": 320.0,
+      "density": 2.05,
+      "transitionSpeed": 0.85,
+      "color": 14477542,
+      "skyColor": 14477542,
+      "nightStart": 0.0,
+      "nightEnd": 150.4,
+      "nightDensity": 2.56,
+      "nightColor": 526344,
+      "nightSkyDarken": 1.0
+    },
+    "minecraft:soul_sand_valley": {
+      "start": 0.0,
+      "end": 340.0,
+      "density": 1.6,
+      "transitionSpeed": 0.75,
+      "color": 5798019,
+      "skyColor": 5798019,
+      "nightStart": 0.0,
+      "nightEnd": 238.0,
+      "nightDensity": 1.84,
+      "nightColor": 1054232,
+      "nightSkyDarken": 1.0
+    },
+    "minecraft:sparse_jungle": {
+      "start": 0.0,
+      "end": 180.0,
+      "density": 1.65,
+      "transitionSpeed": 0.75,
+      "color": 12040310,
+      "skyColor": 12040310,
+      "nightStart": 0.0,
+      "nightEnd": 84.6,
+      "nightDensity": 2.06,
+      "nightColor": 394756,
+      "nightSkyDarken": 1.0
+    },
+    "minecraft:stony_peaks": {
+      "start": 0.0,
+      "end": 1024.0,
+      "density": 1.95,
+      "transitionSpeed": 1.25,
+      "color": 13409647,
+      "skyColor": 13409647,
+      "nightStart": 0.0,
+      "nightEnd": 329.0,
+      "nightDensity": 2.44,
+      "nightColor": 460036,
+      "nightSkyDarken": 1.0
+    },
+    "minecraft:stony_shore": {
+      "start": 0.0,
+      "end": 650.0,
+      "density": 1.3,
+      "transitionSpeed": 1.0,
+      "color": 7710608,
+      "skyColor": 7710608,
+      "nightStart": 0.0,
+      "nightEnd": 305.5,
+      "nightDensity": 1.62,
+      "nightColor": 263685,
+      "nightSkyDarken": 1.0
+    },
+    "minecraft:sunflower_plains": {
+      "start": 0.0,
+      "end": 700.0,
+      "density": 1.65,
+      "transitionSpeed": 0.95,
+      "color": 1603327,
+      "skyColor": 1603327,
+      "nightStart": 0.0,
+      "nightEnd": 329.0,
+      "nightDensity": 2.06,
+      "nightColor": 66569,
+      "nightSkyDarken": 1.0
+    },
+    "minecraft:swamp": {
+      "start": 0.0,
+      "end": 160.0,
+      "density": 1.75,
+      "transitionSpeed": 0.7,
+      "color": 7761762,
+      "skyColor": 7761762,
+      "nightStart": 0.0,
+      "nightEnd": 75.2,
+      "nightDensity": 2.19,
+      "nightColor": 263171,
+      "nightSkyDarken": 1.0
+    },
+    "minecraft:taiga": {
+      "start": 0.0,
+      "end": 320.0,
+      "density": 2.05,
+      "transitionSpeed": 0.85,
+      "color": 14477542,
+      "skyColor": 14477542,
+      "nightStart": 0.0,
+      "nightEnd": 150.4,
+      "nightDensity": 2.56,
+      "nightColor": 526344,
+      "nightSkyDarken": 1.0
+    },
+    "minecraft:the_end": {
+      "start": 0.0,
+      "end": 700.0,
+      "density": 1.0,
+      "transitionSpeed": 1.05,
+      "color": 7101824,
+      "skyColor": 7101824,
+      "nightStart": 0.0,
+      "nightEnd": 504.0,
+      "nightDensity": 1.15,
+      "nightColor": 1249559,
+      "nightSkyDarken": 1.0
+    },
+    "minecraft:the_void": {
+      "start": 0.0,
+      "end": 320.0,
+      "density": 1.4,
+      "transitionSpeed": 0.85,
+      "color": 6183014,
+      "skyColor": 6183014,
+      "nightStart": 0.0,
+      "nightEnd": 230.4,
+      "nightDensity": 1.61,
+      "nightColor": 1118226,
+      "nightSkyDarken": 1.0
+    },
+    "minecraft:warm_ocean": {
+      "start": 0.0,
+      "end": 680.0,
+      "density": 1.25,
+      "transitionSpeed": 1.1,
+      "color": 6206120,
+      "skyColor": 6206120,
+      "nightStart": 0.0,
+      "nightEnd": 319.6,
+      "nightDensity": 1.56,
+      "nightColor": 198150,
+      "nightSkyDarken": 1.0
+    },
+    "minecraft:warped_forest": {
+      "start": 0.0,
+      "end": 390.0,
+      "density": 1.45,
+      "transitionSpeed": 0.75,
+      "color": 9611668,
+      "skyColor": 9611668,
+      "nightStart": 0.0,
+      "nightEnd": 273.0,
+      "nightDensity": 1.67,
+      "nightColor": 1711643,
+      "nightSkyDarken": 1.0
+    },
+    "minecraft:windswept_forest": {
+      "start": 0.0,
+      "end": 320.0,
+      "density": 2.05,
+      "transitionSpeed": 1.25,
+      "color": 14477542,
+      "skyColor": 14477542,
+      "nightStart": 0.0,
+      "nightEnd": 150.4,
+      "nightDensity": 2.56,
+      "nightColor": 526344,
+      "nightSkyDarken": 1.0
+    },
+    "minecraft:windswept_gravelly_hills": {
+      "start": 0.0,
+      "end": 570.0,
+      "density": 2.25,
+      "transitionSpeed": 1.25,
+      "color": 14477542,
+      "skyColor": 14477542,
+      "nightStart": 0.0,
+      "nightEnd": 267.9,
+      "nightDensity": 2.81,
+      "nightColor": 526344,
+      "nightSkyDarken": 1.0
+    },
+    "minecraft:windswept_hills": {
+      "start": 0.0,
+      "end": 570.0,
+      "density": 2.25,
+      "transitionSpeed": 1.25,
+      "color": 14477542,
+      "skyColor": 14477542,
+      "nightStart": 0.0,
+      "nightEnd": 267.9,
+      "nightDensity": 2.81,
+      "nightColor": 526344,
+      "nightSkyDarken": 1.0
+    },
+    "minecraft:windswept_savanna": {
+      "start": 0.0,
+      "end": 700.0,
+      "density": 1.7,
+      "transitionSpeed": 1.15,
+      "color": 12626576,
+      "skyColor": 12626576,
+      "nightStart": 0.0,
+      "nightEnd": 329.0,
+      "nightDensity": 2.12,
+      "nightColor": 460293,
+      "nightSkyDarken": 1.0
+    },
+    "minecraft:wooded_badlands": {
+      "start": 0.0,
+      "end": 700.0,
+      "density": 1.9,
+      "transitionSpeed": 1.15,
+      "color": 12684654,
+      "skyColor": 12684654,
+      "nightStart": 0.0,
+      "nightEnd": 329.0,
+      "nightDensity": 2.38,
+      "nightColor": 460036,
+      "nightSkyDarken": 1.0
+    },
+    "nullscape:crystal_peaks": {
+      "start": 0.0,
+      "end": 700.0,
+      "density": 1.05,
+      "transitionSpeed": 1.1,
+      "color": 8284045,
+      "skyColor": 8284045,
+      "nightStart": 0.0,
+      "nightEnd": 504.0,
+      "nightDensity": 1.21,
+      "nightColor": 1512217,
+      "nightSkyDarken": 1.0
+    },
+    "nullscape:shadowlands": {
+      "start": 0.0,
+      "end": 520.0,
+      "density": 1.25,
+      "transitionSpeed": 0.75,
+      "color": 6183014,
+      "skyColor": 6183014,
+      "nightStart": 0.0,
+      "nightEnd": 374.4,
+      "nightDensity": 1.44,
+      "nightColor": 1118226,
+      "nightSkyDarken": 1.0
+    },
+    "nullscape:void_barrens": {
+      "start": 0.0,
+      "end": 520.0,
+      "density": 1.25,
+      "transitionSpeed": 0.85,
+      "color": 6183014,
+      "skyColor": 6183014,
+      "nightStart": 0.0,
+      "nightEnd": 374.4,
+      "nightDensity": 1.44,
+      "nightColor": 1118226,
+      "nightSkyDarken": 1.0
+    },
+    "nyctophobia:ancient_dead_coral_reef": {
+      "start": 0.0,
+      "end": 155.0,
+      "density": 2.9,
+      "transitionSpeed": 1.0,
+      "color": 8882063,
+      "skyColor": 8882063,
+      "nightStart": 0.0,
+      "nightEnd": 111.6,
+      "nightDensity": 3.25,
+      "nightColor": 593692,
+      "nightSkyDarken": 1.0
+    },
+    "nyctophobia:deep_dark_forest": {
+      "start": 0.0,
+      "end": 96.0,
+      "density": 2.35,
+      "transitionSpeed": 1.0,
+      "color": 1066069,
+      "skyColor": 1066069,
+      "nightStart": 0.0,
+      "nightEnd": 76.8,
+      "nightDensity": 2.7,
+      "nightColor": 593692,
+      "nightSkyDarken": 1.0
+    },
+    "nyctophobia:eroded_haunted_forest": {
+      "start": 0.0,
+      "end": 150.0,
+      "density": 3.0,
+      "transitionSpeed": 1.0,
+      "color": 8882063,
+      "skyColor": 8882063,
+      "nightStart": 0.0,
+      "nightEnd": 108.0,
+      "nightDensity": 3.36,
+      "nightColor": 593692,
+      "nightSkyDarken": 1.0
+    },
+    "nyctophobia:haunted_forest": {
+      "start": 0.0,
+      "end": 128.0,
+      "density": 3.3,
+      "transitionSpeed": 1.0,
+      "color": 8882063,
+      "skyColor": 8882063,
+      "nightStart": 0.0,
+      "nightEnd": 92.16,
+      "nightDensity": 3.6,
+      "nightColor": 593692,
+      "nightSkyDarken": 1.0
+    },
+    "nyctophobia:haunted_lakes": {
+      "start": 0.0,
+      "end": 180.0,
+      "density": 2.6,
+      "transitionSpeed": 1.0,
+      "color": 8882063,
+      "skyColor": 8882063,
+      "nightStart": 0.0,
+      "nightEnd": 129.6,
+      "nightDensity": 2.91,
+      "nightColor": 593692,
+      "nightSkyDarken": 1.0
+    },
+    "climaterivers:warm_river": {
+      "start": 0.0,
+      "end": 680.0,
+      "density": 1.25,
+      "transitionSpeed": 1.0,
+      "color": 6206120,
+      "skyColor": 6206120,
+      "nightStart": 0.0,
+      "nightEnd": 319.6,
+      "nightDensity": 1.56,
+      "nightColor": 198150,
+      "nightSkyDarken": 1.0
+    },
+    "climaterivers:lukewarm_river": {
+      "start": 0.0,
+      "end": 680.0,
+      "density": 1.25,
+      "transitionSpeed": 1.0,
+      "color": 6206120,
+      "skyColor": 6206120,
+      "nightStart": 0.0,
+      "nightEnd": 319.6,
+      "nightDensity": 1.56,
+      "nightColor": 198150,
+      "nightSkyDarken": 1.0
+    },
+    "yungscavebiomes:lost_caves": {
+      "start": 0.0,
+      "end": 125.0,
+      "density": 1.45,
+      "transitionSpeed": 0.75,
+      "color": 8620425,
+      "skyColor": 8620425,
+      "nightStart": 0.0,
+      "nightEnd": 112.5,
+      "nightDensity": 1.59,
+      "nightColor": 658187,
+      "nightSkyDarken": 1.0
+    },
+    "climaterivers:cold_river": {
+      "start": 0.0,
+      "end": 590.0,
+      "density": 1.6,
+      "transitionSpeed": 1.0,
+      "color": 14477542,
+      "skyColor": 14477542,
+      "nightStart": 0.0,
+      "nightEnd": 277.3,
+      "nightDensity": 2.0,
+      "nightColor": 526344,
+      "nightSkyDarken": 1.0
+    },
+    "yungscavebiomes:frosted_caves": {
+      "start": 0.0,
+      "end": 105.0,
+      "density": 1.85,
+      "transitionSpeed": 0.75,
+      "color": 14477542,
+      "skyColor": 14477542,
+      "nightStart": 0.0,
+      "nightEnd": 94.5,
+      "nightDensity": 2.04,
+      "nightColor": 1184530,
+      "nightSkyDarken": 1.0
+    }
+  },
+  "weatherByBiome": {
+    "dreamwoods:alpine_fields": {
+      "rain": {
+        "fog": 0.36,
+        "sky": 0.72,
+        "fogStart": 0.0,
+        "fogEnd": 0.84,
+        "density": 5.0,
+        "fogColor": 15137269
+      },
+      "thunder": {
+        "fog": 0.58,
+        "sky": 0.86,
+        "fogStart": 0.0,
+        "fogEnd": 0.64,
+        "density": 5.0,
+        "fogColor": 14477542
+      }
+    },
+    "dreamwoods:arid_plains": {
+      "rain": {
+        "fog": 0.38,
+        "sky": 0.62,
+        "fogStart": 0.0,
+        "fogEnd": 0.82,
+        "density": 5.0,
+        "fogColor": 14266746
+      },
+      "thunder": {
+        "fog": 0.55,
+        "sky": 0.78,
+        "fogStart": 0.0,
+        "fogEnd": 0.62,
+        "density": 5.0,
+        "fogColor": 11039573
+      }
+    },
+    "dreamwoods:autumnal_hills": {
+      "rain": {
+        "fog": 0.26,
+        "sky": 0.28,
+        "fogStart": 0.0,
+        "fogEnd": 0.82,
+        "density": 3.25,
+        "fogColor": 8945009
+      },
+      "thunder": {
+        "fog": 0.46,
+        "sky": 0.48,
+        "fogStart": 0.0,
+        "fogEnd": 0.62,
+        "density": 4.5,
+        "fogColor": 5394000
+      }
+    },
+    "dreamwoods:autumnal_wood": {
+      "rain": {
+        "fog": 0.26,
+        "sky": 0.28,
+        "fogStart": 0.0,
+        "fogEnd": 0.82,
+        "density": 3.25,
+        "fogColor": 8945009
+      },
+      "thunder": {
+        "fog": 0.46,
+        "sky": 0.48,
+        "fogStart": 0.0,
+        "fogEnd": 0.62,
+        "density": 4.5,
+        "fogColor": 5394000
+      }
+    },
+    "dreamwoods:azure_cove": {
+      "rain": {
+        "fog": 0.26,
+        "sky": 0.28,
+        "fogStart": 0.0,
+        "fogEnd": 0.84,
+        "density": 3.25,
+        "fogColor": 7508613
+      },
+      "thunder": {
+        "fog": 0.46,
+        "sky": 0.48,
+        "fogStart": 0.0,
+        "fogEnd": 0.64,
+        "density": 4.5,
+        "fogColor": 4545116
+      }
+    },
+    "dreamwoods:bayou": {
+      "rain": {
+        "fog": 0.34,
+        "sky": 0.36,
+        "fogStart": 0.0,
+        "fogEnd": 0.78,
+        "density": 4.25,
+        "fogColor": 7501423
+      },
+      "thunder": {
+        "fog": 0.55,
+        "sky": 0.58,
+        "fogStart": 0.0,
+        "fogEnd": 0.55,
+        "density": 5.0,
+        "fogColor": 4606278
+      }
+    },
+    "dreamwoods:blooming_grove": {
+      "rain": {
+        "fog": 0.26,
+        "sky": 0.28,
+        "fogStart": 0.0,
+        "fogEnd": 0.84,
+        "density": 3.25,
+        "fogColor": 9801151
+      },
+      "thunder": {
+        "fog": 0.46,
+        "sky": 0.48,
+        "fogStart": 0.0,
+        "fogEnd": 0.64,
+        "density": 4.5,
+        "fogColor": 5855101
+      }
+    },
+    "dreamwoods:boskage": {
+      "rain": {
+        "fog": 0.26,
+        "sky": 0.28,
+        "fogStart": 0.0,
+        "fogEnd": 0.84,
+        "density": 3.25,
+        "fogColor": 8103059
+      },
+      "thunder": {
+        "fog": 0.46,
+        "sky": 0.48,
+        "fogStart": 0.0,
+        "fogEnd": 0.64,
+        "density": 4.5,
+        "fogColor": 4875364
+      }
+    },
+    "dreamwoods:calcite_plateau": {
+      "rain": {
+        "fog": 0.3,
+        "sky": 0.7,
+        "fogStart": 0.0,
+        "fogEnd": 0.84,
+        "density": 5.0,
+        "fogColor": 2250956
+      },
+      "thunder": {
+        "fog": 0.42,
+        "sky": 0.8,
+        "fogStart": 0.0,
+        "fogEnd": 0.9,
+        "density": 5.0,
+        "fogColor": 1126530
+      }
+    },
+    "dreamwoods:elder_woods": {
+      "rain": {
+        "fog": 0.26,
+        "sky": 0.28,
+        "fogStart": 0.0,
+        "fogEnd": 0.84,
+        "density": 3.25,
+        "fogColor": 7499627
+      },
+      "thunder": {
+        "fog": 0.46,
+        "sky": 0.48,
+        "fogStart": 0.0,
+        "fogEnd": 0.64,
+        "density": 4.5,
+        "fogColor": 4474444
+      }
+    },
+    "dreamwoods:fall_fruitfull_grove": {
+      "rain": {
+        "fog": 0.26,
+        "sky": 0.28,
+        "fogStart": 0.0,
+        "fogEnd": 0.82,
+        "density": 3.25,
+        "fogColor": 8945009
+      },
+      "thunder": {
+        "fog": 0.46,
+        "sky": 0.48,
+        "fogStart": 0.0,
+        "fogEnd": 0.62,
+        "density": 4.5,
+        "fogColor": 5394000
+      }
+    },
+    "dreamwoods:fall_snowy_grove": {
+      "rain": {
+        "fog": 0.36,
+        "sky": 0.72,
+        "fogStart": 0.0,
+        "fogEnd": 0.8,
+        "density": 5.0,
+        "fogColor": 15137269
+      },
+      "thunder": {
+        "fog": 0.58,
+        "sky": 0.86,
+        "fogStart": 0.0,
+        "fogEnd": 0.62,
+        "density": 5.0,
+        "fogColor": 14477542
+      }
+    },
+    "dreamwoods:fir_forest": {
+      "rain": {
+        "fog": 0.26,
+        "sky": 0.28,
+        "fogStart": 0.0,
+        "fogEnd": 0.84,
+        "density": 3.25,
+        "fogColor": 7835028
+      },
+      "thunder": {
+        "fog": 0.46,
+        "sky": 0.48,
+        "fogStart": 0.0,
+        "fogEnd": 0.64,
+        "density": 4.5,
+        "fogColor": 4740964
+      }
+    },
+    "dreamwoods:flooded_rainforest": {
+      "rain": {
+        "fog": 0.34,
+        "sky": 0.36,
+        "fogStart": 0.0,
+        "fogEnd": 0.78,
+        "density": 4.25,
+        "fogColor": 9410168
+      },
+      "thunder": {
+        "fog": 0.55,
+        "sky": 0.58,
+        "fogStart": 0.0,
+        "fogEnd": 0.55,
+        "density": 5.0,
+        "fogColor": 5791052
+      }
+    },
+    "dreamwoods:flowering_fields": {
+      "rain": {
+        "fog": 0.3,
+        "sky": 0.7,
+        "fogStart": 0.0,
+        "fogEnd": 0.84,
+        "density": 5.0,
+        "fogColor": 6252492
+      },
+      "thunder": {
+        "fog": 0.42,
+        "sky": 0.8,
+        "fogStart": 0.0,
+        "fogEnd": 0.9,
+        "density": 5.0,
+        "fogColor": 3422594
+      }
+    },
+    "dreamwoods:frozen_shore": {
+      "rain": {
+        "fog": 0.36,
+        "sky": 0.72,
+        "fogStart": 0.0,
+        "fogEnd": 0.84,
+        "density": 5.0,
+        "fogColor": 15137269
+      },
+      "thunder": {
+        "fog": 0.58,
+        "sky": 0.86,
+        "fogStart": 0.0,
+        "fogEnd": 0.64,
+        "density": 5.0,
+        "fogColor": 14477542
+      }
+    },
+    "dreamwoods:golden_aspen_spinney": {
+      "rain": {
+        "fog": 0.26,
+        "sky": 0.28,
+        "fogStart": 0.0,
+        "fogEnd": 0.82,
+        "density": 3.25,
+        "fogColor": 8945009
+      },
+      "thunder": {
+        "fog": 0.46,
+        "sky": 0.48,
+        "fogStart": 0.0,
+        "fogEnd": 0.62,
+        "density": 4.5,
+        "fogColor": 5394000
+      }
+    },
+    "dreamwoods:grassy_badlands": {
+      "rain": {
+        "fog": 0.38,
+        "sky": 0.62,
+        "fogStart": 0.0,
+        "fogEnd": 0.82,
+        "density": 5.0,
+        "fogColor": 14266746
+      },
+      "thunder": {
+        "fog": 0.55,
+        "sky": 0.78,
+        "fogStart": 0.0,
+        "fogEnd": 0.62,
+        "density": 5.0,
+        "fogColor": 11039573
+      }
+    },
+    "dreamwoods:grassy_shore": {
+      "rain": {
+        "fog": 0.26,
+        "sky": 0.28,
+        "fogStart": 0.0,
+        "fogEnd": 0.84,
+        "density": 3.25,
+        "fogColor": 7508613
+      },
+      "thunder": {
+        "fog": 0.46,
+        "sky": 0.48,
+        "fogStart": 0.0,
+        "fogEnd": 0.64,
+        "density": 4.5,
+        "fogColor": 4545116
+      }
+    },
+    "dreamwoods:gravel_beach": {
+      "rain": {
+        "fog": 0.26,
+        "sky": 0.28,
+        "fogStart": 0.0,
+        "fogEnd": 0.84,
+        "density": 3.25,
+        "fogColor": 7508613
+      },
+      "thunder": {
+        "fog": 0.46,
+        "sky": 0.48,
+        "fogStart": 0.0,
+        "fogEnd": 0.64,
+        "density": 4.5,
+        "fogColor": 4545116
+      }
+    },
+    "dreamwoods:grim_woods": {
+      "rain": {
+        "fog": 0.3,
+        "sky": 0.3,
+        "fogStart": 0.0,
+        "fogEnd": 0.84,
+        "density": 4.5,
+        "fogColor": 5461855
+      },
+      "thunder": {
+        "fog": 0.58,
+        "sky": 0.62,
+        "fogStart": 0.0,
+        "fogEnd": 0.64,
+        "density": 5.0,
+        "fogColor": 593692
+      }
+    },
+    "dreamwoods:highlands": {
+      "rain": {
+        "fog": 0.36,
+        "sky": 0.72,
+        "fogStart": 0.0,
+        "fogEnd": 0.84,
+        "density": 5.0,
+        "fogColor": 15137269
+      },
+      "thunder": {
+        "fog": 0.58,
+        "sky": 0.86,
+        "fogStart": 0.0,
+        "fogEnd": 0.64,
+        "density": 5.0,
+        "fogColor": 14477542
+      }
+    },
+    "dreamwoods:ice_abyss": {
+      "rain": {
+        "fog": 0.1,
+        "sky": 0.07,
+        "fogStart": 0.0,
+        "fogEnd": 1.0,
+        "density": 1.0,
+        "fogColor": 12240068
+      },
+      "thunder": {
+        "fog": 0.18,
+        "sky": 0.14,
+        "fogStart": 0.0,
+        "fogEnd": 0.9,
+        "density": 1.0,
+        "fogColor": 10265765
+      }
+    },
+    "dreamwoods:ice_grove": {
+      "rain": {
+        "fog": 0.36,
+        "sky": 0.72,
+        "fogStart": 0.0,
+        "fogEnd": 0.8,
+        "density": 5.0,
+        "fogColor": 15137269
+      },
+      "thunder": {
+        "fog": 0.58,
+        "sky": 0.86,
+        "fogStart": 0.0,
+        "fogEnd": 0.62,
+        "density": 5.0,
+        "fogColor": 14477542
+      }
+    },
+    "dreamwoods:jungle_bushland": {
+      "rain": {
+        "fog": 0.34,
+        "sky": 0.36,
+        "fogStart": 0.0,
+        "fogEnd": 0.78,
+        "density": 4.25,
+        "fogColor": 9410168
+      },
+      "thunder": {
+        "fog": 0.55,
+        "sky": 0.58,
+        "fogStart": 0.0,
+        "fogEnd": 0.55,
+        "density": 5.0,
+        "fogColor": 5791052
+      }
+    },
+    "dreamwoods:jungle_shore": {
+      "rain": {
+        "fog": 0.34,
+        "sky": 0.36,
+        "fogStart": 0.0,
+        "fogEnd": 0.84,
+        "density": 4.25,
+        "fogColor": 9410168
+      },
+      "thunder": {
+        "fog": 0.55,
+        "sky": 0.58,
+        "fogStart": 0.0,
+        "fogEnd": 0.64,
+        "density": 5.0,
+        "fogColor": 5791052
+      }
+    },
+    "dreamwoods:lush_grassland": {
+      "rain": {
+        "fog": 0.34,
+        "sky": 0.36,
+        "fogStart": 0.0,
+        "fogEnd": 0.84,
+        "density": 4.25,
+        "fogColor": 7507843
+      },
+      "thunder": {
+        "fog": 0.55,
+        "sky": 0.58,
+        "fogStart": 0.0,
+        "fogEnd": 0.64,
+        "density": 5.0,
+        "fogColor": 4544851
+      }
+    },
+    "dreamwoods:lush_meadow": {
+      "rain": {
+        "fog": 0.34,
+        "sky": 0.36,
+        "fogStart": 0.0,
+        "fogEnd": 0.84,
+        "density": 4.25,
+        "fogColor": 7507843
+      },
+      "thunder": {
+        "fog": 0.55,
+        "sky": 0.58,
+        "fogStart": 0.0,
+        "fogEnd": 0.64,
+        "density": 5.0,
+        "fogColor": 4544851
+      }
+    },
+    "dreamwoods:moor": {
+      "rain": {
+        "fog": 0.3,
+        "sky": 0.7,
+        "fogStart": 0.0,
+        "fogEnd": 0.8,
+        "density": 5.0,
+        "fogColor": 2250956
+      },
+      "thunder": {
+        "fog": 0.42,
+        "sky": 0.8,
+        "fogStart": 0.0,
+        "fogEnd": 0.9,
+        "density": 5.0,
+        "fogColor": 1126530
+      }
+    },
+    "dreamwoods:morass": {
+      "rain": {
+        "fog": 0.34,
+        "sky": 0.36,
+        "fogStart": 0.0,
+        "fogEnd": 0.78,
+        "density": 4.25,
+        "fogColor": 7501423
+      },
+      "thunder": {
+        "fog": 0.55,
+        "sky": 0.58,
+        "fogStart": 0.0,
+        "fogEnd": 0.55,
+        "density": 5.0,
+        "fogColor": 4606278
+      }
+    },
+    "dreamwoods:northern_swamp": {
+      "rain": {
+        "fog": 0.34,
+        "sky": 0.36,
+        "fogStart": 0.0,
+        "fogEnd": 0.78,
+        "density": 4.25,
+        "fogColor": 7501423
+      },
+      "thunder": {
+        "fog": 0.55,
+        "sky": 0.58,
+        "fogStart": 0.0,
+        "fogEnd": 0.55,
+        "density": 5.0,
+        "fogColor": 4606278
+      }
+    },
+    "dreamwoods:old_growth_swampland": {
+      "rain": {
+        "fog": 0.34,
+        "sky": 0.36,
+        "fogStart": 0.0,
+        "fogEnd": 0.78,
+        "density": 4.25,
+        "fogColor": 7501423
+      },
+      "thunder": {
+        "fog": 0.55,
+        "sky": 0.58,
+        "fogStart": 0.0,
+        "fogEnd": 0.55,
+        "density": 5.0,
+        "fogColor": 4606278
+      }
+    },
+    "dreamwoods:poplar_fields": {
+      "rain": {
+        "fog": 0.3,
+        "sky": 0.7,
+        "fogStart": 0.0,
+        "fogEnd": 0.84,
+        "density": 5.0,
+        "fogColor": 2250956
+      },
+      "thunder": {
+        "fog": 0.42,
+        "sky": 0.8,
+        "fogStart": 0.0,
+        "fogEnd": 0.9,
+        "density": 5.0,
+        "fogColor": 1126530
+      }
+    },
+    "dreamwoods:poplar_grove": {
+      "rain": {
+        "fog": 0.26,
+        "sky": 0.28,
+        "fogStart": 0.0,
+        "fogEnd": 0.84,
+        "density": 3.25,
+        "fogColor": 8103059
+      },
+      "thunder": {
+        "fog": 0.46,
+        "sky": 0.48,
+        "fogStart": 0.0,
+        "fogEnd": 0.64,
+        "density": 4.5,
+        "fogColor": 4875364
+      }
+    },
+    "dreamwoods:poplar_slopes": {
+      "rain": {
+        "fog": 0.36,
+        "sky": 0.72,
+        "fogStart": 0.0,
+        "fogEnd": 0.84,
+        "density": 5.0,
+        "fogColor": 15137269
+      },
+      "thunder": {
+        "fog": 0.58,
+        "sky": 0.86,
+        "fogStart": 0.0,
+        "fogEnd": 0.64,
+        "density": 5.0,
+        "fogColor": 14477542
+      }
+    },
+    "dreamwoods:prairie": {
+      "rain": {
+        "fog": 0.3,
+        "sky": 0.7,
+        "fogStart": 0.0,
+        "fogEnd": 0.84,
+        "density": 5.0,
+        "fogColor": 2250956
+      },
+      "thunder": {
+        "fog": 0.42,
+        "sky": 0.8,
+        "fogStart": 0.0,
+        "fogEnd": 0.9,
+        "density": 5.0,
+        "fogColor": 1126530
+      }
+    },
+    "dreamwoods:redwood_forest": {
+      "rain": {
+        "fog": 0.26,
+        "sky": 0.28,
+        "fogStart": 0.0,
+        "fogEnd": 0.84,
+        "density": 3.25,
+        "fogColor": 7835028
+      },
+      "thunder": {
+        "fog": 0.46,
+        "sky": 0.48,
+        "fogStart": 0.0,
+        "fogEnd": 0.64,
+        "density": 4.5,
+        "fogColor": 4740964
+      }
+    },
+    "dreamwoods:roofed_tropical_forest": {
+      "rain": {
+        "fog": 0.34,
+        "sky": 0.36,
+        "fogStart": 0.0,
+        "fogEnd": 0.78,
+        "density": 4.25,
+        "fogColor": 9410168
+      },
+      "thunder": {
+        "fog": 0.55,
+        "sky": 0.58,
+        "fogStart": 0.0,
+        "fogEnd": 0.55,
+        "density": 5.0,
+        "fogColor": 5791052
+      }
+    },
+    "dreamwoods:ruby_maple_forest": {
+      "rain": {
+        "fog": 0.26,
+        "sky": 0.28,
+        "fogStart": 0.0,
+        "fogEnd": 0.82,
+        "density": 3.25,
+        "fogColor": 8945009
+      },
+      "thunder": {
+        "fog": 0.46,
+        "sky": 0.48,
+        "fogStart": 0.0,
+        "fogEnd": 0.62,
+        "density": 4.5,
+        "fogColor": 5394000
+      }
+    },
+    "dreamwoods:sacred_giants_wood": {
+      "rain": {
+        "fog": 0.34,
+        "sky": 0.36,
+        "fogStart": 0.0,
+        "fogEnd": 0.84,
+        "density": 4.25,
+        "fogColor": 9410168
+      },
+      "thunder": {
+        "fog": 0.55,
+        "sky": 0.58,
+        "fogStart": 0.0,
+        "fogEnd": 0.64,
+        "density": 5.0,
+        "fogColor": 5791052
+      }
+    },
+    "dreamwoods:savanna_grove": {
+      "rain": {
+        "fog": 0.38,
+        "sky": 0.62,
+        "fogStart": 0.0,
+        "fogEnd": 0.82,
+        "density": 5.0,
+        "fogColor": 14266746
+      },
+      "thunder": {
+        "fog": 0.55,
+        "sky": 0.78,
+        "fogStart": 0.0,
+        "fogEnd": 0.62,
+        "density": 5.0,
+        "fogColor": 11039573
+      }
+    },
+    "dreamwoods:seasonal_grove": {
+      "rain": {
+        "fog": 0.26,
+        "sky": 0.28,
+        "fogStart": 0.0,
+        "fogEnd": 0.84,
+        "density": 3.25,
+        "fogColor": 8103059
+      },
+      "thunder": {
+        "fog": 0.46,
+        "sky": 0.48,
+        "fogStart": 0.0,
+        "fogEnd": 0.64,
+        "density": 4.5,
+        "fogColor": 4875364
+      }
+    },
+    "dreamwoods:seasonal_taiga": {
+      "rain": {
+        "fog": 0.26,
+        "sky": 0.28,
+        "fogStart": 0.0,
+        "fogEnd": 0.84,
+        "density": 3.25,
+        "fogColor": 7835028
+      },
+      "thunder": {
+        "fog": 0.46,
+        "sky": 0.48,
+        "fogStart": 0.0,
+        "fogEnd": 0.64,
+        "density": 4.5,
+        "fogColor": 4740964
+      }
+    },
+    "dreamwoods:snowy_forest": {
+      "rain": {
+        "fog": 0.36,
+        "sky": 0.72,
+        "fogStart": 0.0,
+        "fogEnd": 0.8,
+        "density": 5.0,
+        "fogColor": 15137269
+      },
+      "thunder": {
+        "fog": 0.58,
+        "sky": 0.86,
+        "fogStart": 0.0,
+        "fogEnd": 0.62,
+        "density": 5.0,
+        "fogColor": 14477542
+      }
+    },
+    "dreamwoods:snowy_pinelands": {
+      "rain": {
+        "fog": 0.36,
+        "sky": 0.72,
+        "fogStart": 0.0,
+        "fogEnd": 0.8,
+        "density": 5.0,
+        "fogColor": 15137269
+      },
+      "thunder": {
+        "fog": 0.58,
+        "sky": 0.86,
+        "fogStart": 0.0,
+        "fogEnd": 0.62,
+        "density": 5.0,
+        "fogColor": 14477542
+      }
+    },
+    "dreamwoods:spinney": {
+      "rain": {
+        "fog": 0.26,
+        "sky": 0.28,
+        "fogStart": 0.0,
+        "fogEnd": 0.84,
+        "density": 3.25,
+        "fogColor": 8103059
+      },
+      "thunder": {
+        "fog": 0.46,
+        "sky": 0.48,
+        "fogStart": 0.0,
+        "fogEnd": 0.64,
+        "density": 4.5,
+        "fogColor": 4875364
+      }
+    },
+    "dreamwoods:spruce_lowlands": {
+      "rain": {
+        "fog": 0.3,
+        "sky": 0.7,
+        "fogStart": 0.0,
+        "fogEnd": 0.84,
+        "density": 5.0,
+        "fogColor": 2250956
+      },
+      "thunder": {
+        "fog": 0.42,
+        "sky": 0.8,
+        "fogStart": 0.0,
+        "fogEnd": 0.9,
+        "density": 5.0,
+        "fogColor": 1126530
+      }
+    },
+    "dreamwoods:spruce_slopes": {
+      "rain": {
+        "fog": 0.26,
+        "sky": 0.28,
+        "fogStart": 0.0,
+        "fogEnd": 0.84,
+        "density": 3.25,
+        "fogColor": 7835028
+      },
+      "thunder": {
+        "fog": 0.46,
+        "sky": 0.48,
+        "fogStart": 0.0,
+        "fogEnd": 0.64,
+        "density": 4.5,
+        "fogColor": 4740964
+      }
+    },
+    "dreamwoods:taiga_shield": {
+      "rain": {
+        "fog": 0.26,
+        "sky": 0.28,
+        "fogStart": 0.0,
+        "fogEnd": 0.84,
+        "density": 3.25,
+        "fogColor": 7835028
+      },
+      "thunder": {
+        "fog": 0.46,
+        "sky": 0.48,
+        "fogStart": 0.0,
+        "fogEnd": 0.64,
+        "density": 4.5,
+        "fogColor": 4740964
+      }
+    },
+    "dreamwoods:temperate_hemlock_rainforest": {
+      "rain": {
+        "fog": 0.34,
+        "sky": 0.36,
+        "fogStart": 0.0,
+        "fogEnd": 0.78,
+        "density": 4.25,
+        "fogColor": 9410168
+      },
+      "thunder": {
+        "fog": 0.55,
+        "sky": 0.58,
+        "fogStart": 0.0,
+        "fogEnd": 0.55,
+        "density": 5.0,
+        "fogColor": 5791052
+      }
+    },
+    "dreamwoods:thaumic_grove": {
+      "rain": {
+        "fog": 0.34,
+        "sky": 0.36,
+        "fogStart": 0.0,
+        "fogEnd": 0.84,
+        "density": 4.25,
+        "fogColor": 9410168
+      },
+      "thunder": {
+        "fog": 0.55,
+        "sky": 0.58,
+        "fogStart": 0.0,
+        "fogEnd": 0.64,
+        "density": 5.0,
+        "fogColor": 5791052
+      }
+    },
+    "dreamwoods:thermal_springs": {
+      "rain": {
+        "fog": 0.34,
+        "sky": 0.36,
+        "fogStart": 0.0,
+        "fogEnd": 0.84,
+        "density": 4.25,
+        "fogColor": 7507843
+      },
+      "thunder": {
+        "fog": 0.55,
+        "sky": 0.58,
+        "fogStart": 0.0,
+        "fogEnd": 0.64,
+        "density": 5.0,
+        "fogColor": 4544851
+      }
+    },
+    "dreamwoods:tropical_river": {
+      "rain": {
+        "fog": 0.34,
+        "sky": 0.36,
+        "fogStart": 0.0,
+        "fogEnd": 0.84,
+        "density": 4.25,
+        "fogColor": 9410168
+      },
+      "thunder": {
+        "fog": 0.55,
+        "sky": 0.58,
+        "fogStart": 0.0,
+        "fogEnd": 0.64,
+        "density": 5.0,
+        "fogColor": 5791052
+      }
+    },
+    "dreamwoods:tundra": {
+      "rain": {
+        "fog": 0.36,
+        "sky": 0.72,
+        "fogStart": 0.0,
+        "fogEnd": 0.8,
+        "density": 5.0,
+        "fogColor": 15137269
+      },
+      "thunder": {
+        "fog": 0.58,
+        "sky": 0.86,
+        "fogStart": 0.0,
+        "fogEnd": 0.62,
+        "density": 5.0,
+        "fogColor": 14477542
+      }
+    },
+    "dreamwoods:twilight_wetlands": {
+      "rain": {
+        "fog": 0.34,
+        "sky": 0.36,
+        "fogStart": 0.0,
+        "fogEnd": 0.78,
+        "density": 4.25,
+        "fogColor": 7501423
+      },
+      "thunder": {
+        "fog": 0.55,
+        "sky": 0.58,
+        "fogStart": 0.0,
+        "fogEnd": 0.55,
+        "density": 5.0,
+        "fogColor": 4606278
+      }
+    },
+    "dreamwoods:volcano_fields": {
+      "rain": {
+        "fog": 0.38,
+        "sky": 0.62,
+        "fogStart": 0.0,
+        "fogEnd": 0.82,
+        "density": 5.0,
+        "fogColor": 14266746
+      },
+      "thunder": {
+        "fog": 0.55,
+        "sky": 0.78,
+        "fogStart": 0.0,
+        "fogEnd": 0.62,
+        "density": 5.0,
+        "fogColor": 11039573
+      }
+    },
+    "dreamwoods:volcano_slopes": {
+      "rain": {
+        "fog": 0.38,
+        "sky": 0.62,
+        "fogStart": 0.0,
+        "fogEnd": 0.82,
+        "density": 5.0,
+        "fogColor": 14266746
+      },
+      "thunder": {
+        "fog": 0.55,
+        "sky": 0.78,
+        "fogStart": 0.0,
+        "fogEnd": 0.62,
+        "density": 5.0,
+        "fogColor": 11039573
+      }
+    },
+    "dreamwoods:weeping_grove": {
+      "rain": {
+        "fog": 0.34,
+        "sky": 0.36,
+        "fogStart": 0.0,
+        "fogEnd": 0.84,
+        "density": 4.25,
+        "fogColor": 9410168
+      },
+      "thunder": {
+        "fog": 0.55,
+        "sky": 0.58,
+        "fogStart": 0.0,
+        "fogEnd": 0.64,
+        "density": 5.0,
+        "fogColor": 5791052
+      }
+    },
+    "dreamwoods:wet_larch_forest": {
+      "rain": {
+        "fog": 0.34,
+        "sky": 0.36,
+        "fogStart": 0.0,
+        "fogEnd": 0.84,
+        "density": 4.25,
+        "fogColor": 9410168
+      },
+      "thunder": {
+        "fog": 0.55,
+        "sky": 0.58,
+        "fogStart": 0.0,
+        "fogEnd": 0.64,
+        "density": 5.0,
+        "fogColor": 5791052
+      }
+    },
+    "dreamwoods:white_shore": {
+      "rain": {
+        "fog": 0.26,
+        "sky": 0.28,
+        "fogStart": 0.0,
+        "fogEnd": 0.84,
+        "density": 3.25,
+        "fogColor": 7508613
+      },
+      "thunder": {
+        "fog": 0.46,
+        "sky": 0.48,
+        "fogStart": 0.0,
+        "fogEnd": 0.64,
+        "density": 4.5,
+        "fogColor": 4545116
+      }
+    },
+    "dreamwoods:wooded_slopes": {
+      "rain": {
+        "fog": 0.26,
+        "sky": 0.28,
+        "fogStart": 0.0,
+        "fogEnd": 0.84,
+        "density": 3.25,
+        "fogColor": 8103059
+      },
+      "thunder": {
+        "fog": 0.46,
+        "sky": 0.48,
+        "fogStart": 0.0,
+        "fogEnd": 0.64,
+        "density": 4.5,
+        "fogColor": 4875364
+      }
+    },
+    "gardens_of_the_dead:soulblight_forest": {
+      "rain": {
+        "fog": 0.18,
+        "sky": 0.12,
+        "fogStart": 0.0,
+        "fogEnd": 0.86,
+        "density": 1.0,
+        "fogColor": 4150878
+      },
+      "thunder": {
+        "fog": 0.34,
+        "sky": 0.24,
+        "fogStart": 0.0,
+        "fogEnd": 0.68,
+        "density": 1.0,
+        "fogColor": 2767423
+      }
+    },
+    "gardens_of_the_dead:whistling_woods": {
+      "rain": {
+        "fog": 0.18,
+        "sky": 0.12,
+        "fogStart": 0.0,
+        "fogEnd": 0.86,
+        "density": 1.0,
+        "fogColor": 4150878
+      },
+      "thunder": {
+        "fog": 0.34,
+        "sky": 0.24,
+        "fogStart": 0.0,
+        "fogEnd": 0.68,
+        "density": 1.0,
+        "fogColor": 2767423
+      }
+    },
+    "incendium:ash_barrens": {
+      "rain": {
+        "fog": 0.18,
+        "sky": 0.12,
+        "fogStart": 0.0,
+        "fogEnd": 0.86,
+        "density": 1.0,
+        "fogColor": 5329233
+      },
+      "thunder": {
+        "fog": 0.34,
+        "sky": 0.24,
+        "fogStart": 0.0,
+        "fogEnd": 0.68,
+        "density": 1.0,
+        "fogColor": 3552822
+      }
+    },
+    "incendium:infernal_dunes": {
+      "rain": {
+        "fog": 0.38,
+        "sky": 0.62,
+        "fogStart": 0.0,
+        "fogEnd": 0.82,
+        "density": 5.0,
+        "fogColor": 14266746
+      },
+      "thunder": {
+        "fog": 0.55,
+        "sky": 0.78,
+        "fogStart": 0.0,
+        "fogEnd": 0.62,
+        "density": 5.0,
+        "fogColor": 11039573
+      }
+    },
+    "incendium:inverted_forest": {
+      "rain": {
+        "fog": 0.18,
+        "sky": 0.12,
+        "fogStart": 0.0,
+        "fogEnd": 0.86,
+        "density": 1.0,
+        "fogColor": 6912619
+      },
+      "thunder": {
+        "fog": 0.34,
+        "sky": 0.24,
+        "fogStart": 0.0,
+        "fogEnd": 0.68,
+        "density": 1.0,
+        "fogColor": 4608327
+      }
+    },
+    "incendium:quartz_flats": {
+      "rain": {
+        "fog": 0.18,
+        "sky": 0.12,
+        "fogStart": 0.0,
+        "fogEnd": 0.86,
+        "density": 1.0,
+        "fogColor": 10395279
+      },
+      "thunder": {
+        "fog": 0.34,
+        "sky": 0.24,
+        "fogStart": 0.0,
+        "fogEnd": 0.68,
+        "density": 1.0,
+        "fogColor": 6974047
+      }
+    },
+    "incendium:toxic_heap": {
+      "rain": {
+        "fog": 0.18,
+        "sky": 0.12,
+        "fogStart": 0.0,
+        "fogEnd": 0.86,
+        "density": 1.0,
+        "fogColor": 6912619
+      },
+      "thunder": {
+        "fog": 0.34,
+        "sky": 0.24,
+        "fogStart": 0.0,
+        "fogEnd": 0.68,
+        "density": 1.0,
+        "fogColor": 4608327
+      }
+    },
+    "incendium:volcanic_deltas": {
+      "rain": {
+        "fog": 0.18,
+        "sky": 0.12,
+        "fogStart": 0.0,
+        "fogEnd": 0.86,
+        "density": 1.0,
+        "fogColor": 4144964
+      },
+      "thunder": {
+        "fog": 0.34,
+        "sky": 0.24,
+        "fogStart": 0.0,
+        "fogEnd": 0.68,
+        "density": 1.0,
+        "fogColor": 2763310
+      }
+    },
+    "incendium:weeping_valley": {
+      "rain": {
+        "fog": 0.18,
+        "sky": 0.12,
+        "fogStart": 0.0,
+        "fogEnd": 0.86,
+        "density": 1.0,
+        "fogColor": 7688269
+      },
+      "thunder": {
+        "fog": 0.34,
+        "sky": 0.24,
+        "fogStart": 0.0,
+        "fogEnd": 0.68,
+        "density": 1.0,
+        "fogColor": 5125427
+      }
+    },
+    "incendium:withered_forest": {
+      "rain": {
+        "fog": 0.18,
+        "sky": 0.12,
+        "fogStart": 0.0,
+        "fogEnd": 0.86,
+        "density": 1.0,
+        "fogColor": 5329233
+      },
+      "thunder": {
+        "fog": 0.34,
+        "sky": 0.24,
+        "fogStart": 0.0,
+        "fogEnd": 0.68,
+        "density": 1.0,
+        "fogColor": 3552822
+      }
+    },
+    "minecraft:badlands": {
+      "rain": {
+        "fog": 0.38,
+        "sky": 0.62,
+        "fogStart": 0.0,
+        "fogEnd": 0.82,
+        "density": 5.0,
+        "fogColor": 14266746
+      },
+      "thunder": {
+        "fog": 0.55,
+        "sky": 0.78,
+        "fogStart": 0.0,
+        "fogEnd": 0.62,
+        "density": 5.0,
+        "fogColor": 11039573
+      }
+    },
+    "minecraft:bamboo_jungle": {
+      "rain": {
+        "fog": 0.34,
+        "sky": 0.36,
+        "fogStart": 0.0,
+        "fogEnd": 0.78,
+        "density": 4.25,
+        "fogColor": 9410168
+      },
+      "thunder": {
+        "fog": 0.55,
+        "sky": 0.58,
+        "fogStart": 0.0,
+        "fogEnd": 0.55,
+        "density": 5.0,
+        "fogColor": 5791052
+      }
+    },
+    "minecraft:basalt_deltas": {
+      "rain": {
+        "fog": 0.18,
+        "sky": 0.12,
+        "fogStart": 0.0,
+        "fogEnd": 0.86,
+        "density": 1.0,
+        "fogColor": 4144964
+      },
+      "thunder": {
+        "fog": 0.34,
+        "sky": 0.24,
+        "fogStart": 0.0,
+        "fogEnd": 0.68,
+        "density": 1.0,
+        "fogColor": 2763310
+      }
+    },
+    "minecraft:beach": {
+      "rain": {
+        "fog": 0.26,
+        "sky": 0.28,
+        "fogStart": 0.0,
+        "fogEnd": 0.84,
+        "density": 3.25,
+        "fogColor": 7508613
+      },
+      "thunder": {
+        "fog": 0.46,
+        "sky": 0.48,
+        "fogStart": 0.0,
+        "fogEnd": 0.64,
+        "density": 4.5,
+        "fogColor": 4545116
+      }
+    },
+    "minecraft:birch_forest": {
+      "rain": {
+        "fog": 0.26,
+        "sky": 0.28,
+        "fogStart": 0.0,
+        "fogEnd": 0.84,
+        "density": 3.25,
+        "fogColor": 8103059
+      },
+      "thunder": {
+        "fog": 0.46,
+        "sky": 0.48,
+        "fogStart": 0.0,
+        "fogEnd": 0.64,
+        "density": 4.5,
+        "fogColor": 4875364
+      }
+    },
+    "minecraft:cherry_grove": {
+      "rain": {
+        "fog": 0.26,
+        "sky": 0.28,
+        "fogStart": 0.0,
+        "fogEnd": 0.84,
+        "density": 3.25,
+        "fogColor": 9801151
+      },
+      "thunder": {
+        "fog": 0.46,
+        "sky": 0.48,
+        "fogStart": 0.0,
+        "fogEnd": 0.64,
+        "density": 4.5,
+        "fogColor": 5855101
+      }
+    },
+    "minecraft:cold_ocean": {
+      "rain": {
+        "fog": 0.36,
+        "sky": 0.72,
+        "fogStart": 0.0,
+        "fogEnd": 0.8,
+        "density": 5.0,
+        "fogColor": 15137269
+      },
+      "thunder": {
+        "fog": 0.58,
+        "sky": 0.86,
+        "fogStart": 0.0,
+        "fogEnd": 0.62,
+        "density": 5.0,
+        "fogColor": 14477542
+      }
+    },
+    "minecraft:crimson_forest": {
+      "rain": {
+        "fog": 0.18,
+        "sky": 0.12,
+        "fogStart": 0.0,
+        "fogEnd": 0.86,
+        "density": 1.0,
+        "fogColor": 7688269
+      },
+      "thunder": {
+        "fog": 0.34,
+        "sky": 0.24,
+        "fogStart": 0.0,
+        "fogEnd": 0.68,
+        "density": 1.0,
+        "fogColor": 5125427
+      }
+    },
+    "minecraft:dark_forest": {
+      "rain": {
+        "fog": 0.26,
+        "sky": 0.28,
+        "fogStart": 0.0,
+        "fogEnd": 0.84,
+        "density": 3.25,
+        "fogColor": 7499627
+      },
+      "thunder": {
+        "fog": 0.46,
+        "sky": 0.48,
+        "fogStart": 0.0,
+        "fogEnd": 0.64,
+        "density": 4.5,
+        "fogColor": 4474444
+      }
+    },
+    "minecraft:deep_cold_ocean": {
+      "rain": {
+        "fog": 0.36,
+        "sky": 0.72,
+        "fogStart": 0.0,
+        "fogEnd": 0.84,
+        "density": 5.0,
+        "fogColor": 15137269
+      },
+      "thunder": {
+        "fog": 0.58,
+        "sky": 0.86,
+        "fogStart": 0.0,
+        "fogEnd": 0.64,
+        "density": 5.0,
+        "fogColor": 14477542
+      }
+    },
+    "minecraft:deep_dark": {
+      "rain": {
+        "fog": 0.08,
+        "sky": 0.06,
+        "fogStart": 0.0,
+        "fogEnd": 1.0,
+        "density": 1.0,
+        "fogColor": 1066069
+      },
+      "thunder": {
+        "fog": 0.16,
+        "sky": 0.12,
+        "fogStart": 0.0,
+        "fogEnd": 0.9,
+        "density": 1.0,
+        "fogColor": 593692
+      }
+    },
+    "minecraft:deep_frozen_ocean": {
+      "rain": {
+        "fog": 0.36,
+        "sky": 0.72,
+        "fogStart": 0.0,
+        "fogEnd": 0.8,
+        "density": 5.0,
+        "fogColor": 15137269
+      },
+      "thunder": {
+        "fog": 0.58,
+        "sky": 0.86,
+        "fogStart": 0.0,
+        "fogEnd": 0.62,
+        "density": 5.0,
+        "fogColor": 14477542
+      }
+    },
+    "minecraft:deep_lukewarm_ocean": {
+      "rain": {
+        "fog": 0.26,
+        "sky": 0.28,
+        "fogStart": 0.0,
+        "fogEnd": 0.84,
+        "density": 3.25,
+        "fogColor": 6723729
+      },
+      "thunder": {
+        "fog": 0.46,
+        "sky": 0.48,
+        "fogStart": 0.0,
+        "fogEnd": 0.64,
+        "density": 4.5,
+        "fogColor": 4087139
+      }
+    },
+    "minecraft:deep_ocean": {
+      "rain": {
+        "fog": 0.26,
+        "sky": 0.28,
+        "fogStart": 0.0,
+        "fogEnd": 0.84,
+        "density": 3.25,
+        "fogColor": 7508613
+      },
+      "thunder": {
+        "fog": 0.46,
+        "sky": 0.48,
+        "fogStart": 0.0,
+        "fogEnd": 0.64,
+        "density": 4.5,
+        "fogColor": 4545116
+      }
+    },
+    "minecraft:desert": {
+      "rain": {
+        "fog": 0.38,
+        "sky": 0.62,
+        "fogStart": 0.0,
+        "fogEnd": 0.82,
+        "density": 5.0,
+        "fogColor": 14266746
+      },
+      "thunder": {
+        "fog": 0.55,
+        "sky": 0.78,
+        "fogStart": 0.0,
+        "fogEnd": 0.62,
+        "density": 5.0,
+        "fogColor": 11039573
+      }
+    },
+    "minecraft:dripstone_caves": {
+      "rain": {
+        "fog": 0.1,
+        "sky": 0.07,
+        "fogStart": 0.0,
+        "fogEnd": 1.0,
+        "density": 1.0,
+        "fogColor": 8947848
+      },
+      "thunder": {
+        "fog": 0.18,
+        "sky": 0.14,
+        "fogStart": 0.0,
+        "fogEnd": 0.9,
+        "density": 1.0,
+        "fogColor": 7434353
+      }
+    },
+    "minecraft:end_barrens": {
+      "rain": {
+        "fog": 0.16,
+        "sky": 0.12,
+        "fogStart": 0.0,
+        "fogEnd": 0.88,
+        "density": 1.0,
+        "fogColor": 6183014
+      },
+      "thunder": {
+        "fog": 0.32,
+        "sky": 0.24,
+        "fogStart": 0.0,
+        "fogEnd": 0.68,
+        "density": 1.0,
+        "fogColor": 4143178
+      }
+    },
+    "minecraft:end_highlands": {
+      "rain": {
+        "fog": 0.16,
+        "sky": 0.12,
+        "fogStart": 0.0,
+        "fogEnd": 0.88,
+        "density": 1.0,
+        "fogColor": 7430525
+      },
+      "thunder": {
+        "fog": 0.32,
+        "sky": 0.24,
+        "fogStart": 0.0,
+        "fogEnd": 0.68,
+        "density": 1.0,
+        "fogColor": 5324895
+      }
+    },
+    "minecraft:end_midlands": {
+      "rain": {
+        "fog": 0.16,
+        "sky": 0.12,
+        "fogStart": 0.0,
+        "fogEnd": 0.88,
+        "density": 1.0,
+        "fogColor": 6708086
+      },
+      "thunder": {
+        "fog": 0.32,
+        "sky": 0.24,
+        "fogStart": 0.0,
+        "fogEnd": 0.68,
+        "density": 1.0,
+        "fogColor": 4668248
+      }
+    },
+    "minecraft:eroded_badlands": {
+      "rain": {
+        "fog": 0.38,
+        "sky": 0.62,
+        "fogStart": 0.0,
+        "fogEnd": 0.82,
+        "density": 5.0,
+        "fogColor": 14266746
+      },
+      "thunder": {
+        "fog": 0.55,
+        "sky": 0.78,
+        "fogStart": 0.0,
+        "fogEnd": 0.62,
+        "density": 5.0,
+        "fogColor": 11039573
+      }
+    },
+    "minecraft:flower_forest": {
+      "rain": {
+        "fog": 0.26,
+        "sky": 0.28,
+        "fogStart": 0.0,
+        "fogEnd": 0.84,
+        "density": 3.25,
+        "fogColor": 8103059
+      },
+      "thunder": {
+        "fog": 0.46,
+        "sky": 0.48,
+        "fogStart": 0.0,
+        "fogEnd": 0.64,
+        "density": 4.5,
+        "fogColor": 4875364
+      }
+    },
+    "minecraft:forest": {
+      "rain": {
+        "fog": 0.26,
+        "sky": 0.28,
+        "fogStart": 0.0,
+        "fogEnd": 0.84,
+        "density": 3.25,
+        "fogColor": 8103059
+      },
+      "thunder": {
+        "fog": 0.46,
+        "sky": 0.48,
+        "fogStart": 0.0,
+        "fogEnd": 0.64,
+        "density": 4.5,
+        "fogColor": 4875364
+      }
+    },
+    "minecraft:frozen_ocean": {
+      "rain": {
+        "fog": 0.36,
+        "sky": 0.72,
+        "fogStart": 0.0,
+        "fogEnd": 0.8,
+        "density": 5.0,
+        "fogColor": 15137269
+      },
+      "thunder": {
+        "fog": 0.58,
+        "sky": 0.86,
+        "fogStart": 0.0,
+        "fogEnd": 0.62,
+        "density": 5.0,
+        "fogColor": 14477542
+      }
+    },
+    "minecraft:frozen_peaks": {
+      "rain": {
+        "fog": 0.36,
+        "sky": 0.72,
+        "fogStart": 0.0,
+        "fogEnd": 0.8,
+        "density": 5.0,
+        "fogColor": 15137269
+      },
+      "thunder": {
+        "fog": 0.58,
+        "sky": 0.86,
+        "fogStart": 0.0,
+        "fogEnd": 0.62,
+        "density": 5.0,
+        "fogColor": 14477542
+      }
+    },
+    "minecraft:frozen_river": {
+      "rain": {
+        "fog": 0.36,
+        "sky": 0.72,
+        "fogStart": 0.0,
+        "fogEnd": 0.84,
+        "density": 5.0,
+        "fogColor": 15137269
+      },
+      "thunder": {
+        "fog": 0.58,
+        "sky": 0.86,
+        "fogStart": 0.0,
+        "fogEnd": 0.64,
+        "density": 5.0,
+        "fogColor": 14477542
+      }
+    },
+    "minecraft:grove": {
+      "rain": {
+        "fog": 0.36,
+        "sky": 0.72,
+        "fogStart": 0.0,
+        "fogEnd": 0.84,
+        "density": 5.0,
+        "fogColor": 15137269
+      },
+      "thunder": {
+        "fog": 0.58,
+        "sky": 0.86,
+        "fogStart": 0.0,
+        "fogEnd": 0.64,
+        "density": 5.0,
+        "fogColor": 14477542
+      }
+    },
+    "minecraft:ice_spikes": {
+      "rain": {
+        "fog": 0.36,
+        "sky": 0.72,
+        "fogStart": 0.0,
+        "fogEnd": 0.8,
+        "density": 5.0,
+        "fogColor": 15137269
+      },
+      "thunder": {
+        "fog": 0.58,
+        "sky": 0.86,
+        "fogStart": 0.0,
+        "fogEnd": 0.62,
+        "density": 5.0,
+        "fogColor": 14477542
+      }
+    },
+    "minecraft:jagged_peaks": {
+      "rain": {
+        "fog": 0.36,
+        "sky": 0.72,
+        "fogStart": 0.0,
+        "fogEnd": 0.84,
+        "density": 5.0,
+        "fogColor": 15137269
+      },
+      "thunder": {
+        "fog": 0.58,
+        "sky": 0.86,
+        "fogStart": 0.0,
+        "fogEnd": 0.64,
+        "density": 5.0,
+        "fogColor": 14477542
+      }
+    },
+    "minecraft:jungle": {
+      "rain": {
+        "fog": 0.34,
+        "sky": 0.36,
+        "fogStart": 0.0,
+        "fogEnd": 0.78,
+        "density": 4.25,
+        "fogColor": 9410168
+      },
+      "thunder": {
+        "fog": 0.55,
+        "sky": 0.58,
+        "fogStart": 0.0,
+        "fogEnd": 0.55,
+        "density": 5.0,
+        "fogColor": 5791052
+      }
+    },
+    "minecraft:lukewarm_ocean": {
+      "rain": {
+        "fog": 0.26,
+        "sky": 0.28,
+        "fogStart": 0.0,
+        "fogEnd": 0.84,
+        "density": 3.25,
+        "fogColor": 6723729
+      },
+      "thunder": {
+        "fog": 0.46,
+        "sky": 0.48,
+        "fogStart": 0.0,
+        "fogEnd": 0.64,
+        "density": 4.5,
+        "fogColor": 4087139
+      }
+    },
+    "minecraft:lush_caves": {
+      "rain": {
+        "fog": 0.1,
+        "sky": 0.07,
+        "fogStart": 0.0,
+        "fogEnd": 1.0,
+        "density": 1.0,
+        "fogColor": 7115652
+      },
+      "thunder": {
+        "fog": 0.18,
+        "sky": 0.14,
+        "fogStart": 0.0,
+        "fogEnd": 0.9,
+        "density": 1.0,
+        "fogColor": 5864045
+      }
+    },
+    "minecraft:mangrove_swamp": {
+      "rain": {
+        "fog": 0.34,
+        "sky": 0.36,
+        "fogStart": 0.0,
+        "fogEnd": 0.78,
+        "density": 4.25,
+        "fogColor": 7501423
+      },
+      "thunder": {
+        "fog": 0.55,
+        "sky": 0.58,
+        "fogStart": 0.0,
+        "fogEnd": 0.55,
+        "density": 5.0,
+        "fogColor": 4606278
+      }
+    },
+    "minecraft:meadow": {
+      "rain": {
+        "fog": 0.3,
+        "sky": 0.7,
+        "fogStart": 0.0,
+        "fogEnd": 0.84,
+        "density": 5.0,
+        "fogColor": 4748236
+      },
+      "thunder": {
+        "fog": 0.42,
+        "sky": 0.8,
+        "fogStart": 0.0,
+        "fogEnd": 0.9,
+        "density": 5.0,
+        "fogColor": 2572162
+      }
+    },
+    "minecraft:mushroom_fields": {
+      "rain": {
+        "fog": 0.38,
+        "sky": 0.62,
+        "fogStart": 0.0,
+        "fogEnd": 0.84,
+        "density": 5.0,
+        "fogColor": 14266746
+      },
+      "thunder": {
+        "fog": 0.55,
+        "sky": 0.78,
+        "fogStart": 0.0,
+        "fogEnd": 0.64,
+        "density": 5.0,
+        "fogColor": 11039573
+      }
+    },
+    "minecraft:nether_wastes": {
+      "rain": {
+        "fog": 0.18,
+        "sky": 0.12,
+        "fogStart": 0.0,
+        "fogEnd": 0.86,
+        "density": 1.0,
+        "fogColor": 6313044
+      },
+      "thunder": {
+        "fog": 0.34,
+        "sky": 0.24,
+        "fogStart": 0.0,
+        "fogEnd": 0.68,
+        "density": 1.0,
+        "fogColor": 4208696
+      }
+    },
+    "minecraft:ocean": {
+      "rain": {
+        "fog": 0.26,
+        "sky": 0.28,
+        "fogStart": 0.0,
+        "fogEnd": 0.84,
+        "density": 3.25,
+        "fogColor": 7508613
+      },
+      "thunder": {
+        "fog": 0.46,
+        "sky": 0.48,
+        "fogStart": 0.0,
+        "fogEnd": 0.64,
+        "density": 4.5,
+        "fogColor": 4545116
+      }
+    },
+    "minecraft:old_growth_birch_forest": {
+      "rain": {
+        "fog": 0.26,
+        "sky": 0.28,
+        "fogStart": 0.0,
+        "fogEnd": 0.84,
+        "density": 3.25,
+        "fogColor": 7499627
+      },
+      "thunder": {
+        "fog": 0.46,
+        "sky": 0.48,
+        "fogStart": 0.0,
+        "fogEnd": 0.64,
+        "density": 4.5,
+        "fogColor": 4474444
+      }
+    },
+    "minecraft:old_growth_pine_taiga": {
+      "rain": {
+        "fog": 0.36,
+        "sky": 0.72,
+        "fogStart": 0.0,
+        "fogEnd": 0.84,
+        "density": 5.0,
+        "fogColor": 15137269
+      },
+      "thunder": {
+        "fog": 0.58,
+        "sky": 0.86,
+        "fogStart": 0.0,
+        "fogEnd": 0.64,
+        "density": 5.0,
+        "fogColor": 14477542
+      }
+    },
+    "minecraft:old_growth_spruce_taiga": {
+      "rain": {
+        "fog": 0.36,
+        "sky": 0.72,
+        "fogStart": 0.0,
+        "fogEnd": 0.84,
+        "density": 5.0,
+        "fogColor": 15137269
+      },
+      "thunder": {
+        "fog": 0.58,
+        "sky": 0.86,
+        "fogStart": 0.0,
+        "fogEnd": 0.64,
+        "density": 5.0,
+        "fogColor": 14477542
+      }
+    },
+    "minecraft:plains": {
+      "rain": {
+        "fog": 0.3,
+        "sky": 0.7,
+        "fogStart": 0.0,
+        "fogEnd": 0.84,
+        "density": 5.0,
+        "fogColor": 2250956
+      },
+      "thunder": {
+        "fog": 0.42,
+        "sky": 0.8,
+        "fogStart": 0.0,
+        "fogEnd": 0.9,
+        "density": 5.0,
+        "fogColor": 1126530
+      }
+    },
+    "minecraft:river": {
+      "rain": {
+        "fog": 0.26,
+        "sky": 0.28,
+        "fogStart": 0.0,
+        "fogEnd": 0.84,
+        "density": 3.25,
+        "fogColor": 7508613
+      },
+      "thunder": {
+        "fog": 0.46,
+        "sky": 0.48,
+        "fogStart": 0.0,
+        "fogEnd": 0.64,
+        "density": 4.5,
+        "fogColor": 4545116
+      }
+    },
+    "minecraft:savanna": {
+      "rain": {
+        "fog": 0.38,
+        "sky": 0.62,
+        "fogStart": 0.0,
+        "fogEnd": 0.82,
+        "density": 5.0,
+        "fogColor": 14266746
+      },
+      "thunder": {
+        "fog": 0.55,
+        "sky": 0.78,
+        "fogStart": 0.0,
+        "fogEnd": 0.62,
+        "density": 5.0,
+        "fogColor": 11039573
+      }
+    },
+    "minecraft:savanna_plateau": {
+      "rain": {
+        "fog": 0.38,
+        "sky": 0.62,
+        "fogStart": 0.0,
+        "fogEnd": 0.82,
+        "density": 5.0,
+        "fogColor": 14266746
+      },
+      "thunder": {
+        "fog": 0.55,
+        "sky": 0.78,
+        "fogStart": 0.0,
+        "fogEnd": 0.62,
+        "density": 5.0,
+        "fogColor": 11039573
+      }
+    },
+    "minecraft:small_end_islands": {
+      "rain": {
+        "fog": 0.16,
+        "sky": 0.12,
+        "fogStart": 0.0,
+        "fogEnd": 0.88,
+        "density": 1.0,
+        "fogColor": 6708086
+      },
+      "thunder": {
+        "fog": 0.32,
+        "sky": 0.24,
+        "fogStart": 0.0,
+        "fogEnd": 0.68,
+        "density": 1.0,
+        "fogColor": 4668248
+      }
+    },
+    "minecraft:snowy_beach": {
+      "rain": {
+        "fog": 0.36,
+        "sky": 0.72,
+        "fogStart": 0.0,
+        "fogEnd": 0.84,
+        "density": 5.0,
+        "fogColor": 15137269
+      },
+      "thunder": {
+        "fog": 0.58,
+        "sky": 0.86,
+        "fogStart": 0.0,
+        "fogEnd": 0.64,
+        "density": 5.0,
+        "fogColor": 14477542
+      }
+    },
+    "minecraft:snowy_plains": {
+      "rain": {
+        "fog": 0.36,
+        "sky": 0.72,
+        "fogStart": 0.0,
+        "fogEnd": 0.78,
+        "density": 5.0,
+        "fogColor": 15137269
+      },
+      "thunder": {
+        "fog": 0.58,
+        "sky": 0.86,
+        "fogStart": 0.0,
+        "fogEnd": 0.62,
+        "density": 5.0,
+        "fogColor": 14477542
+      }
+    },
+    "minecraft:snowy_slopes": {
+      "rain": {
+        "fog": 0.36,
+        "sky": 0.72,
+        "fogStart": 0.0,
+        "fogEnd": 0.8,
+        "density": 5.0,
+        "fogColor": 15137269
+      },
+      "thunder": {
+        "fog": 0.58,
+        "sky": 0.86,
+        "fogStart": 0.0,
+        "fogEnd": 0.62,
+        "density": 5.0,
+        "fogColor": 14477542
+      }
+    },
+    "minecraft:snowy_taiga": {
+      "rain": {
+        "fog": 0.36,
+        "sky": 0.72,
+        "fogStart": 0.0,
+        "fogEnd": 0.78,
+        "density": 5.0,
+        "fogColor": 15137269
+      },
+      "thunder": {
+        "fog": 0.58,
+        "sky": 0.86,
+        "fogStart": 0.0,
+        "fogEnd": 0.62,
+        "density": 5.0,
+        "fogColor": 14477542
+      }
+    },
+    "minecraft:soul_sand_valley": {
+      "rain": {
+        "fog": 0.18,
+        "sky": 0.12,
+        "fogStart": 0.0,
+        "fogEnd": 0.86,
+        "density": 1.0,
+        "fogColor": 4150878
+      },
+      "thunder": {
+        "fog": 0.34,
+        "sky": 0.24,
+        "fogStart": 0.0,
+        "fogEnd": 0.68,
+        "density": 1.0,
+        "fogColor": 2767423
+      }
+    },
+    "minecraft:sparse_jungle": {
+      "rain": {
+        "fog": 0.34,
+        "sky": 0.36,
+        "fogStart": 0.0,
+        "fogEnd": 0.78,
+        "density": 4.25,
+        "fogColor": 9410168
+      },
+      "thunder": {
+        "fog": 0.55,
+        "sky": 0.58,
+        "fogStart": 0.0,
+        "fogEnd": 0.55,
+        "density": 5.0,
+        "fogColor": 5791052
+      }
+    },
+    "minecraft:stony_peaks": {
+      "rain": {
+        "fog": 0.38,
+        "sky": 0.62,
+        "fogStart": 0.0,
+        "fogEnd": 0.84,
+        "density": 5.0,
+        "fogColor": 14266746
+      },
+      "thunder": {
+        "fog": 0.55,
+        "sky": 0.78,
+        "fogStart": 0.0,
+        "fogEnd": 0.64,
+        "density": 5.0,
+        "fogColor": 11039573
+      }
+    },
+    "minecraft:stony_shore": {
+      "rain": {
+        "fog": 0.26,
+        "sky": 0.28,
+        "fogStart": 0.0,
+        "fogEnd": 0.84,
+        "density": 3.25,
+        "fogColor": 7508613
+      },
+      "thunder": {
+        "fog": 0.46,
+        "sky": 0.48,
+        "fogStart": 0.0,
+        "fogEnd": 0.64,
+        "density": 4.5,
+        "fogColor": 4545116
+      }
+    },
+    "minecraft:sunflower_plains": {
+      "rain": {
+        "fog": 0.3,
+        "sky": 0.7,
+        "fogStart": 0.0,
+        "fogEnd": 0.84,
+        "density": 5.0,
+        "fogColor": 2250956
+      },
+      "thunder": {
+        "fog": 0.42,
+        "sky": 0.8,
+        "fogStart": 0.0,
+        "fogEnd": 0.9,
+        "density": 5.0,
+        "fogColor": 1126530
+      }
+    },
+    "minecraft:swamp": {
+      "rain": {
+        "fog": 0.34,
+        "sky": 0.36,
+        "fogStart": 0.0,
+        "fogEnd": 0.78,
+        "density": 4.25,
+        "fogColor": 7501423
+      },
+      "thunder": {
+        "fog": 0.55,
+        "sky": 0.58,
+        "fogStart": 0.0,
+        "fogEnd": 0.55,
+        "density": 5.0,
+        "fogColor": 4606278
+      }
+    },
+    "minecraft:taiga": {
+      "rain": {
+        "fog": 0.36,
+        "sky": 0.72,
+        "fogStart": 0.0,
+        "fogEnd": 0.84,
+        "density": 5.0,
+        "fogColor": 15137269
+      },
+      "thunder": {
+        "fog": 0.58,
+        "sky": 0.86,
+        "fogStart": 0.0,
+        "fogEnd": 0.64,
+        "density": 5.0,
+        "fogColor": 14477542
+      }
+    },
+    "minecraft:the_end": {
+      "rain": {
+        "fog": 0.16,
+        "sky": 0.12,
+        "fogStart": 0.0,
+        "fogEnd": 0.88,
+        "density": 1.0,
+        "fogColor": 6708086
+      },
+      "thunder": {
+        "fog": 0.32,
+        "sky": 0.24,
+        "fogStart": 0.0,
+        "fogEnd": 0.68,
+        "density": 1.0,
+        "fogColor": 4668248
+      }
+    },
+    "minecraft:the_void": {
+      "rain": {
+        "fog": 0.16,
+        "sky": 0.12,
+        "fogStart": 0.0,
+        "fogEnd": 0.88,
+        "density": 1.0,
+        "fogColor": 6183014
+      },
+      "thunder": {
+        "fog": 0.32,
+        "sky": 0.24,
+        "fogStart": 0.0,
+        "fogEnd": 0.68,
+        "density": 1.0,
+        "fogColor": 4143178
+      }
+    },
+    "minecraft:warm_ocean": {
+      "rain": {
+        "fog": 0.26,
+        "sky": 0.28,
+        "fogStart": 0.0,
+        "fogEnd": 0.84,
+        "density": 3.25,
+        "fogColor": 6723729
+      },
+      "thunder": {
+        "fog": 0.46,
+        "sky": 0.48,
+        "fogStart": 0.0,
+        "fogEnd": 0.64,
+        "density": 4.5,
+        "fogColor": 4087139
+      }
+    },
+    "minecraft:warped_forest": {
+      "rain": {
+        "fog": 0.18,
+        "sky": 0.12,
+        "fogStart": 0.0,
+        "fogEnd": 0.86,
+        "density": 1.0,
+        "fogColor": 6912619
+      },
+      "thunder": {
+        "fog": 0.34,
+        "sky": 0.24,
+        "fogStart": 0.0,
+        "fogEnd": 0.68,
+        "density": 1.0,
+        "fogColor": 4608327
+      }
+    },
+    "minecraft:windswept_forest": {
+      "rain": {
+        "fog": 0.36,
+        "sky": 0.72,
+        "fogStart": 0.0,
+        "fogEnd": 0.84,
+        "density": 5.0,
+        "fogColor": 15137269
+      },
+      "thunder": {
+        "fog": 0.58,
+        "sky": 0.86,
+        "fogStart": 0.0,
+        "fogEnd": 0.64,
+        "density": 5.0,
+        "fogColor": 14477542
+      }
+    },
+    "minecraft:windswept_gravelly_hills": {
+      "rain": {
+        "fog": 0.36,
+        "sky": 0.72,
+        "fogStart": 0.0,
+        "fogEnd": 0.84,
+        "density": 5.0,
+        "fogColor": 15137269
+      },
+      "thunder": {
+        "fog": 0.58,
+        "sky": 0.86,
+        "fogStart": 0.0,
+        "fogEnd": 0.64,
+        "density": 5.0,
+        "fogColor": 14477542
+      }
+    },
+    "minecraft:windswept_hills": {
+      "rain": {
+        "fog": 0.36,
+        "sky": 0.72,
+        "fogStart": 0.0,
+        "fogEnd": 0.84,
+        "density": 5.0,
+        "fogColor": 15137269
+      },
+      "thunder": {
+        "fog": 0.58,
+        "sky": 0.86,
+        "fogStart": 0.0,
+        "fogEnd": 0.64,
+        "density": 5.0,
+        "fogColor": 14477542
+      }
+    },
+    "minecraft:windswept_savanna": {
+      "rain": {
+        "fog": 0.38,
+        "sky": 0.62,
+        "fogStart": 0.0,
+        "fogEnd": 0.82,
+        "density": 5.0,
+        "fogColor": 14266746
+      },
+      "thunder": {
+        "fog": 0.55,
+        "sky": 0.78,
+        "fogStart": 0.0,
+        "fogEnd": 0.62,
+        "density": 5.0,
+        "fogColor": 11039573
+      }
+    },
+    "minecraft:wooded_badlands": {
+      "rain": {
+        "fog": 0.38,
+        "sky": 0.62,
+        "fogStart": 0.0,
+        "fogEnd": 0.82,
+        "density": 5.0,
+        "fogColor": 14266746
+      },
+      "thunder": {
+        "fog": 0.55,
+        "sky": 0.78,
+        "fogStart": 0.0,
+        "fogEnd": 0.62,
+        "density": 5.0,
+        "fogColor": 11039573
+      }
+    },
+    "nullscape:crystal_peaks": {
+      "rain": {
+        "fog": 0.16,
+        "sky": 0.12,
+        "fogStart": 0.0,
+        "fogEnd": 0.88,
+        "density": 1.0,
+        "fogColor": 7430525
+      },
+      "thunder": {
+        "fog": 0.32,
+        "sky": 0.24,
+        "fogStart": 0.0,
+        "fogEnd": 0.68,
+        "density": 1.0,
+        "fogColor": 5324895
+      }
+    },
+    "nullscape:shadowlands": {
+      "rain": {
+        "fog": 0.16,
+        "sky": 0.12,
+        "fogStart": 0.0,
+        "fogEnd": 0.88,
+        "density": 1.0,
+        "fogColor": 6183014
+      },
+      "thunder": {
+        "fog": 0.32,
+        "sky": 0.24,
+        "fogStart": 0.0,
+        "fogEnd": 0.68,
+        "density": 1.0,
+        "fogColor": 4143178
+      }
+    },
+    "nullscape:void_barrens": {
+      "rain": {
+        "fog": 0.16,
+        "sky": 0.12,
+        "fogStart": 0.0,
+        "fogEnd": 0.88,
+        "density": 1.0,
+        "fogColor": 6183014
+      },
+      "thunder": {
+        "fog": 0.32,
+        "sky": 0.24,
+        "fogStart": 0.0,
+        "fogEnd": 0.68,
+        "density": 1.0,
+        "fogColor": 4143178
+      }
+    },
+    "nyctophobia:ancient_dead_coral_reef": {
+      "rain": {
+        "fog": 0.3,
+        "sky": 0.3,
+        "fogStart": 0.0,
+        "fogEnd": 0.86,
+        "density": 4.5,
+        "fogColor": 6842994
+      },
+      "thunder": {
+        "fog": 0.58,
+        "sky": 0.62,
+        "fogStart": 0.0,
+        "fogEnd": 0.66,
+        "density": 5.0,
+        "fogColor": 593692
+      }
+    },
+    "nyctophobia:deep_dark_forest": {
+      "rain": {
+        "fog": 0.08,
+        "sky": 0.06,
+        "fogStart": 0.0,
+        "fogEnd": 1.0,
+        "density": 1.0,
+        "fogColor": 1066069
+      },
+      "thunder": {
+        "fog": 0.16,
+        "sky": 0.12,
+        "fogStart": 0.0,
+        "fogEnd": 0.9,
+        "density": 1.0,
+        "fogColor": 593692
+      }
+    },
+    "nyctophobia:eroded_haunted_forest": {
+      "rain": {
+        "fog": 0.3,
+        "sky": 0.3,
+        "fogStart": 0.0,
+        "fogEnd": 0.86,
+        "density": 4.5,
+        "fogColor": 6842994
+      },
+      "thunder": {
+        "fog": 0.58,
+        "sky": 0.62,
+        "fogStart": 0.0,
+        "fogEnd": 0.66,
+        "density": 5.0,
+        "fogColor": 593692
+      }
+    },
+    "nyctophobia:haunted_forest": {
+      "rain": {
+        "fog": 0.3,
+        "sky": 0.3,
+        "fogStart": 0.0,
+        "fogEnd": 0.86,
+        "density": 4.5,
+        "fogColor": 6842994
+      },
+      "thunder": {
+        "fog": 0.58,
+        "sky": 0.62,
+        "fogStart": 0.0,
+        "fogEnd": 0.66,
+        "density": 5.0,
+        "fogColor": 593692
+      }
+    },
+    "nyctophobia:haunted_lakes": {
+      "rain": {
+        "fog": 0.3,
+        "sky": 0.3,
+        "fogStart": 0.0,
+        "fogEnd": 0.86,
+        "density": 4.5,
+        "fogColor": 6842994
+      },
+      "thunder": {
+        "fog": 0.58,
+        "sky": 0.62,
+        "fogStart": 0.0,
+        "fogEnd": 0.66,
+        "density": 5.0,
+        "fogColor": 593692
+      }
+    },
+    "climaterivers:warm_river": {
+      "rain": {
+        "fog": 0.26,
+        "sky": 0.28,
+        "fogStart": 0.0,
+        "fogEnd": 0.84,
+        "density": 3.25,
+        "fogColor": 6723729
+      },
+      "thunder": {
+        "fog": 0.46,
+        "sky": 0.48,
+        "fogStart": 0.0,
+        "fogEnd": 0.64,
+        "density": 4.5,
+        "fogColor": 4087139
+      }
+    },
+    "climaterivers:cold_river": {
+      "rain": {
+        "fog": 0.36,
+        "sky": 0.72,
+        "fogStart": 0.0,
+        "fogEnd": 0.84,
+        "density": 5.0,
+        "fogColor": 15137269
+      },
+      "thunder": {
+        "fog": 0.58,
+        "sky": 0.86,
+        "fogStart": 0.0,
+        "fogEnd": 0.64,
+        "density": 5.0,
+        "fogColor": 14477542
+      }
+    },
+    "yungscavebiomes:frosted_caves": {
+      "rain": {
+        "fog": 0.1,
+        "sky": 0.07,
+        "fogStart": 0.0,
+        "fogEnd": 1.0,
+        "density": 1.0,
+        "fogColor": 12240068
+      },
+      "thunder": {
+        "fog": 0.18,
+        "sky": 0.14,
+        "fogStart": 0.0,
+        "fogEnd": 0.9,
+        "density": 1.0,
+        "fogColor": 10265765
+      }
+    },
+    "climaterivers:lukewarm_river": {
+      "rain": {
+        "fog": 0.26,
+        "sky": 0.28,
+        "fogStart": 0.0,
+        "fogEnd": 0.84,
+        "density": 3.25,
+        "fogColor": 6723729
+      },
+      "thunder": {
+        "fog": 0.46,
+        "sky": 0.48,
+        "fogStart": 0.0,
+        "fogEnd": 0.64,
+        "density": 4.5,
+        "fogColor": 4087139
+      }
+    },
+    "yungscavebiomes:lost_caves": {
+      "rain": {
+        "fog": 0.1,
+        "sky": 0.07,
+        "fogStart": 0.0,
+        "fogEnd": 1.0,
+        "density": 1.0,
+        "fogColor": 7830654
+      },
+      "thunder": {
+        "fog": 0.18,
+        "sky": 0.14,
+        "fogStart": 0.0,
+        "fogEnd": 0.9,
+        "density": 1.0,
+        "fogColor": 6449001
+      }
+    }
+  },
+  "weather": {
+    "rain": {
+      "fog": 0.3,
+      "sky": 0.7,
+      "fogStart": 0.0,
+      "fogEnd": 0.8,
+      "density": 5.0,
+      "fogColor": 2639533
+    },
+    "thunder": {
+      "fog": 0.42,
+      "sky": 0.8,
+      "fogStart": 0.0,
+      "fogEnd": 0.9,
+      "density": 5.0,
+      "fogColor": 990303
+    }
+  },
+  "stars": {
+    "enabled": true,
+    "amount": 197.87985,
+    "brightness": 1.2261484,
+    "twinkle": 1.0,
+    "dayStars": false,
+    "dayAmount": 100.0,
+    "dayBrightness": 1.0,
+    "dayTwinkle": 0.35
+  },
+  "atmosphereRules": {
+    "underground": {
+      "enabled": true,
+      "thresholdY": 56,
+      "requireNoSky": true,
+      "ignoreNight": true,
+      "ignoreWeather": true,
+      "suppressSkyOverride": true,
+      "profile": {
+        "start": 0.0,
+        "end": 96.0,
+        "density": 1.65,
+        "transitionSpeed": 0.8,
+        "color": 2434861,
+        "skyColor": 1118493,
+        "nightStart": 0.0,
+        "nightEnd": 96.0,
+        "nightDensity": 1.65,
+        "nightColor": 2434861,
+        "nightSkyDarken": 1.0
+      }
+    },
+    "caveBiomes": {
+      "enabled": true,
+      "matchCaveName": true,
+      "ignoreNight": true,
+      "ignoreWeather": true,
+      "suppressSkyOverride": true,
+      "biomeIds": [
+        "minecraft:dripstone_caves",
+        "minecr",
+        "minecraft:lush_caves",
+        "minecraft:deep_dark"
+      ]
+    },
+    "dimensionRules": {
+      "minecraft:the_nether": {
+        "ignoreNight": true,
+        "ignoreWeather": true,
+        "suppressSkyOverride": true
+      },
+      "minecraft:the_end": {
+        "ignoreNight": true,
+        "ignoreWeather": true,
+        "suppressSkyOverride": true
+      }
+    }
+  },
+  "fogEnabled": true,
+  "cloudTintEnabled": true,
+  "cloudTintStrength": 0.8,
+  "cloudTintNightStrength": 0.0
+}

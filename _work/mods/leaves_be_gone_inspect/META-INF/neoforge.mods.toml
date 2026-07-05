@@ -1,0 +1,49 @@
+modLoader = "javafml"
+loaderVersion = "*"
+license = "MPL-2.0"
+issueTrackerURL = "https://github.com/Fuzss/leavesbegone/issues"
+
+[[mods]]
+modId = "leavesbegone"
+displayName = "Leaves Be Gone"
+description = "Quick leaf decay from cutting down trees. Built for great performance and mod compat!"
+version = "21.1.1"
+authors = "Fuzs"
+logoFile = "mod_banner.png"
+logoBlur = false
+displayURL = "https://github.com/Fuzss/leavesbegone"
+updateJSONURL = "https://raw.githubusercontent.com/Fuzss/modresources/main/update/leavesbegone.json"
+displayTest = "IGNORE_SERVER_VERSION"
+
+[[mixins]]
+config="leavesbegone.common.mixins.json"
+
+[[mixins]]
+config="leavesbegone.neoforge.mixins.json"
+
+[[dependencies.leavesbegone]]
+modId = "neoforge"
+mandatory = true
+type = "required"
+versionRange = "[21.1.21,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.leavesbegone]]
+modId = "minecraft"
+mandatory = true
+type = "required"
+versionRange = "[1.21.1]"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.leavesbegone]]
+modId = "puzzleslib"
+mandatory = true
+type = "required"
+versionRange = "[21.1.7,)"
+ordering = "NONE"
+side = "BOTH"
+
+[modproperties.leavesbegone]
+catalogueImageIcon = "mod_logo.png"

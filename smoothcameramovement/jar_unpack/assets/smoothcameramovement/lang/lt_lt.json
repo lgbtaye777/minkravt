@@ -1,0 +1,12 @@
+{
+  "key.smoothcameramovement.toggle": "Perjunkite lygią kamerą",
+  "message.smoothcameramovement.toggle": "Lygus fotoaparatas",
+  "message.smoothcameramovement.enabled": "Įgalinta",
+  "message.smoothcameramovement.disabled": "Neįgalus",
+  "smoothcameramovement.settings.title": "Sklandūs fotoaparato nustatymai",
+  "smoothcameramovement.settings.smoothingFactor": "Išlyginimo faktorius: %s",
+  "smoothcameramovement.settings.baseSensitivity": "Bazinis jautrumas: %s",
+  "smoothcameramovement.settings.disableInThirdPerson": "Išjungti trečiąjį asmenį: %s",
+  "key.smoothcameramovement.settings": "Atidaryti fotoaparato nustatymai",
+  "key.categories.smoothcameramovement": "Sklandus fotoaparato judėjimas"
+}

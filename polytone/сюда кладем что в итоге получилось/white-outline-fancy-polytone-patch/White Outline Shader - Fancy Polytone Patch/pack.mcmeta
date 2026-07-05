@@ -1,0 +1,10 @@
+﻿{
+  "pack": {
+    "pack_format": 34,
+    "supported_formats": {
+      "min_inclusive": 15,
+      "max_inclusive": 99
+    },
+    "description": "White Outline Shader + Fancy fallback v2"
+  }
+}

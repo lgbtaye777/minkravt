@@ -1,0 +1,28 @@
+﻿{
+    "targets":  [
+                    "minecraft:grass_block",
+                    "minecraft:water"
+                ],
+    "particle_emitters":  [
+                              {
+                                  "particle":  "davidparticles:fireflies_emitter",
+                                  "chance":  "(DAY_TIME \u003e 13000) * (DAY_TIME \u003c 23500) * 0.002 - RAIN*2 - (PLAYER_Y \u003c 47)",
+                                  "x":  "gaussian()*3",
+                                  "z":  "gaussian()*3",
+                                  "y":  "1.5 + rand()*1.5",
+                                  "biomes":  [
+                                                 "minecraft:swamp",
+                                                 "minecraft:mangrove_swamp",
+                                                 "dreamwoods:bayou",
+                                                 "dreamwoods:flooded_rainforest",
+                                                 "dreamwoods:moor",
+                                                 "dreamwoods:morass",
+                                                 "dreamwoods:northern_swamp",
+                                                 "dreamwoods:old_growth_swampland",
+                                                 "dreamwoods:thermal_springs",
+                                                 "dreamwoods:twilight_wetlands"
+                                             ],
+                                  "spawn_location":  "lower_corner"
+                              }
+                          ]
+}

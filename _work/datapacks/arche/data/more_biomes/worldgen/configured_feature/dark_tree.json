@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:random_selector",
+  "config": {
+    "default": "minecraft:oak_checked",
+    "features": [
+      {
+        "chance": 0.15,
+        "feature": "more_biomes:big_dark_oak"
+      },
+      {
+        "chance": 0.2,
+        "feature": "autumn:tree"
+      },
+      {
+        "chance": 0.044,
+        "feature": {
+          "feature": "more_biomes:froglight_mushroom",
+          "placement": []
+        }
+      }
+    ]
+  }
+}
