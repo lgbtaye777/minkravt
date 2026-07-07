@@ -2,6 +2,16 @@
 
 <!-- tags: devlog, task-log, minecraft, mc-1.21.1, neoforge, workspace, notes, tags -->
 
+## 2026-07-08 - Instance mods archive on GitHub
+
+- Теги: devlog, mc-1.21.1, neoforge, github, git-lfs, mod-list, mods, archive, instance:optimized-fps, backup, portability
+- Цель: заархивировать текущую папку `minecraft\mods` инстанса `Optimized fps(1)` и запушить её в GitHub; при невозможности загрузки архива сохранить хотя бы мод-лист.
+- Изменено: создана папка `exports/instance-mods`; собран архив `optimized-fps-1.21.1-mods-20260708.zip` с корневой папкой `mods/`; создан markdown-мод-лист `optimized-fps-1.21.1-mods-20260708.md` с размерами и SHA-256 каждого файла; для `exports/instance-mods/*.zip` включён Git LFS.
+- Артефакты: `C:\Users\godbless\Desktop\dsds\exports\instance-mods\optimized-fps-1.21.1-mods-20260708.zip`; `C:\Users\godbless\Desktop\dsds\exports\instance-mods\optimized-fps-1.21.1-mods-20260708.md`.
+- Скопировано в инстанс: не требуется, исходником была активная папка `C:\Users\godbless\AppData\Roaming\ElyPrismLauncher\instances\Optimized fps(1)\minecraft\mods`.
+- Проверка: исходная папка содержит 205 файлов, из них 112 активных `.jar` и 19 `.disabled`; размер файлов папки 161.92 MB; zip весит 153.26 MB и имеет SHA-256 `0F85CC7233127D54F9ACC9468560211F38AC40B37C5A3362ACD5CD67266618C6`; `tar -tf` показывает корневую папку `mods/` и 209 записей.
+- Заметки/следующий шаг: запушить коммит в `origin/main`; из-за размера архива загрузка идёт через Git LFS, а мод-лист остаётся обычным текстовым fallback.
+
 ## 2026-07-05 - GitHub workshop bootstrap
 
 - Теги: devlog, workspace, github, git, mc-1.21.1, neoforge, repository, setup, backup, ignore-rules, portability

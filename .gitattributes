@@ -1,5 +1,4 @@
 * text=auto eol=lf
-
 *.png binary
 *.jpg binary
 *.jpeg binary
@@ -14,3 +13,4 @@
 *.rar binary
 *.dll binary
 *.exe binary
+exports/instance-mods/*.zip filter=lfs diff=lfs merge=lfs -text
